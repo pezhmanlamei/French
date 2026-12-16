@@ -111,6 +111,31 @@ CREATE TABLE IF NOT EXISTS activity (
     day TEXT PRIMARY KEY
 );
 
+CREATE TABLE IF NOT EXISTS class_exports (
+    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    folder      TEXT NOT NULL UNIQUE,
+    title       TEXT NOT NULL,
+    imported_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS class_material (
+    id            INTEGER PRIMARY KEY AUTOINCREMENT,
+    export_id     INTEGER NOT NULL REFERENCES class_exports(id) ON DELETE CASCADE,
+    msg_id        INTEGER NOT NULL,
+    msg_date      TEXT,
+    session       INTEGER,
+    page          INTEGER,
+    exercises     TEXT NOT NULL DEFAULT '[]',
+    workbook_unit INTEGER,
+    role          TEXT NOT NULL,
+    kind          TEXT NOT NULL,
+    text          TEXT NOT NULL DEFAULT '',
+    photos        TEXT NOT NULL DEFAULT '[]',
+    files         TEXT NOT NULL DEFAULT '[]'
+);
+CREATE INDEX IF NOT EXISTS idx_material_page ON class_material(page);
+CREATE INDEX IF NOT EXISTS idx_material_session ON class_material(session);
+
 CREATE TABLE IF NOT EXISTS plan_progress (
     plan_id      TEXT PRIMARY KEY,
     started_at   TEXT NOT NULL,
@@ -528,6 +553,89 @@ class Store:
             ).fetchall()
             out.append({"category": c["category"], "count": c["n"], "recent_examples": [dict(e) for e in examples]})
         return out
+
+    # ------------------------------------------------------ class material
+    def import_class_export(self, folder: str, title: str, items: list[dict[str, Any]]) -> int:
+        row = self.conn.execute("SELECT id FROM class_exports WHERE folder = ?", (folder,)).fetchone()
+        if row:
+            export_id = row["id"]
+            self.conn.execute("DELETE FROM class_material WHERE export_id = ?", (export_id,))
+            self.conn.execute("UPDATE class_exports SET title = ?, imported_at = ? WHERE id = ?", (title, _now(), export_id))
+        else:
+            export_id = int(
+                self.conn.execute(
+                    "INSERT INTO class_exports(folder, title, imported_at) VALUES (?,?,?)", (folder, title, _now())
+                ).lastrowid
+            )
+        self.conn.executemany(
+            "INSERT INTO class_material(export_id, msg_id, msg_date, session, page, exercises, workbook_unit, role, kind, "
+            "text, photos, files) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+            [
+                (
+                    export_id, it["id"], it.get("date"), it.get("session"), it.get("page"),
+                    json.dumps(it.get("exercises") or []), it.get("workbook_unit"), it["role"], it["kind"],
+                    it.get("text", ""), json.dumps(it.get("photos") or [], ensure_ascii=False),
+                    json.dumps(it.get("files") or [], ensure_ascii=False),
+                )
+                for it in items
+                if it["kind"] != "other"
+            ],
+        )
+        self.conn.commit()
+        return export_id
+
+    def class_exports(self) -> list[dict[str, Any]]:
+        return [
+            dict(r, items=self.conn.execute("SELECT COUNT(*) FROM class_material WHERE export_id = ?", (r["id"],)).fetchone()[0])
+            for r in self.conn.execute("SELECT * FROM class_exports ORDER BY id")
+        ]
+
+    def class_material(
+        self,
+        *,
+        session: int | None = None,
+        pages: list[int] | None = None,
+        exercise: int | None = None,
+        workbook_unit: int | None = None,
+        role: str | None = None,
+        limit: int = 60,
+    ) -> list[dict[str, Any]]:
+        where, args = [], []
+        alt = []
+        if session is not None:
+            alt.append("m.session = ?")
+            args.append(session)
+        if pages:
+            alt.append(f"m.page IN ({','.join('?' * len(pages))})")
+            args.extend(pages)
+        if workbook_unit is not None:
+            alt.append("m.workbook_unit = ?")
+            args.append(workbook_unit)
+        if alt:
+            where.append("(" + " OR ".join(alt) + ")")
+        if role:
+            where.append("m.role = ?")
+            args.append(role)
+        sql = (
+            "SELECT m.*, e.folder FROM class_material m JOIN class_exports e ON e.id = m.export_id"
+            + (" WHERE " + " AND ".join(where) if where else "")
+            + " ORDER BY m.export_id, m.msg_id LIMIT ?"
+        )
+        rows = self.conn.execute(sql, (*args, limit * 5 if exercise else limit)).fetchall()
+        out = []
+        for r in rows:
+            exs = json.loads(r["exercises"])
+            if exercise is not None and exs and exercise not in exs:
+                continue
+            out.append(
+                {
+                    "msg_id": r["msg_id"], "date": r["msg_date"], "session": r["session"], "page": r["page"],
+                    "exercises": exs, "workbook_unit": r["workbook_unit"], "role": r["role"], "kind": r["kind"],
+                    "text": r["text"], "folder": r["folder"],
+                    "photos": json.loads(r["photos"]), "files": json.loads(r["files"]),
+                }
+            )
+        return out[:limit]
 
     # ------------------------------------------------------- lesson-plan log
     def start_plan(self, plan_id: str, lesson_id: int, set_id: int) -> None:

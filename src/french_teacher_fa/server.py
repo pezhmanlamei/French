@@ -13,13 +13,13 @@ import re
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
-from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver import Image, MCPServer
 from mcp.types import ToolAnnotations
 from pydantic import BaseModel, Field
 
 from . import __version__
 from .curriculum import A1_TERM_SESSIONS, ROADMAP, find_stages, find_units, load_curriculum, sessions_for_unit, stage_for_unit
-from . import speech
+from . import speech, telegram_import
 from .dictionary import lookup
 from .library import get_plan, load_library, summary
 from .store import Store
@@ -397,6 +397,83 @@ def create_server(store: Store | None = None) -> MCPServer:
         ok = db().complete_plan(plan_id, score)
         return {"completed": ok} if ok else {"error": f"Plan '{plan_id}' was never started."}
 
+    # ------------------------------------------------------ class material
+    @mcp.tool(annotations=WRITE)
+    def import_class_export(
+        folder: Annotated[str, Field(description="Folder of a Telegram Desktop chat export (HTML format) of the learner's class group or channel.")],
+    ) -> dict[str, Any]:
+        """Index the learner's own class chat export (Telegram Desktop → Export chat history → HTML) so
+        you can find what the class did by session, textbook page, exercise or workbook unit.
+        Everything stays on this computer: only text and file paths go into the local database.
+        Re-importing the same folder refreshes it."""
+        path = Path(folder).expanduser()
+        try:
+            items = telegram_import.read_export(path)
+            title = telegram_import.chat_title(path)
+        except (OSError, ValueError) as exc:
+            return {"error": str(exc)}
+        export_id = db().import_class_export(str(path), title, items)
+        sessions = sorted({i["session"] for i in items if i["session"]})
+        pages = sorted({i["page"] for i in items if i["page"]})
+        return {
+            "export_id": export_id,
+            "title": title,
+            "posts": len(items),
+            "sessions": sessions,
+            "textbook_pages": pages,
+            "workbook_units": sorted({i["workbook_unit"] for i in items if i["workbook_unit"]}),
+            "photos": sum(len(i["photos"]) for i in items),
+            "audio_files": sum(len(i["files"]) for i in items),
+        }
+
+    @mcp.tool(annotations=READ, structured_output=False)
+    def get_class_material(
+        session: Annotated[int | None, Field(description="Class session number (all its posts, plus the exercise posts for its textbook pages).")] = None,
+        page: Annotated[int | None, Field(description="Textbook page.")] = None,
+        exercise: Annotated[int | None, Field(description="Exercise number on that page / in that workbook unit.")] = None,
+        workbook_unit: Annotated[int | None, Field(description="Workbook (cahier d'exercices) unit.")] = None,
+        role: Annotated[Literal["material", "exercise", "answer", "explanation"] | None, Field(description="Only this kind of post.")] = None,
+        show_images: Annotated[bool, Field(description="Attach the photos (exercise pages, answer keys, slides) as images.")] = True,
+        max_images: Annotated[int, Field(ge=0, le=10)] = 4,
+    ) -> list[Any]:
+        """What the learner's class did: instructions, exercise photos, answer-key photos and audio
+        explanations from their imported Telegram export. Use it to teach the same points, to assign
+        the real book exercises and to check the learner's answers against the class answer key
+        (photos with role 'answer'). Audio files can be transcribed with listen(audio_path=…, language=…).
+        Never paste copyrighted pages back verbatim; teach from them."""
+        s = db()
+        if not s.class_exports():
+            return [{"error": "No class export imported yet. Ask the learner for the folder and call import_class_export."}]
+        pages = [page] if page else []
+        if session is not None and not page:
+            sess = next((x for x in A1_TERM_SESSIONS if x["session"] == session), None)
+            if sess:
+                a, _, b = sess["pages"].replace("–", "-").partition("-")
+                pages = list(range(int(a), int(b or a) + 1))
+        items = s.class_material(
+            session=session if not page else None, pages=pages, exercise=exercise, workbook_unit=workbook_unit, role=role
+        )
+        images: list[Any] = []
+        shown = 0
+        for it in items:
+            base = Path(it["folder"])
+            it["audio_paths"] = [str(base / f) for f in it.pop("files")]
+            photo_paths = [str(base / p) for p in it.pop("photos")]
+            it["photo_paths"] = photo_paths
+            for pp in photo_paths:
+                if show_images and shown < max_images and Path(pp).exists():
+                    images.append(Image(path=pp))
+                    it.setdefault("images_attached", []).append(Path(pp).name)
+                    shown += 1
+            it.pop("folder")
+        summary = {
+            "query": {"session": session, "page": page, "pages": pages, "exercise": exercise, "workbook_unit": workbook_unit, "role": role},
+            "items": items,
+            "images_attached": shown,
+            "more_photos": sum(len(i["photo_paths"]) for i in items) - shown,
+        }
+        return [summary, *images]
+
     # ------------------------------------------------------------------ voice
     @mcp.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, openWorldHint=True))
     async def speak(
@@ -425,6 +502,7 @@ def create_server(store: Store | None = None) -> MCPServer:
         audio_path: Annotated[
             str | None, Field(description="Instead of recording: an audio file, e.g. a Telegram voice note (.ogg) or a phone recording.")
         ] = None,
+        language: Annotated[Literal["fr", "fa"], Field(description="fr for the learner's French; fa to transcribe a Persian explanation.")] = "fr",
     ) -> dict[str, Any]:
         """Hear the learner speak French: record from the microphone (tell them to start speaking right
         after calling) or read an audio file, transcribe it offline and, if expected_text is given,
@@ -435,7 +513,7 @@ def create_server(store: Store | None = None) -> MCPServer:
             return {"error": msg, "fallback": "Ask the learner to use their app's voice dictation, or to type what they said."}
         try:
             source = str(Path(audio_path).expanduser()) if audio_path else speech.record(seconds)
-            result = speech.transcribe(source)
+            result = speech.transcribe(source, language=language)
         except Exception as exc:
             return {"error": f"Could not record or transcribe: {exc}"}
         if expected_text:

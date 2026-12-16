@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0
+- Bring your own class: `import_class_export` indexes a Telegram Desktop HTML export (class group or
+  exercises channel) locally by session, textbook page, exercise and workbook unit;
+  `get_class_material` returns the instructions, exercise and answer-key photos (as images) and audio
+  paths. Data stays on the learner's computer.
+- `listen(language="fa")` transcribes Persian audio explanations too.
+
 ## 0.3.0
 - A1 term map: what each of the 24 sessions of a typical Café Crème 1 A1 term (units 0–8) covers;
   `find_course_unit("session 5")`, and `next_lesson` shows the sessions of the current unit.

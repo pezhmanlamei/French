@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import anyio
 import pytest
 from mcp import Client
@@ -123,3 +125,36 @@ def test_every_plan_session_matches_its_unit():
     for p in load_library():
         if "class_session" in p:
             assert by_session[p["class_session"]] == p["unit"], p["id"]
+
+
+FIXTURE = Path(__file__).parent / "fixtures" / "tg_export"
+
+
+def test_telegram_export_parsing():
+    from french_teacher_fa.telegram_import import chat_title, persian_ordinal, read_export
+
+    assert [persian_ordinal(w) for w in ("اول", "دوازدهم", "بیست_و_سوم", "۱۲")] == [1, 12, 23, 12]
+    items = read_export(FIXTURE)
+    assert chat_title(FIXTURE) == "Test class (A1)"
+    by_id = {i["id"]: i for i in items}
+    assert by_id[11]["session"] == 3 and by_id[11]["page"] == 14 and by_id[11]["exercises"] == [2]
+    assert by_id[12]["kind"] == "photo" and by_id[12]["page"] == 14  # photo inherits the instruction's context
+    assert by_id[13]["files"] == ["files/Exercice 2 page 14.mp3"]
+    assert by_id[14]["role"] == "answer" and by_id[14]["workbook_unit"] == 1 and by_id[14]["exercises"] == [1, 2, 3, 4]
+    assert by_id[15]["session"] == 3  # a list of sessions is not a session marker
+
+
+async def _class_material():
+    async with Client(create_server(Store(":memory:"))) as c:
+        r = (await c.call_tool("get_class_material", {"page": 14})).content
+        assert "No class export" in r[0].text
+        r = (await c.call_tool("import_class_export", {"folder": str(FIXTURE)})).structured_content
+        assert r["sessions"] == [3] and r["textbook_pages"] == [14] and r["photos"] == 1
+        res = await c.call_tool("get_class_material", {"page": 14, "exercise": 2})
+        assert res.content[0].type == "text" and res.content[1].type == "image"
+        res = await c.call_tool("get_class_material", {"workbook_unit": 1, "role": "answer", "show_images": False})
+        assert len(res.content) == 1 and "یونیت 1" in res.content[0].text
+
+
+def test_class_material_tools():
+    anyio.run(_class_material)
