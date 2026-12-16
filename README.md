@@ -29,6 +29,21 @@ You:     1. du  2. de la  3. du …
 Teacher: نمره: ۷۵ از ۱۰۰ — آفرین! سؤال ۳: **pas de café** نه «pas du café»؛ بعد از منفی …
 ```
 
+## Quickest start: in the Claude app, phone included (no install)
+
+The teacher also comes as a **Claude skill**: the live, turn-by-turn method and the 24 A1 sessions
+in one file. It works in any chat on claude.ai and in the Claude phone app, in text and voice mode.
+
+1. Download [french-teacher-fa-skill.zip](https://github.com/pezhmanlamei/French/raw/main/skills/french-teacher-fa-skill.zip).
+2. On claude.ai in a computer browser: **Settings → Capabilities**, turn on code execution
+   ("Create and edit files") if it is off.
+3. Open **Plugins** in the sidebar (or **Customize → Skills**), **Add / +**, **Upload**, and choose the zip.
+4. In the Claude app on your phone (same account), start a new chat and write or say:
+   «کلاس فرانسه، جلسه ۱».
+
+The skill has no database: at the end of each class the teacher tells you which session to ask for
+next time. For saved progress, flashcards and the full lesson plans, add the connector below as well.
+
 ## What's inside
 
 | Part | What it does |

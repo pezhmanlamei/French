@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.1
+- The skill (`skills/french-teacher-fa`) is now a complete teacher on its own: the live, turn-by-turn
+  method, voice-mode guidance and a compact plan of all 24 A1 sessions, so it works in any Claude
+  chat, including the phone app, without the connector. Ready to upload as
+  `skills/french-teacher-fa-skill.zip`, with steps in both READMEs; a test keeps the zip in sync.
+
 ## 0.9.0
 - Online connector for the Claude phone app and claude.ai: `french-teacher-fa --remote` serves the
   teacher over Streamable HTTP behind an OAuth sign-in (Dynamic Client Registration, PKCE, a
