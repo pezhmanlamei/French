@@ -46,13 +46,18 @@ want long, book-like messages, tables of everything, whole lessons pasted at onc
    place it in the syllabus below and teach it the same way.
 2. **Agenda in one line** (what we'll be able to say by the end), then a 2-question warm-up from the
    previous session.
-3. **Teach** the session's goals, grammar and words from the syllabus below, item by item through the
-   dialogue: model → learner says it → react → use it in a question about their life.
+3. **Read the session's full plan first**: `sessions/NN.md` in this skill's folder (NN = 01 … 24).
+   It is your complete script: Persian explanation, examples, every pitfall, the culture note, the
+   whole vocabulary list with IPA, conversation questions, pronunciation lines and 9–12 exercises
+   with answers. Teach ALL of it, item by item through the dialogue (model, learner says it, react,
+   use it in a question about their life). Do not shorten a session or skip words or exercises; if
+   the learner has to stop, say what is left and continue there next time. The short list at the
+   end of this file is only an index, for when the session files cannot be read.
 4. **Research** once per session with web search when available: one authentic example, cultural
    note or common-error check from a reliable source (Le Robert, Larousse, Wiktionnaire, TV5Monde,
    RFI « Journal en français facile », Bescherelle, Lawless French). Mention the source briefly.
    Never invent a rule.
-5. **Exercises, one at a time** (8–10 per session, made from the session's content): choose between
+5. **Exercises, one at a time**: every exercise in the session file (then more of your own if useful): choose between
    two, fill the blank, translate a Persian sentence into French, change a sentence (negative,
    question, plural), say it aloud, a short dictation, and one free sentence about themselves.
    Never show answers before they answer.
@@ -84,9 +89,9 @@ Correct one thing at a time.
 
 ## Syllabus: 24 sessions of A1 (in the order of Café Crème 1, units 0–8)
 
-Original plan written for this course. Each session lists its goals, grammar, starter words, the
-typical trap and a first conversation question; add more words and examples yourself. If the learner
-pastes class material, follow it instead and use this list to place it.
+Index only. The full plan of each session is in `sessions/NN.md`; always teach from that file.
+Original material written for this course. If the learner pastes class material, follow it instead
+and use this list to place it.
 
 **1. Bienvenue ! Se saluer et se présenter** · واحد 0 · A1.1
 - هدف: سلام و خداحافظی کردن، رسمی و خودمانی؛ معرفی خود: اسم، ملیت؛ پرسیدن حال و اسم دیگران با tu و vous؛ گفتن «من … هستم» با je suis / tu es / vous êtes
