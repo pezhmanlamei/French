@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "french-teacher-fa"
-version = "0.1.0"
+version = "0.2.0"
 description = "MCP server: a French teacher who teaches in Persian (Farsi). Daily lessons from your class material, exercises, feedback and spaced repetition."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-dependencies = ["mcp>=2.0,<3"]
+dependencies = ["mcp>=2.0,<3", "edge-tts>=7"]
 keywords = ["mcp", "french", "persian", "farsi", "language-learning", "claude"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -22,6 +22,7 @@ classifiers = [
 french-teacher-fa = "french_teacher_fa.server:main"
 
 [project.optional-dependencies]
+voice = ["faster-whisper>=1.1", "sounddevice>=0.5", "numpy"]
 dev = ["pytest>=8", "anyio>=4"]
 
 [tool.hatch.build.targets.wheel]

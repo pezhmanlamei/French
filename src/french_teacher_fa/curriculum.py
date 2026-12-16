@@ -1,8 +1,12 @@
-"""Course map used to link daily class material to a textbook unit.
+"""Course maps: a book-independent CEFR roadmap, and textbook unit maps.
 
-The built-in map follows the table of contents of *Café Crème 1* (Hachette FLE),
-a common A1 textbook in Iranian language institutes. It lists only unit titles
-and topics, never textbook content. Learners using another book can point
+``ROADMAP`` is the teacher's own A1 → B1 progression (stages A1.1 … B1.2),
+aligned with the CEFR (Council of Europe) and common FLE syllabi. Lessons are
+tagged with a stage, whatever book or class the material comes from.
+
+``CAFE_CREME_1`` follows the table of contents of *Café Crème 1* (Hachette FLE),
+a common textbook in Iranian language institutes. It lists only unit titles and
+topics, never textbook content. Learners using another book can point
 ``FRENCH_TEACHER_CURRICULUM`` at a JSON file with the same shape.
 """
 
@@ -300,6 +304,149 @@ CAFE_CREME_1: dict[str, Any] = {
         },
     ],
 }
+
+
+ROADMAP: list[dict[str, Any]] = [
+    {
+        "stage": "A1.1",
+        "title": "Premiers pas — اولین قدم‌ها",
+        "can_do": [
+            "greet, introduce yourself and others, say goodbye",
+            "spell your name, give your nationality, job, phone number",
+            "ask and answer simple personal questions",
+        ],
+        "grammar": [
+            "être, avoir, s'appeler; present of -er verbs",
+            "noun gender and plural; articles le/la/les, un/une/des",
+            "negation ne … pas",
+            "questions: intonation, est-ce que, qu'est-ce que",
+            "tu / vous; subject pronouns",
+        ],
+        "vocabulary": ["greetings", "alphabet", "numbers 0–69", "countries and nationalities", "jobs", "classroom"],
+        "pronunciation": ["French vowels u / ou, é / è", "silent final letters", "liaison (vous‿êtes) and élision (je m'appelle)"],
+        "textbook_units": {"Café Crème 1": ["0", "1", "2"]},
+    },
+    {
+        "stage": "A1.2",
+        "title": "La vie de tous les jours — زندگی روزمره",
+        "can_do": [
+            "talk about family, age, likes and dislikes",
+            "tell the time, make an appointment, give an address",
+            "order food, buy things, ask prices",
+        ],
+        "grammar": [
+            "possessive adjectives",
+            "aller, venir, faire, prendre, vouloir, pouvoir, boire",
+            "partitive du / de la / des and pas de",
+            "à + article (au, aux), de + article (du, des)",
+            "question words où, quand, combien, quel",
+            "futur proche (aller + infinitif); imperative",
+            "il y a; demonstratives ce / cet / cette / ces",
+        ],
+        "vocabulary": ["family", "days, months, seasons, weather", "time and daily routine", "food and meals", "shops, colours, clothes", "numbers 70–1000"],
+        "pronunciation": ["nasal vowels an / on / in", "the French R", "intonation of questions"],
+        "textbook_units": {"Café Crème 1": ["3", "4", "5", "7"]},
+    },
+    {
+        "stage": "A2.1",
+        "title": "Raconter — تعریف کردن",
+        "can_do": [
+            "tell what you did (weekend, holidays, a trip)",
+            "talk about health and give advice",
+            "ask for and give directions, take transport",
+        ],
+        "grammar": [
+            "passé composé with avoir and être; past participle agreement",
+            "pronominal verbs (se lever, s'appeler)",
+            "direct object pronouns le / la / les",
+            "il faut + infinitive; devoir",
+            "time markers: il y a, depuis, pendant, hier, la semaine dernière",
+            "comparatives plus / moins / aussi … que",
+        ],
+        "vocabulary": ["body and health", "sports and leisure", "travel and transport", "city and directions"],
+        "pronunciation": ["je / j'ai / j'étais distinctions", "e muet"],
+        "textbook_units": {"Café Crème 1": ["6", "8", "9", "10"]},
+    },
+    {
+        "stage": "A2.2",
+        "title": "Décrire et se souvenir — توصیف و خاطره",
+        "can_do": [
+            "describe people, places and your childhood",
+            "write a short message or email",
+            "make plans and predictions",
+        ],
+        "grammar": [
+            "imparfait; imparfait vs passé composé",
+            "indirect object pronouns lui / leur; y and en",
+            "futur simple",
+            "relative pronouns qui, que, où",
+            "superlative; bon / meilleur, bien / mieux",
+            "venir de + inf.; être en train de",
+        ],
+        "vocabulary": ["housing", "work and studies", "feelings", "media and technology"],
+        "pronunciation": ["[ə] / [e] / [ɛ] in tenses (je parle / j'ai parlé / je parlais)"],
+        "textbook_units": {"Café Crème 1": ["11", "12", "13", "14", "15", "16"]},
+    },
+    {
+        "stage": "B1.1",
+        "title": "Donner son avis — نظر دادن",
+        "can_do": [
+            "give and justify an opinion",
+            "talk about hypotheses and wishes",
+            "report what someone said",
+        ],
+        "grammar": [
+            "conditionnel présent (politeness, wishes, si + imparfait)",
+            "subjonctif présent after il faut que, vouloir que, emotions",
+            "relative pronoun dont; ce qui / ce que",
+            "plus-que-parfait",
+            "reported speech (discours indirect) in the present",
+            "cause and consequence: parce que, comme, donc, alors, c'est pourquoi",
+        ],
+        "vocabulary": ["news and society", "environment", "education", "opinion expressions"],
+        "pronunciation": ["rhythm and linking in longer sentences"],
+        "textbook_units": {},
+    },
+    {
+        "stage": "B1.2",
+        "title": "Argumenter — استدلال کردن",
+        "can_do": [
+            "argue for and against in a discussion",
+            "write a structured text or formal letter",
+            "understand the main points of radio, TV and articles",
+        ],
+        "grammar": [
+            "gérondif (en + -ant)",
+            "passive voice",
+            "double object pronouns (je le lui donne)",
+            "concession: bien que, même si, pourtant, malgré",
+            "possessive and demonstrative pronouns (le mien, celui-ci)",
+            "logical connectors for argument",
+        ],
+        "vocabulary": ["Francophonie and culture", "work world", "health and science", "formal register"],
+        "pronunciation": ["expressive intonation"],
+        "textbook_units": {},
+    },
+]
+
+
+def find_stages(query: str) -> list[dict[str, Any]]:
+    q = query.strip().lower()
+    out = []
+    for st in ROADMAP:
+        if q == st["stage"].lower():
+            return [st]
+        hay = " ".join([st["title"], *st["can_do"], *st["grammar"], *st["vocabulary"], *st["pronunciation"]]).lower()
+        if q in hay:
+            out.append(st)
+    return out
+
+
+def stage_for_unit(book: str, unit: str) -> str | None:
+    for st in ROADMAP:
+        if str(unit) in st["textbook_units"].get(book, []):
+            return st["stage"]
+    return None
 
 
 def load_curriculum() -> dict[str, Any]:

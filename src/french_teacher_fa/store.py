@@ -77,7 +77,8 @@ CREATE TABLE IF NOT EXISTS exercises (
     options         TEXT NOT NULL DEFAULT '[]',
     answers         TEXT NOT NULL DEFAULT '[]',
     explanation_fa  TEXT NOT NULL DEFAULT '',
-    open_ended      INTEGER NOT NULL DEFAULT 0
+    open_ended      INTEGER NOT NULL DEFAULT 0,
+    audio_text      TEXT
 );
 
 CREATE TABLE IF NOT EXISTS attempts (
@@ -108,6 +109,15 @@ CREATE TABLE IF NOT EXISTS mistakes (
 
 CREATE TABLE IF NOT EXISTS activity (
     day TEXT PRIMARY KEY
+);
+
+CREATE TABLE IF NOT EXISTS plan_progress (
+    plan_id      TEXT PRIMARY KEY,
+    started_at   TEXT NOT NULL,
+    completed_at TEXT,
+    score        REAL,
+    lesson_id    INTEGER REFERENCES lessons(id),
+    set_id       INTEGER REFERENCES exercise_sets(id)
 );
 """
 
@@ -161,7 +171,14 @@ class Store:
         self.conn.row_factory = sqlite3.Row
         self.conn.execute("PRAGMA foreign_keys = ON")
         self.conn.executescript(SCHEMA)
+        self._migrate()
         self.conn.commit()
+
+    def _migrate(self) -> None:
+        """Bring databases made by older versions up to date."""
+        cols = {r["name"] for r in self.conn.execute("PRAGMA table_info(exercises)")}
+        if "audio_text" not in cols:
+            self.conn.execute("ALTER TABLE exercises ADD COLUMN audio_text TEXT")
 
     # ------------------------------------------------------------------ utils
     def today(self) -> date:
@@ -375,7 +392,7 @@ class Store:
             open_ended = bool(ex.get("open_ended")) or ex_type in {"free_writing", "speaking"} or not answers
             self.conn.execute(
                 "INSERT INTO exercises(set_id, number, type, skill, instructions_fa, prompt, options, answers, "
-                "explanation_fa, open_ended) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                "explanation_fa, open_ended, audio_text) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                 (
                     set_id,
                     number,
@@ -387,6 +404,7 @@ class Store:
                     json.dumps(answers, ensure_ascii=False),
                     ex.get("explanation_fa", ""),
                     1 if open_ended else 0,
+                    ex.get("audio_text"),
                 ),
             )
         self._touch_activity()
@@ -407,12 +425,27 @@ class Store:
                 "prompt": ex["prompt"],
                 "options": json.loads(ex["options"]),
                 "open_ended": bool(ex["open_ended"]),
+                "has_audio": bool(ex["audio_text"]),
             }
             if include_answers:
+                item["audio_text"] = ex["audio_text"]
                 item["answers"] = json.loads(ex["answers"])
                 item["explanation_fa"] = ex["explanation_fa"]
             items.append(item)
-        return {"id": s["id"], "lesson_id": s["lesson_id"], "title": s["title"], "exercises": items}
+        out = {"id": s["id"], "lesson_id": s["lesson_id"], "title": s["title"], "exercises": items}
+        audio = {
+            r["number"]: r["audio_text"]
+            for r in self.conn.execute(
+                "SELECT number, audio_text FROM exercises WHERE set_id = ? AND audio_text IS NOT NULL ORDER BY number",
+                (set_id,),
+            )
+        }
+        if audio and not include_answers:
+            out["teacher_only_audio"] = {
+                "note": "Play these with speak() when the learner reaches the item. Do not show the text.",
+                "items": audio,
+            }
+        return out
 
     def check_answers(self, set_id: int, answers: dict[int, str]) -> dict[str, Any] | None:
         s = self.conn.execute("SELECT id FROM exercise_sets WHERE id = ?", (set_id,)).fetchone()
@@ -495,6 +528,35 @@ class Store:
             ).fetchall()
             out.append({"category": c["category"], "count": c["n"], "recent_examples": [dict(e) for e in examples]})
         return out
+
+    # ------------------------------------------------------- lesson-plan log
+    def start_plan(self, plan_id: str, lesson_id: int, set_id: int) -> None:
+        self.conn.execute(
+            "INSERT INTO plan_progress(plan_id, started_at, lesson_id, set_id) VALUES (?,?,?,?) "
+            "ON CONFLICT(plan_id) DO UPDATE SET lesson_id = excluded.lesson_id, set_id = excluded.set_id",
+            (plan_id, _now(), lesson_id, set_id),
+        )
+        self._touch_activity()
+        self.conn.commit()
+
+    def complete_plan(self, plan_id: str, score: float | None = None) -> bool:
+        cur = self.conn.execute(
+            "UPDATE plan_progress SET completed_at = ?, score = ? WHERE plan_id = ?", (_now(), score, plan_id)
+        )
+        self.conn.commit()
+        return cur.rowcount > 0
+
+    def plan_status(self) -> dict[str, dict[str, Any]]:
+        return {
+            r["plan_id"]: {
+                "started_at": r["started_at"],
+                "completed_at": r["completed_at"],
+                "score": r["score"],
+                "lesson_id": r["lesson_id"],
+                "set_id": r["set_id"],
+            }
+            for r in self.conn.execute("SELECT * FROM plan_progress")
+        }
 
     # --------------------------------------------------------------- progress
     def streak(self) -> int:

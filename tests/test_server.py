@@ -18,7 +18,8 @@ async def _flow():
         assert {"start_session", "save_lesson", "create_exercises", "check_answers", "record_feedback"} <= tools
 
         r = await c.call_tool("find_course_unit", {"query": "partitif"})
-        assert r.structured_content["matches"][0]["unit"] == "5"
+        assert r.structured_content["textbook_matches"][0]["unit"] == "5"
+        assert r.structured_content["textbook_matches"][0]["stage"] == "A1.2"
 
         r = await c.call_tool(
             "save_lesson",

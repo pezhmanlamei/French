@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+from pathlib import Path
 from typing import Annotated, Any, Literal
 
 from mcp.server.mcpserver import MCPServer
@@ -15,8 +17,10 @@ from mcp.types import ToolAnnotations
 from pydantic import BaseModel, Field
 
 from . import __version__
-from .curriculum import find_units, load_curriculum
+from .curriculum import ROADMAP, find_stages, find_units, load_curriculum, stage_for_unit
+from . import speech
 from .dictionary import lookup
+from .library import get_plan, load_library, summary
 from .store import Store
 from .teacher import (
     CONVERSATION,
@@ -26,6 +30,7 @@ from .teacher import (
     INSTRUCTIONS,
     MISTAKE_CATEGORIES,
     REVIEW_SESSION,
+    START_CLASS,
 )
 
 ExerciseType = Literal[
@@ -69,6 +74,9 @@ class Exercise(BaseModel):
     )
     explanation_fa: str = Field("", description="Persian explanation shown when the learner gets it wrong.")
     open_ended: bool = Field(False, description="True if the answer cannot be auto-checked (writing, speaking…).")
+    audio_text: str | None = Field(
+        None, description="For dictation / listening items: the French the teacher plays with speak(). Hidden from the learner."
+    )
 
 
 class Answer(BaseModel):
@@ -127,6 +135,7 @@ def create_server(store: Store | None = None) -> MCPServer:
     def update_profile(
         name: str | None = None,
         level: Annotated[str | None, Field(description="CEFR level, e.g. A1")] = None,
+        stage: Annotated[str | None, Field(description="Roadmap stage, e.g. A1.2 (see find_course_unit)")] = None,
         textbook: str | None = None,
         current_unit: Annotated[str | None, Field(description="Unit the class is on now, e.g. '5'")] = None,
         goals: str | None = None,
@@ -134,7 +143,7 @@ def create_server(store: Store | None = None) -> MCPServer:
     ) -> dict[str, Any]:
         """Save or update facts about the learner (only the fields given are changed)."""
         return db().update_profile(
-            name=name, level=level, textbook=textbook, current_unit=current_unit, goals=goals, notes=notes
+            name=name, level=level, stage=stage, textbook=textbook, current_unit=current_unit, goals=goals, notes=notes
         )
 
     # ------------------------------------------------------------- curriculum
@@ -142,19 +151,25 @@ def create_server(store: Store | None = None) -> MCPServer:
     def find_course_unit(
         query: Annotated[
             str | None,
-            Field(description="Unit number ('5'), or a topic/grammar word ('partitif', 'passé composé', 'restaurant'). Empty = list all units."),
+            Field(description="A topic or grammar word ('partitif', 'passé composé', 'restaurant'), a stage ('A2.1') or a textbook unit number ('5'). Empty = overview."),
         ] = None,
     ) -> dict[str, Any]:
-        """Find which textbook unit(s) (default: Café Crème 1) cover a topic, word or grammar point,
-        so today's class material can be linked to the course."""
+        """Place a topic on the learner's path: the CEFR roadmap stage (A1.1 … B1.2, book-independent)
+        and the textbook unit(s) (default Café Crème 1) that cover it."""
         cur = load_curriculum()
         if not query:
             return {
-                "book": cur["book"],
-                "level": cur.get("level"),
+                "roadmap": [{"stage": st["stage"], "title": st["title"], "can_do": st["can_do"]} for st in ROADMAP],
+                "textbook": cur["book"],
                 "units": [{"unit": u["unit"], "title": u["title"], "theme": u.get("theme")} for u in cur["units"]],
             }
-        return {"book": cur["book"], "query": query, "matches": find_units(cur, query)}
+        units = find_units(cur, query)
+        return {
+            "query": query,
+            "roadmap_matches": find_stages(query),
+            "textbook": cur["book"],
+            "textbook_matches": [dict(u, stage=stage_for_unit(cur["book"], u["unit"])) for u in units],
+        }
 
     # ---------------------------------------------------------------- lessons
     @mcp.tool(annotations=WRITE)
@@ -265,7 +280,165 @@ def create_server(store: Store | None = None) -> MCPServer:
         """Progress report: streak, lessons, words learned and mastered, accuracy, top mistake types."""
         return db().progress(days=days)
 
+    # ----------------------------------------------------- leading the class
+    @mcp.tool(annotations=READ)
+    def next_lesson() -> dict[str, Any]:
+        """Decide what to teach today when the learner has brought no material (or asks «what's next?»).
+        Follows the textbook unit in the learner's profile, the lesson library, flashcards due and weak
+        points, and returns an agenda for the class. You lead: follow the agenda unless the learner
+        brings their own material, which always comes first."""
+        s = db()
+        profile = s.get_profile()
+        unit = str(profile.get("current_unit", "0"))
+        status = s.plan_status()
+        plans = load_library()
+        done = {pid for pid, st in status.items() if st["completed_at"]}
+        in_unit = [p for p in plans if p["unit"] == unit]
+        pending = [p for p in in_unit if p["id"] not in done]
+        due = s.count_due()
+        weak = s.mistake_patterns(days=30, limit=3)
+
+        agenda: list[str] = []
+        if due:
+            agenda.append(f"Warm-up: {min(due, 10)} flashcards (get_due_reviews / record_review), say each French answer aloud with speak().")
+        if weak:
+            agenda.append("Mini-drill (3–4 items) on the weakest point: " + weak[0]["category"] + ".")
+        cur = load_curriculum()
+        unit_syllabus = next((u for u in cur["units"] if str(u["unit"]) == unit), None)
+        stage_id = profile.get("stage") or stage_for_unit(cur["book"], unit) or "A1.1"
+        stage = next((st for st in ROADMAP if st["stage"] == stage_id), None)
+        agenda.append(
+            "Before teaching: research the topic on the web (rule, usage, one authentic example or cultural note "
+            "beyond the textbook) and cite the sources."
+        )
+        if pending:
+            plan = pending[0]
+            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan, teach it in Persian, play key words with speak().")
+            recommendation = {"type": "library_plan", "plan": summary(plan)}
+        else:
+            later = [p for p in plans if p["id"] not in done and _after(p["unit"], unit)]
+            agenda.append(
+                f"No ready plan left for unit {unit}: build today's lesson yourself from the unit syllabus below "
+                "(teach, then save_lesson + add_vocabulary + create_exercises). If the unit is finished, give a short "
+                "unit test, then update_profile(current_unit=next unit)."
+            )
+            recommendation = {
+                "type": "build_from_syllabus",
+                "unit_syllabus": unit_syllabus,
+                "roadmap_stage": stage,
+                "next_ready_plan": summary(later[0]) if later else None,
+            }
+        agenda += [
+            "Speaking: 2–3 sentences the learner says aloud; check with listen() if voice is installed, otherwise ask them to type.",
+            "Exercises → check_answers → Persian feedback → record_feedback.",
+            "Wrap-up in Persian: 3 key points + homework; complete_lesson_plan if a plan was used.",
+        ]
+        return {
+            "current_unit": unit,
+            "unit_title": unit_syllabus["title"] if unit_syllabus else None,
+            "roadmap_stage": {"stage": stage["stage"], "title": stage["title"], "can_do": stage["can_do"]} if stage else None,
+            "plans_in_unit": [dict(summary(p), done=p["id"] in done) for p in in_unit],
+            "reviews_due": due,
+            "weak_points": weak,
+            "recommendation": recommendation,
+            "agenda": agenda,
+        }
+
+    @mcp.tool(annotations=READ)
+    def list_lesson_plans(unit: str | None = None) -> dict[str, Any]:
+        """The lesson library (ready-made lesson plans), optionally for one unit, with done/not done."""
+        status = db().plan_status()
+        plans = [p for p in load_library() if unit is None or p["unit"] == str(unit)]
+        return {
+            "plans": [
+                dict(summary(p), done=bool(status.get(p["id"], {}).get("completed_at")), started=p["id"] in status)
+                for p in plans
+            ]
+        }
+
+    @mcp.tool(annotations=WRITE)
+    def begin_lesson_plan(plan_id: str) -> dict[str, Any]:
+        """Start teaching a library lesson plan: returns the full plan (explanation, examples, pitfalls,
+        conversation questions) for you to teach in Persian, adds its words to the flashcard deck, and
+        creates its exercise set (learner version returned under 'exercises'; keep it until after teaching)."""
+        plan = get_plan(plan_id)
+        if plan is None:
+            return {"error": f"No lesson plan '{plan_id}'. Use list_lesson_plans."}
+        s = db()
+        lesson_id = s.save_lesson(
+            title=plan["title"],
+            source_text=f"[lesson plan {plan['id']}]",
+            source="library",
+            summary_fa=" / ".join(plan["objectives_fa"]),
+            grammar_points=plan.get("grammar_points", []),
+            culture_notes=[plan["culture_fa"]] if plan.get("culture_fa") else [],
+            references=plan.get("references", []),
+            unit=plan["unit"],
+        )
+        s.add_vocabulary(plan["vocabulary"], lesson_id=lesson_id)
+        set_id = s.save_exercise_set(f"{plan['title']} — تمرین", plan["exercises"], lesson_id=lesson_id)
+        s.start_plan(plan["id"], lesson_id, set_id)
+        teach = {k: v for k, v in plan.items() if k != "exercises"}
+        return {"lesson_id": lesson_id, "plan": teach, "exercises": s.get_exercise_set(set_id)}
+
+    @mcp.tool(annotations=WRITE)
+    def complete_lesson_plan(plan_id: str, score: Annotated[float | None, Field(ge=0, le=100)] = None) -> dict[str, Any]:
+        """Mark a library lesson plan as done (after its exercises were corrected)."""
+        ok = db().complete_plan(plan_id, score)
+        return {"completed": ok} if ok else {"error": f"Plan '{plan_id}' was never started."}
+
+    # ------------------------------------------------------------------ voice
+    @mcp.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, openWorldHint=True))
+    async def speak(
+        text: Annotated[str, Field(description="What to say. Keep it short: a word, a sentence, a short dialogue line.")],
+        lang: Annotated[Literal["fr", "fa"], Field(description="fr = French voice, fa = Persian voice")] = "fr",
+        slow: Annotated[bool, Field(description="Slower speech for new words and dictation")] = False,
+        male_voice: bool = False,
+    ) -> dict[str, Any]:
+        """Say something aloud on the learner's computer with a natural neural voice (French or Persian).
+        Use it for every new word, model sentences, dictations (listening exercises) and dialogues.
+        Returns the path of the mp3 too (the learner can replay it)."""
+        voice = speech.ALT_VOICES[lang] if male_voice else None
+        try:
+            path = await speech.synthesize(text, lang=lang, slow=slow, voice=voice)
+        except Exception as exc:  # network problems, voice service changes…
+            return {"spoken": False, "error": f"Text-to-speech failed: {exc}. Give the IPA and a Persian-script reading instead."}
+        played = speech.play_file(path) if speech.autoplay_enabled() else False
+        return {"spoken": played, "audio_file": str(path), "text": text, "lang": lang}
+
+    @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False))
+    def listen(
+        expected_text: Annotated[
+            str | None, Field(description="The French sentence the learner was asked to say (for pronunciation checking).")
+        ] = None,
+        seconds: Annotated[float, Field(ge=1, le=60, description="How long to record from the microphone.")] = 6,
+        audio_path: Annotated[
+            str | None, Field(description="Instead of recording: an audio file, e.g. a Telegram voice note (.ogg) or a phone recording.")
+        ] = None,
+    ) -> dict[str, Any]:
+        """Hear the learner speak French: record from the microphone (tell them to start speaking right
+        after calling) or read an audio file, transcribe it offline and, if expected_text is given,
+        compare word by word. Words heard differently or with low confidence point to pronunciation
+        problems: explain them in Persian. Needs the optional 'voice' install."""
+        ok, msg = speech.voice_available()
+        if not ok:
+            return {"error": msg, "fallback": "Ask the learner to use their app's voice dictation, or to type what they said."}
+        try:
+            source = str(Path(audio_path).expanduser()) if audio_path else speech.record(seconds)
+            result = speech.transcribe(source)
+        except Exception as exc:
+            return {"error": f"Could not record or transcribe: {exc}"}
+        if expected_text:
+            result["comparison"] = speech.compare(expected_text, result["heard"])
+            result["expected"] = expected_text
+        return result
+
     # ---------------------------------------------------------------- prompts
+    @mcp.prompt(title="کلاس امروز — Start today's class (the teacher leads)")
+    def start_class() -> str:
+        """No material today? The teacher decides what to teach, runs the class and gives homework."""
+        return START_CLASS
+
     @mcp.prompt(title="درس روزانه — Daily lesson from class material")
     def daily_lesson(content: str, focus: str = "") -> str:
         """Paste today's material from your French class Telegram; the teacher explains it in Persian,
@@ -299,12 +472,24 @@ def create_server(store: Store | None = None) -> MCPServer:
         """The teacher's persona and method (the same text as the server instructions)."""
         return INSTRUCTIONS
 
-    @mcp.resource("teacher://curriculum", title="Course map", mime_type="application/json")
+    @mcp.resource("teacher://roadmap", title="CEFR roadmap A1–B1", mime_type="application/json")
+    def roadmap() -> str:
+        """The teacher's book-independent A1.1 → B1.2 roadmap."""
+        return json.dumps(ROADMAP, ensure_ascii=False, indent=2)
+
+    @mcp.resource("teacher://curriculum", title="Textbook map", mime_type="application/json")
     def curriculum() -> str:
         """The textbook's unit map (default: Café Crème 1)."""
         return json.dumps(load_curriculum(), ensure_ascii=False, indent=2)
 
     return mcp
+
+
+def _after(unit: str, current: str) -> bool:
+    try:
+        return int(unit) > int(current)
+    except ValueError:
+        return unit > current
 
 
 def main() -> None:
@@ -315,6 +500,8 @@ def main() -> None:
     args = parser.parse_args()
     server = create_server()
     if args.http:
+        # Audio would play on the server, not the learner's device.
+        os.environ.setdefault("FRENCH_TEACHER_AUTOPLAY", "0")
         server.run("streamable-http", host=args.host, port=args.port)
     else:
         server.run()

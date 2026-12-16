@@ -2,11 +2,14 @@
 
 **A French teacher for Persian (Farsi) speakers, as an MCP connector for Claude.**
 
-You paste the day's material from your French class (for example from the class Telegram group or
-channel). The teacher explains it **in Persian**, researches it deeper on the web, talks with you
-about it in simple French, gives you exercises, corrects them with feedback, and keeps your
-vocabulary in a spaced-repetition deck. Everything is saved locally, so every lesson builds on your
-history and your recurring mistakes.
+**The teacher leads the class.** Open a chat and it greets you, sets today's agenda from your
+level, your weak points and its lesson library, and teaches, **in Persian**, by text and by voice.
+Paste the day's material from your class (e.g. from the class Telegram group) and that becomes the
+lesson instead. Every session it **researches on the web** (rules, usage, authentic examples,
+culture, with sources), talks with you in simple French, **speaks** new words and sentences aloud,
+**listens** to you speak and points out pronunciation problems, gives exercises, corrects them, and
+keeps your vocabulary in a spaced-repetition deck. Everything is saved locally, so every lesson
+builds on your history and your recurring mistakes.
 
 [فارسی ← README.fa.md](README.fa.md)
 
@@ -26,11 +29,13 @@ Teacher: نمره: ۷۵ از ۱۰۰ — آفرین! سؤال ۳: **pas de café*
 
 | Part | What it does |
 | --- | --- |
-| **MCP server** (`french-teacher-fa`) | 16 tools: session start, learner profile, course map, lessons, vocabulary + Leitner flashcards, exercise sets with a hidden answer key, automatic checking (accent-aware), feedback and mistake log, progress report, Wiktionnaire lookup. 4 prompts (daily lesson, review, conversation, correction) and 3 resources. |
-| **Teaching method** | Built into the server's instructions: speak Persian, research deeper and cite sources, target the classic difficulties of Persian speakers (gender, articles, partitive, être/avoir, u/ou, nasal vowels…). |
+| **MCP server** (`french-teacher-fa`) | 22 tools: session start and class planning (`next_lesson`), lesson library, voice (`speak`, `listen`), learner profile, CEFR roadmap + textbook map, lessons, vocabulary + Leitner flashcards, exercise sets with a hidden answer key (incl. dictations), automatic checking (accent-aware), feedback and mistake log, progress, Wiktionnaire lookup. 5 prompts and 4 resources. |
+| **Teaching method** | Built into the server's instructions: lead the class, speak Persian, research on the web every session and cite sources, target the classic difficulties of Persian speakers (gender, articles, partitive, être/avoir, u/ou, nasal vowels…). |
+| **Lesson library** (`src/french_teacher_fa/lessons/`) | Ready-made, researched lesson plans the teacher can run on its own. It grows after every real class session. Format: [docs/lesson-plan-format.md](docs/lesson-plan-format.md). |
+| **Voice** | Speaks French and Persian with natural neural voices (`edge-tts`, needs internet). Listens through the microphone or a voice-note file and transcribes offline (`faster-whisper`) to check pronunciation word by word. |
 | **Skill** (`skills/french-teacher-fa`) | The same teacher as a Claude skill, for apps that support skills. |
 | **Claude Code plugin** | `.claude-plugin/` + `.mcp.json`: installs the server and the skill together. |
-| **Course map** | Unit map of *Café Crème 1* (A1). Use another book with `FRENCH_TEACHER_CURRICULUM=/path/to/book.json`. |
+| **Course maps** | A book-independent CEFR roadmap A1.1 → B1.2, plus the unit map of *Café Crème 1*. Use another book with `FRENCH_TEACHER_CURRICULUM=/path/to/book.json`. |
 
 Your data stays on your computer in `~/.french-teacher-fa/teacher.db` (SQLite). Set
 `FRENCH_TEACHER_DATA_DIR` to keep it elsewhere, e.g. a synced folder.
@@ -50,20 +55,26 @@ Settings → Developer → **Edit Config**, and add:
   "mcpServers": {
     "french-teacher-fa": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/pezhmanlamei/French", "french-teacher-fa"]
+      "args": ["--from", "git+https://github.com/pezhmanlamei/French",
+               "--with", "faster-whisper", "--with", "sounddevice",
+               "french-teacher-fa"]
     }
   }
 }
 ```
 
-Restart Claude Desktop. In a new chat, click **+ → Add from french-teacher-fa → daily_lesson**, or
-just write «درس امروز» and paste your material.
+Restart Claude Desktop. In a new chat write «کلاس امروز را شروع کن» (or pick the `start_class`
+prompt), or paste your class material with «درس امروز».
+
+The two `--with` lines add listening (speech recognition, about 500 MB on first use for the
+Whisper model). Leave them out if you only want the teacher to speak. Set
+`FRENCH_TEACHER_WHISPER_MODEL=base` in `"env"` for a smaller, faster model.
 
 <details>
 <summary>Without uv (pip / conda)</summary>
 
 ```bash
-pip install git+https://github.com/pezhmanlamei/French
+pip install "french-teacher-fa[voice] @ git+https://github.com/pezhmanlamei/French"
 ```
 
 then in the config use the full path of the Python that has it installed, for example:
@@ -93,22 +104,27 @@ add that URL under Settings → Connectors → Add custom connector. The server 
 own, so anyone with the URL could read your lessons: only do this behind an authenticating proxy
 or for short sessions.
 
-## How a day goes
+## How a class goes
 
 1. **Start**: the teacher calls `start_session` and greets you with your streak, reviews due and weak points.
-2. **Material**: paste the day's Telegram posts. The teacher links them to the textbook unit, researches deeper (Le Robert, Larousse, Wiktionnaire, TV5Monde…) and teaches in Persian.
-3. **Talk**: two or three questions in French about the topic, corrected kindly.
-4. **Exercises**: 6–10 mixed items (fill-in, conjugation, translation fa→fr, word order, multiple choice, a short writing task).
-5. **Feedback**: answers are checked (accent mistakes are spotted separately), explained in Persian, and every mistake is logged by category.
-6. **Review**: due flashcards (Persian → French). Correct answers come back later and later; wrong ones come back tomorrow.
+2. **Agenda**: with no material from you, `next_lesson` picks today's lesson (next plan in the library for your unit/stage, or one built from the roadmap) plus a warm-up review and a drill on your weakest point. If you paste the day's Telegram posts, those become the lesson.
+3. **Research**: every session the teacher searches the web (Le Robert, Larousse, Wiktionnaire, TV5Monde, RFI…) for the rule, usage and an authentic example or cultural note, with sources.
+4. **Teach and talk**: explanation in Persian, new words spoken aloud, then a few questions in French; you answer by typing or by speaking (`listen`).
+5. **Exercises**: 6–10 mixed items (fill-in, conjugation, translation fa→fr, word order, multiple choice, dictation, a short writing task).
+6. **Feedback**: answers are checked (accent mistakes are spotted separately), explained in Persian, and every mistake is logged by category.
+7. **Review**: due flashcards (Persian → French). Correct answers come back later and later; wrong ones come back tomorrow.
 
 ## Tools
 
 | Tool | Purpose |
 | --- | --- |
 | `start_session` | Profile, streak, reviews due, weak points, last lesson |
+| `next_lesson` | Today's agenda: what to teach next and in what order |
+| `list_lesson_plans`, `begin_lesson_plan`, `complete_lesson_plan` | Run lessons from the library |
+| `speak` | Say French or Persian aloud (neural voice, optional slow speed) |
+| `listen` | Record the learner (or read a voice note), transcribe, compare with the expected sentence |
 | `update_profile` | Name, level, textbook, current unit, goals, notes |
-| `find_course_unit` | Which textbook unit covers a topic or grammar point |
+| `find_course_unit` | Where a topic sits: CEFR roadmap stage and textbook unit |
 | `save_lesson`, `list_lessons`, `get_lesson` | Lesson archive (original material + analysis + sources) |
 | `add_vocabulary`, `search_vocabulary` | Word notebook with Persian meanings, IPA, gender, examples |
 | `get_due_reviews`, `record_review` | Leitner spaced repetition (6 boxes: 1, 2, 4, 8, 16, 35 days) |
@@ -127,7 +143,8 @@ npx @modelcontextprotocol/inspector french-teacher-fa   # try the tools by hand
 ```
 
 The teacher's personality and method live in `src/french_teacher_fa/teacher.py`; edit it to change
-how it teaches. Contributions welcome, especially course maps for other textbooks
+how it teaches. Contributions welcome, especially lesson plans (see
+[docs/lesson-plan-format.md](docs/lesson-plan-format.md)) and course maps for other textbooks
 (Alter Ego, Édito, Saison, Cosmopolite…).
 
 ## License
