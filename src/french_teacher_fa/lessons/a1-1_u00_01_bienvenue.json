@@ -8,21 +8,42 @@
   "objectives_fa": [
     "سلام و خداحافظی کردن، رسمی و خودمانی",
     "معرفی خود: اسم، ملیت",
-    "پرسیدن حال و اسم دیگران با tu و vous"
+    "پرسیدن حال و اسم دیگران با tu و vous",
+    "گفتن «من … هستم» با je suis / tu es / vous êtes"
   ],
   "grammar_points": [
     "s'appeler au présent : je m'appelle, tu t'appelles, vous vous appelez",
+    "être : je suis, tu es, vous êtes",
     "tu / vous",
     "élision (je → m', t') et liaison (vous‿appelez)",
     "question par intonation : Ça va ?"
   ],
-  "explanation_fa": "### سلام کردن\n- **Bonjour** در طول روز، هم برای آشنا و هم غریبه. همیشه امن است.\n- **Bonsoir** از عصر به بعد، وقتی *می‌رسید* (مثل «عصر بخیر»).\n- **Bonne nuit** فقط وقتی کسی می‌خواهد *بخوابد*؛ برای سلام کردن نیست.\n- **Salut** خودمانی است (با دوستان و هم‌کلاسی‌ها) و هم «سلام» است هم «خداحافظ».\n- **Au revoir** خداحافظ معمولی.\n\nبعد از Bonjour مؤدبانه است بگویید **madame** یا **monsieur**: **Bonjour, madame.**\n\n### معرفی خود\nفعل **s'appeler** یعنی «نامیده شدن». فرانسوی‌ها نمی‌گویند «اسم من … است»؛ می‌گویند «من خودم را … می‌نامم»:\n- **Je m'appelle Sara.** — اسم من سارا است.\n- **Tu t'appelles comment ?** — اسمت چیه؟ (خودمانی)\n- **Comment vous appelez-vous ?** — اسم شما چیست؟ (رسمی)\n\nدقت کنید: **m'appelle** با دو l نوشته می‌شود ولی **appelez** با یک l.\n\n### tu و vous\nدرست مثل «تو» و «شما» در فارسی: **tu** برای دوست، خانواده، بچه‌ها و هم‌کلاسی‌ها؛ **vous** برای غریبه‌ها، بزرگ‌ترها، استاد و محیط کار. **vous** جمع هم هست («شماها»). اگر شک دارید، **vous** بگویید.\n\n### حال‌پرسی\n- **Comment allez-vous ?** — حالتان چطور است؟ (رسمی) → **Très bien, merci. Et vous ?**\n- **Ça va ?** — خوبی؟ (خودمانی) → **Ça va (bien), merci. Et toi ?**\nدر **Ça va ?** سؤال فقط با بالا بردن آهنگ صدا در آخر جمله ساخته می‌شود.",
+  "explanation_fa": "### سلام کردن\n- **Bonjour** در طول روز، هم برای آشنا و هم غریبه. همیشه امن است.\n- **Bonsoir** از عصر به بعد، وقتی *می‌رسید* (مثل «عصر بخیر»).\n- **Bonne nuit** فقط وقتی کسی می‌خواهد *بخوابد*؛ برای سلام کردن نیست.\n- **Salut** خودمانی است (با دوستان و هم‌کلاسی‌ها) و هم «سلام» است هم «خداحافظ».\n- **Au revoir** خداحافظ معمولی.\n\nبعد از Bonjour مؤدبانه است بگویید **madame** یا **monsieur**: **Bonjour, madame.**\n\n### معرفی خود\nفعل **s'appeler** یعنی «نامیده شدن». فرانسوی‌ها نمی‌گویند «اسم من … است»؛ می‌گویند «من خودم را … می‌نامم»:\n- **Je m'appelle Sara.** — اسم من سارا است.\n- **Tu t'appelles comment ?** — اسمت چیه؟ (خودمانی)\n- **Comment vous appelez-vous ?** — اسم شما چیست؟ (رسمی)\n\nدقت کنید: **m'appelle** با دو l نوشته می‌شود ولی **appelez** با یک l.\n\n### tu و vous\nدرست مثل «تو» و «شما» در فارسی: **tu** برای دوست، خانواده، بچه‌ها و هم‌کلاسی‌ها؛ **vous** برای غریبه‌ها، بزرگ‌ترها، استاد و محیط کار. **vous** جمع هم هست («شماها»). اگر شک دارید، **vous** بگویید.\n\n### حال‌پرسی\n- **Comment allez-vous ?** — حالتان چطور است؟ (رسمی) → **Très bien, merci. Et vous ?**\n- **Ça va ?** — خوبی؟ (خودمانی) → **Ça va (bien), merci. Et toi ?**\nدر **Ça va ?** سؤال فقط با بالا بردن آهنگ صدا در آخر جمله ساخته می‌شود.\n\n### من هستم، تو هستی، شما هستید\nفعل **être** یعنی «بودن» (مثل to be در انگلیسی). امروز فقط سه صیغه‌اش را لازم داریم:\n- **Je suis** — من هستم → **Je suis étudiant.** (من دانشجو هستم)\n- **Tu es** — تو هستی → **Tu es iranienne ?** (تو ایرانی هستی؟)\n- **Vous êtes** — شما هستید → **Vous êtes Madame Martin ?** (شما خانم مارتن هستید؟)\n\nدر فرانسه هم مثل فارسی فعل‌ها شش صیغه دارند؛ بقیه‌ی صیغه‌های être در درس‌های بعد می‌آید. نکته‌ی تلفظ: **vous‿êtes** با liaison خوانده می‌شود: «وو زِت».",
   "examples": [
-    {"fr": "Bonjour, monsieur. Je m'appelle Ali.", "fa": "سلام آقا. اسم من علی است."},
-    {"fr": "— Comment vous appelez-vous ? — Je m'appelle Marie Dupont.", "fa": "— اسم شما چیست؟ — اسم من ماری دوپون است."},
-    {"fr": "— Salut ! Ça va ? — Ça va, merci. Et toi ?", "fa": "— سلام! خوبی؟ — خوبم، ممنون. تو چطوری؟"},
-    {"fr": "Je suis iranien. / Je suis iranienne.", "fa": "من ایرانی هستم. (مرد / زن)"},
-    {"fr": "Enchanté ! / Enchantée !", "fa": "خوشوقتم! (گوینده‌ی مرد / زن)"}
+    {
+      "fr": "Bonjour, monsieur. Je m'appelle Ali.",
+      "fa": "سلام آقا. اسم من علی است."
+    },
+    {
+      "fr": "— Comment vous appelez-vous ? — Je m'appelle Marie Dupont.",
+      "fa": "— اسم شما چیست؟ — اسم من ماری دوپون است."
+    },
+    {
+      "fr": "— Salut ! Ça va ? — Ça va, merci. Et toi ?",
+      "fa": "— سلام! خوبی؟ — خوبم، ممنون. تو چطوری؟"
+    },
+    {
+      "fr": "Je suis iranien. / Je suis iranienne.",
+      "fa": "من ایرانی هستم. (مرد / زن)"
+    },
+    {
+      "fr": "Enchanté ! / Enchantée !",
+      "fa": "خوشوقتم! (گوینده‌ی مرد / زن)"
+    },
+    {
+      "fr": "— Vous êtes Monsieur Martin ? — Oui, je suis Pierre Martin.",
+      "fa": "— شما آقای مارتن هستید؟ — بله، من پی‌یر مارتن هستم."
+    }
   ],
   "pitfalls_fa": [
     "حرف آخر را تلفظ نکنید: salut ≈ «سالو» نه «سالوت»، s'il vous plaît ≈ «سیل وو پْله».",
@@ -47,39 +68,278 @@
     "Au revoir, monsieur. Bonne soirée !"
   ],
   "vocabulary": [
-    {"french": "bonjour", "persian": "سلام؛ روز بخیر", "ipa": "/bɔ̃.ʒuʁ/", "part_of_speech": "interjection", "example_fr": "Bonjour, madame !", "example_fa": "سلام خانم!", "notes": "تلفظ تقریبی: «بُن‌ژور»"},
-    {"french": "bonsoir", "persian": "عصر بخیر؛ شب بخیر (هنگام رسیدن)", "ipa": "/bɔ̃.swaʁ/", "part_of_speech": "interjection", "notes": "«بُن‌سوآر» — برای سلام از عصر به بعد"},
-    {"french": "bonne nuit", "persian": "شب بخیر (هنگام خواب)", "ipa": "/bɔn nɥi/", "part_of_speech": "expression"},
-    {"french": "salut", "persian": "سلام / خداحافظ (خودمانی)", "ipa": "/sa.ly/", "part_of_speech": "interjection", "notes": "«سالو»؛ t آخر خوانده نمی‌شود"},
-    {"french": "au revoir", "persian": "خداحافظ", "ipa": "/o ʁə.vwaʁ/", "part_of_speech": "expression"},
-    {"french": "merci", "persian": "ممنون؛ متشکرم", "ipa": "/mɛʁ.si/", "part_of_speech": "interjection"},
-    {"french": "s'il vous plaît", "persian": "لطفاً (رسمی)", "ipa": "/sil vu plɛ/", "part_of_speech": "expression", "notes": "خودمانی: s'il te plaît"},
-    {"french": "monsieur", "persian": "آقا", "ipa": "/mə.sjø/", "part_of_speech": "nom", "gender": "m", "notes": "«مُسیُو»؛ نوشتن مخفف: M."},
-    {"french": "madame", "persian": "خانم", "ipa": "/ma.dam/", "part_of_speech": "nom", "gender": "f", "notes": "نوشتن مخفف: Mme"},
-    {"french": "je m'appelle…", "persian": "اسم من … است", "ipa": "/ʒə ma.pɛl/", "part_of_speech": "expression", "example_fr": "Je m'appelle Sara.", "example_fa": "اسم من سارا است."},
-    {"french": "Comment vous appelez-vous ?", "persian": "اسم شما چیست؟ (رسمی)", "ipa": "/kɔ.mɑ̃ vu.z‿a.ple vu/", "part_of_speech": "expression"},
-    {"french": "Tu t'appelles comment ?", "persian": "اسمت چیه؟ (خودمانی)", "ipa": "/ty ta.pɛl kɔ.mɑ̃/", "part_of_speech": "expression"},
-    {"french": "Comment allez-vous ?", "persian": "حالتان چطور است؟", "ipa": "/kɔ.mɑ̃.t‿a.le vu/", "part_of_speech": "expression"},
-    {"french": "Ça va ?", "persian": "خوبی؟ / روبه‌راهی؟", "ipa": "/sa va/", "part_of_speech": "expression", "example_fr": "Ça va bien, merci.", "example_fa": "خوبم، ممنون."},
-    {"french": "enchanté(e)", "persian": "خوشوقتم", "ipa": "/ɑ̃.ʃɑ̃.te/", "part_of_speech": "adjectif", "notes": "گوینده‌ی زن: enchantée (تلفظ یکسان)"},
-    {"french": "iranien / iranienne", "persian": "ایرانی (مرد / زن)", "ipa": "/i.ʁa.njɛ̃/ /i.ʁa.njɛn/", "part_of_speech": "adjectif", "notes": "صفت ملیت با حرف کوچک؛ اسم مردم با حرف بزرگ: les Iraniens"},
-    {"french": "et vous ? / et toi ?", "persian": "و شما؟ / و تو؟", "ipa": "/e vu/ /e twa/", "part_of_speech": "expression"}
+    {
+      "french": "bonjour",
+      "persian": "سلام؛ روز بخیر",
+      "ipa": "/bɔ̃.ʒuʁ/",
+      "part_of_speech": "interjection",
+      "example_fr": "Bonjour, madame !",
+      "example_fa": "سلام خانم!",
+      "notes": "تلفظ تقریبی: «بُن‌ژور»"
+    },
+    {
+      "french": "bonsoir",
+      "persian": "عصر بخیر؛ شب بخیر (هنگام رسیدن)",
+      "ipa": "/bɔ̃.swaʁ/",
+      "part_of_speech": "interjection",
+      "notes": "«بُن‌سوآر» — برای سلام از عصر به بعد"
+    },
+    {
+      "french": "bonne nuit",
+      "persian": "شب بخیر (هنگام خواب)",
+      "ipa": "/bɔn nɥi/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "salut",
+      "persian": "سلام / خداحافظ (خودمانی)",
+      "ipa": "/sa.ly/",
+      "part_of_speech": "interjection",
+      "notes": "«سالو»؛ t آخر خوانده نمی‌شود"
+    },
+    {
+      "french": "au revoir",
+      "persian": "خداحافظ",
+      "ipa": "/o ʁə.vwaʁ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "merci",
+      "persian": "ممنون؛ متشکرم",
+      "ipa": "/mɛʁ.si/",
+      "part_of_speech": "interjection"
+    },
+    {
+      "french": "s'il vous plaît",
+      "persian": "لطفاً (رسمی)",
+      "ipa": "/sil vu plɛ/",
+      "part_of_speech": "expression",
+      "notes": "خودمانی: s'il te plaît"
+    },
+    {
+      "french": "monsieur",
+      "persian": "آقا",
+      "ipa": "/mə.sjø/",
+      "part_of_speech": "nom",
+      "gender": "m",
+      "notes": "«مُسیُو»؛ نوشتن مخفف: M."
+    },
+    {
+      "french": "madame",
+      "persian": "خانم",
+      "ipa": "/ma.dam/",
+      "part_of_speech": "nom",
+      "gender": "f",
+      "notes": "نوشتن مخفف: Mme"
+    },
+    {
+      "french": "je m'appelle…",
+      "persian": "اسم من … است",
+      "ipa": "/ʒə ma.pɛl/",
+      "part_of_speech": "expression",
+      "example_fr": "Je m'appelle Sara.",
+      "example_fa": "اسم من سارا است."
+    },
+    {
+      "french": "Comment vous appelez-vous ?",
+      "persian": "اسم شما چیست؟ (رسمی)",
+      "ipa": "/kɔ.mɑ̃ vu.z‿a.ple vu/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "Tu t'appelles comment ?",
+      "persian": "اسمت چیه؟ (خودمانی)",
+      "ipa": "/ty ta.pɛl kɔ.mɑ̃/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "Comment allez-vous ?",
+      "persian": "حالتان چطور است؟",
+      "ipa": "/kɔ.mɑ̃.t‿a.le vu/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "Ça va ?",
+      "persian": "خوبی؟ / روبه‌راهی؟",
+      "ipa": "/sa va/",
+      "part_of_speech": "expression",
+      "example_fr": "Ça va bien, merci.",
+      "example_fa": "خوبم، ممنون."
+    },
+    {
+      "french": "enchanté(e)",
+      "persian": "خوشوقتم",
+      "ipa": "/ɑ̃.ʃɑ̃.te/",
+      "part_of_speech": "adjectif",
+      "notes": "گوینده‌ی زن: enchantée (تلفظ یکسان)"
+    },
+    {
+      "french": "iranien / iranienne",
+      "persian": "ایرانی (مرد / زن)",
+      "ipa": "/i.ʁa.njɛ̃/ /i.ʁa.njɛn/",
+      "part_of_speech": "adjectif",
+      "notes": "صفت ملیت با حرف کوچک؛ اسم مردم با حرف بزرگ: les Iraniens"
+    },
+    {
+      "french": "et vous ? / et toi ?",
+      "persian": "و شما؟ / و تو؟",
+      "ipa": "/e vu/ /e twa/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "je suis",
+      "persian": "من هستم",
+      "ipa": "/ʒə sɥi/",
+      "part_of_speech": "verbe (être)",
+      "example_fr": "Je suis étudiant.",
+      "example_fa": "من دانشجو هستم.",
+      "notes": "«ژُ سوئی»"
+    },
+    {
+      "french": "tu es",
+      "persian": "تو هستی",
+      "ipa": "/ty ɛ/",
+      "part_of_speech": "verbe (être)"
+    },
+    {
+      "french": "vous êtes",
+      "persian": "شما هستید",
+      "ipa": "/vu.z‿ɛt/",
+      "part_of_speech": "verbe (être)",
+      "notes": "liaison: «وو زِت»"
+    },
+    {
+      "french": "oui / non",
+      "persian": "بله / نه",
+      "ipa": "/wi/ /nɔ̃/",
+      "part_of_speech": "adverbe"
+    }
   ],
   "exercises": [
-    {"type": "multiple_choice", "skill": "vocabulary", "instructions_fa": "ساعت ۸ شب به مهمانی دوستتان می‌رسید. چه می‌گویید؟", "prompt": "À 20 h, vous arrivez chez un ami : …", "options": ["Bonjour", "Bonsoir", "Bonne nuit"], "answers": ["Bonsoir"], "explanation_fa": "هنگام رسیدن در شب Bonsoir می‌گوییم؛ Bonne nuit فقط قبل از خواب است."},
-    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "جای خالی را پر کنید.", "prompt": "Je ___ Sara.", "answers": ["m'appelle"], "explanation_fa": "je + appelle → je m'appelle (با دو l)."},
-    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "جای خالی را پر کنید.", "prompt": "Comment vous ___-vous ?", "answers": ["appelez"], "explanation_fa": "با vous فعل appelez است (با یک l)."},
-    {"type": "multiple_choice", "skill": "culture", "instructions_fa": "از استادتان حالش را می‌پرسید. کدام مناسب‌تر است؟", "prompt": "Vous parlez à votre professeur : …", "options": ["Salut, ça va ?", "Bonjour, comment allez-vous ?"], "answers": ["Bonjour, comment allez-vous ?"], "explanation_fa": "با استاد رسمی صحبت می‌کنیم: vous و Bonjour."},
-    {"type": "translation_fa_to_fr", "skill": "writing", "instructions_fa": "به فرانسه ترجمه کنید (گوینده مرد است).", "prompt": "اسم من علی است و ایرانی هستم.", "answers": ["Je m'appelle Ali et je suis iranien", "Je m'appelle Ali. Je suis iranien", "Je m'appelle Ali, je suis iranien"], "explanation_fa": "Je m'appelle … ؛ ملیت با être: je suis iranien (مرد) / iranienne (زن)."},
-    {"type": "word_order", "skill": "grammar", "instructions_fa": "کلمه‌ها را مرتب کنید تا یک سؤال خودمانی بسازید.", "prompt": "comment / t'appelles / tu", "answers": ["Tu t'appelles comment ?", "Comment tu t'appelles ?"], "explanation_fa": "در گفتار خودمانی کلمه‌ی پرسشی می‌تواند آخر یا اول بیاید."},
-    {"type": "dictation", "skill": "listening", "instructions_fa": "به جمله گوش کنید و آن را بنویسید.", "prompt": "🔊 Écoutez et écrivez la phrase.", "audio_text": "Bonjour madame, comment allez-vous ?", "answers": ["Bonjour madame, comment allez-vous ?", "Bonjour, madame, comment allez-vous ?", "Bonjour madame. Comment allez-vous ?"], "explanation_fa": "در comment‿allez بین دو کلمه صدای «ت» شنیده می‌شود (liaison): «کُمان تالِه وو»."},
-    {"type": "true_false", "skill": "culture", "instructions_fa": "درست یا غلط؟", "prompt": "En France, on dit « bonjour » quand on entre dans une boulangerie.", "options": ["vrai", "faux"], "answers": ["vrai"], "explanation_fa": "سلام کردن هنگام ورود به مغازه در فرانسه تقریباً واجب است."},
-    {"type": "free_writing", "skill": "writing", "instructions_fa": "در ۳ جمله خودتان را معرفی کنید: سلام، اسم، ملیت، و حال‌پرسی از مخاطب.", "prompt": "Présentez-vous en 3 phrases.", "open_ended": true, "explanation_fa": "نمونه: Bonjour ! Je m'appelle … Je suis iranien(ne). Et vous, comment allez-vous ?"}
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "ساعت ۸ شب به مهمانی دوستتان می‌رسید. چه می‌گویید؟",
+      "prompt": "À 20 h, vous arrivez chez un ami : …",
+      "options": [
+        "Bonjour",
+        "Bonsoir",
+        "Bonne nuit"
+      ],
+      "answers": [
+        "Bonsoir"
+      ],
+      "explanation_fa": "هنگام رسیدن در شب Bonsoir می‌گوییم؛ Bonne nuit فقط قبل از خواب است."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "جای خالی را پر کنید.",
+      "prompt": "Je ___ Sara.",
+      "answers": [
+        "m'appelle"
+      ],
+      "explanation_fa": "je + appelle → je m'appelle (با دو l)."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "جای خالی را پر کنید.",
+      "prompt": "Comment vous ___-vous ?",
+      "answers": [
+        "appelez"
+      ],
+      "explanation_fa": "با vous فعل appelez است (با یک l)."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با شکل درست être کامل کنید.",
+      "prompt": "Vous ___ Madame Dupont ?",
+      "answers": [
+        "êtes"
+      ],
+      "explanation_fa": "vous → êtes (با ê کلاهک‌دار)."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "culture",
+      "instructions_fa": "از استادتان حالش را می‌پرسید. کدام مناسب‌تر است؟",
+      "prompt": "Vous parlez à votre professeur : …",
+      "options": [
+        "Salut, ça va ?",
+        "Bonjour, comment allez-vous ?"
+      ],
+      "answers": [
+        "Bonjour, comment allez-vous ?"
+      ],
+      "explanation_fa": "با استاد رسمی صحبت می‌کنیم: vous و Bonjour."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید (گوینده مرد است).",
+      "prompt": "اسم من علی است و ایرانی هستم.",
+      "answers": [
+        "Je m'appelle Ali et je suis iranien",
+        "Je m'appelle Ali. Je suis iranien",
+        "Je m'appelle Ali, je suis iranien"
+      ],
+      "explanation_fa": "Je m'appelle … ؛ ملیت با être: je suis iranien (مرد) / iranienne (زن)."
+    },
+    {
+      "type": "word_order",
+      "skill": "grammar",
+      "instructions_fa": "کلمه‌ها را مرتب کنید تا یک سؤال خودمانی بسازید.",
+      "prompt": "comment / t'appelles / tu",
+      "answers": [
+        "Tu t'appelles comment ?",
+        "Comment tu t'appelles ?"
+      ],
+      "explanation_fa": "در گفتار خودمانی کلمه‌ی پرسشی می‌تواند آخر یا اول بیاید."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "به جمله گوش کنید و آن را بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez la phrase.",
+      "audio_text": "Bonjour madame, comment allez-vous ?",
+      "answers": [
+        "Bonjour madame, comment allez-vous ?",
+        "Bonjour, madame, comment allez-vous ?",
+        "Bonjour madame. Comment allez-vous ?"
+      ],
+      "explanation_fa": "در comment‿allez بین دو کلمه صدای «ت» شنیده می‌شود (liaison): «کُمان تالِه وو»."
+    },
+    {
+      "type": "true_false",
+      "skill": "culture",
+      "instructions_fa": "درست یا غلط؟",
+      "prompt": "En France, on dit « bonjour » quand on entre dans une boulangerie.",
+      "options": [
+        "vrai",
+        "faux"
+      ],
+      "answers": [
+        "vrai"
+      ],
+      "explanation_fa": "سلام کردن هنگام ورود به مغازه در فرانسه تقریباً واجب است."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "در ۳ جمله خودتان را معرفی کنید: سلام، اسم، ملیت، و حال‌پرسی از مخاطب.",
+      "prompt": "Présentez-vous en 3 phrases.",
+      "open_ended": true,
+      "explanation_fa": "نمونه: Bonjour ! Je m'appelle … Je suis iranien(ne). Et vous, comment allez-vous ?"
+    }
   ],
   "references": [
     "https://www.connexionfrance.com/practical/make-sense-of-la-bise-and-other-greetings/510790",
     "https://ecampusontario.pressbooks.pub/french/chapter/1-2-greetings/",
     "https://human.libretexts.org/Courses/Chabot_College/French/FRNC_1A%3A_Beginning_French/01%3A_Bonjour/1.03%3A_Comment_se_presenter",
-    "https://fr.wiktionary.org/wiki/bonjour"
-  ]
+    "https://fr.wiktionary.org/wiki/bonjour",
+    "https://fr.wiktionary.org/wiki/%C3%AAtre"
+  ],
+  "class_session": 1
 }

@@ -97,3 +97,29 @@ def test_old_database_is_migrated(tmp_path):
     s = Store(db)
     cols = {r["name"] for r in s.conn.execute("PRAGMA table_info(exercises)")}
     assert "audio_text" in cols
+
+
+async def _sessions():
+    async with Client(create_server(Store(":memory:"))) as c:
+        r = (await c.call_tool("find_course_unit", {"query": "جلسه 3"})).structured_content
+        assert r["class_session"]["unit"] == "1"
+        r = (await c.call_tool("find_course_unit", {"query": "session 15"})).structured_content
+        assert any("partitive" in t for t in r["class_session"]["topics"])
+        await c.call_tool("update_profile", {"current_unit": "1"})
+        r = (await c.call_tool("next_lesson", {})).structured_content
+        assert [s["session"] for s in r["class_sessions_for_unit"]] == [2, 3, 4]
+        assert r["recommendation"]["plan"]["id"] == "a1-1_u01_01_jaime"
+
+
+def test_term_sessions_and_unit_order():
+    anyio.run(_sessions)
+
+
+def test_every_plan_session_matches_its_unit():
+    from french_teacher_fa.curriculum import A1_TERM_SESSIONS
+
+    by_session = {s["session"]: s["unit"] for s in A1_TERM_SESSIONS}
+    assert sorted(by_session) == list(range(1, 25))
+    for p in load_library():
+        if "class_session" in p:
+            assert by_session[p["class_session"]] == p["unit"], p["id"]

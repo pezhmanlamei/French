@@ -12,6 +12,7 @@ same `id` replaces the built-in one.
 | `stage` | yes* | CEFR roadmap stage: `A1.1` … `B1.2` |
 | `unit` | yes | Textbook unit it fits (`"0"`–`"16"` for Café Crème 1), or the stage again if none |
 | `order` | yes | Order inside the unit (1, 2, …) |
+| `class_session` | no | Session of the 24-session A1 term it corresponds to (see `A1_TERM_SESSIONS` in `curriculum.py`) |
 | `title` | yes | French title |
 | `level` | no | `A1`, `A2`, `B1` |
 | `objectives_fa` | yes | What the learner will be able to do, in Persian |

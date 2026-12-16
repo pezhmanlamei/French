@@ -449,6 +449,41 @@ def stage_for_unit(book: str, unit: str) -> str | None:
     return None
 
 
+# A typical 24-session A1 term built on Café Crème 1, units 0–8 (one session ≈ 90 minutes of
+# study). Summarised in our own words from a real online class's session plan; page numbers refer
+# to the student book. The teacher uses it to know what a class covers at a given session.
+A1_TERM_SESSIONS: list[dict[str, Any]] = [
+    {"session": 1, "unit": "0", "pages": "6–8", "topics": ["greeting: bonjour, comment allez-vous", "introducing yourself: je suis / tu es / vous êtes", "classroom words"]},
+    {"session": 2, "unit": "1", "pages": "10–13", "topics": ["j'aime / je n'aime pas + noun", "noun gender: learn every noun with its article", "accents are compulsory in writing", "reacting: génial !, super !"]},
+    {"session": 3, "unit": "1", "pages": "13–15", "topics": ["alphabet and spelling", "the accents", "-er verbs in the present", "negation ne … pas", "yes/no questions", "plural of nouns", "definite articles le, la, l', les"]},
+    {"session": 4, "unit": "1", "pages": "16–17", "topics": ["dialogue practice: likes and dislikes", "tu or vous", "moi, toi, vous"]},
+    {"session": 5, "unit": "2", "pages": "18–19", "topics": ["identity: name, job, nationality", "jobs and workplaces"]},
+    {"session": 6, "unit": "2", "pages": "20–23", "topics": ["questions about identity", "être in the present", "-er verbs (all persons)", "indefinite articles un, une, des"]},
+    {"session": 7, "unit": "2", "pages": "24–27", "topics": ["dialogues: meeting people", "nationality adjectives (masculine / feminine)", "review of units 1–2"]},
+    {"session": 8, "unit": "3", "pages": "28–30", "topics": ["a festival and informal meetings", "the weather", "days of the week", "numbers 0–100"]},
+    {"session": 9, "unit": "3", "pages": "31", "topics": ["family", "introducing people", "avoir in the present", "possessive adjectives"]},
+    {"session": 10, "unit": "3", "pages": "32–35", "topics": ["de + article (du, de la, de l', des)", "c'est … / qui est-ce ?", "saying the date"]},
+    {"session": 11, "unit": "4", "pages": "36–38", "topics": ["phone calls", "making an appointment", "leaving a message", "telling the time"]},
+    {"session": 12, "unit": "4", "pages": "39–41", "topics": ["times of day", "à + article (au, à la, à l', aux)", "imperative of -er verbs", "aller and prendre", "questions with où and quand"]},
+    {"session": 13, "unit": "4", "pages": "42–46", "topics": ["dialogues: arranging to meet", "addresses", "culture: French spaces and cities"]},
+    {"session": 14, "unit": "5", "pages": "48–51", "topics": ["food and meals", "at the restaurant: ordering", "inviting someone"]},
+    {"session": 15, "unit": "5", "pages": "52–55", "topics": ["partitive du, de la, des", "zero quantity: pas de", "quel / quelle", "stressed pronouns moi, toi, lui, elle", "manger, boire, venir", "on = nous"]},
+    {"session": 16, "unit": "6", "pages": "56–58", "topics": ["feeling ill", "at the doctor's", "sports and age"]},
+    {"session": 17, "unit": "6", "pages": "59–60", "topics": ["quantities", "faire and dire", "past participles", "the human body", "passé composé with avoir"]},
+    {"session": 18, "unit": "6", "pages": "61–65", "topics": ["the pronoun en", "dialogues: health advice, il faut", "review of units 5–6"]},
+    {"session": 19, "unit": "7", "pages": "66–68", "topics": ["colours", "shopping in a department store", "trying clothes on"]},
+    {"session": 20, "unit": "7", "pages": "69–70", "topics": ["clothes, sizes and shoe sizes", "demonstratives ce, cet, cette, ces", "choisir, finir (present and passé composé)", "acheter, payer", "je pense que …"]},
+    {"session": 21, "unit": "7", "pages": "71–73", "topics": ["ordinal numbers", "beaucoup, très, trop, assez", "personal pronouns", "other negations: ne … rien, personne, plus, jamais"]},
+    {"session": 22, "unit": "8", "pages": "74–76", "topics": ["at the train station", "buying a return ticket", "talking about holidays"]},
+    {"session": 23, "unit": "8", "pages": "77–79", "topics": ["leisure activities", "tout, toute, tous, toutes", "frequency: souvent, rarement…", "partir, descendre, sortir", "pouvoir, vouloir, devoir", "passé composé with être", "adjective agreement"]},
+    {"session": 24, "unit": "8", "pages": "80–84", "topics": ["dialogues: travel stories", "culture: colours of France", "end-of-term review"]},
+]
+
+
+def sessions_for_unit(unit: str) -> list[dict[str, Any]]:
+    return [s for s in A1_TERM_SESSIONS if s["unit"] == str(unit)]
+
+
 def load_curriculum() -> dict[str, Any]:
     path = os.environ.get("FRENCH_TEACHER_CURRICULUM")
     if path:

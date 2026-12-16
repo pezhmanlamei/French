@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+- A1 term map: what each of the 24 sessions of a typical Café Crème 1 A1 term (units 0–8) covers;
+  `find_course_unit("session 5")`, and `next_lesson` shows the sessions of the current unit.
+- Lesson library: sessions 1–3 as full researched plans (greetings and être; likes, noun gender and
+  accents; alphabet, -er verbs, negation, questions, plural).
+
 ## 0.2.0
 - The teacher leads the class: `next_lesson` builds today's agenda (review, weak-point drill,
   main lesson, speaking, exercises, wrap-up); `start_class` prompt.

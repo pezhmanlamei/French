@@ -1,0 +1,86 @@
+{
+  "id": "a1-1_u01_01_jaime",
+  "stage": "A1.1",
+  "unit": "1",
+  "order": 1,
+  "class_session": 2,
+  "level": "A1",
+  "title": "J'aime, je n'aime pas — les goûts et le genre des noms",
+  "objectives_fa": [
+    "گفتن اینکه چه چیزی را دوست داریم یا دوست نداریم",
+    "یاد گرفتن هر اسم همراه با حرف تعریفش (مذکر یا مؤنث)",
+    "واکنش نشان دادن: Génial ! / Super ! / Bof…",
+    "نوشتن درست اکسان‌ها روی گوشی و کامپیوتر"
+  ],
+  "grammar_points": [
+    "aimer / adorer / détester / préférer + article défini + nom",
+    "phrase négative : je n'aime pas",
+    "genre des noms ; le, la, l', les"
+  ],
+  "explanation_fa": "### دوست دارم، دوست ندارم\n- **J'aime le cinéma.** — سینما را دوست دارم.\n- **Je n'aime pas le sport.** — ورزش را دوست ندارم.\n- **J'adore la musique.** — عاشق موسیقی‌ام.\n- **Je déteste le métro.** — از مترو متنفرم.\n- **Je préfère le train.** — قطار را ترجیح می‌دهم.\n\nدرجه‌بندی از بیشتر به کمتر: **adorer > aimer beaucoup > aimer > ne pas aimer > détester**.\n\nمهم‌ترین نکته برای ما: بعد از این فعل‌ها **همیشه حرف تعریف معین** می‌آید، چون درباره‌ی چیزی «به طور کلی» حرف می‌زنیم. در فارسی می‌گوییم «سینما دوست دارم» ولی در فرانسه **J'aime cinéma** غلط است؛ باید بگوییم **J'aime le cinéma**.\n\nدر جمله‌ی منفی **ne** قبل از فعل و **pas** بعد از فعل می‌آید، و چون aime با حرف صدادار شروع می‌شود ne کوتاه می‌شود: **je n'aime pas**.\n\n### جنسیت اسم‌ها\nدر فارسی اسم مذکر و مؤنث نداریم، ولی در فرانسه **هر اسمی** یا مذکر است یا مؤنث، حتی میز و کتاب. معمولاً از روی معنی نمی‌شود جنسیت را حدس زد، پس هر اسم را از اول **با حرف تعریفش** حفظ کنید: نه «cinéma» بلکه **le cinéma**.\n\n| حرف تعریف | کِی؟ | مثال |\n|---|---|---|\n| **le** | مفرد مذکر | le sport |\n| **la** | مفرد مؤنث | la musique |\n| **l'** | مفرد، قبل از حرف صدادار یا h بی‌صدا | l'opéra، l'hôtel |\n| **les** | همه‌ی جمع‌ها | les films |\n\nچند راهنمای تقریبی (حدود ۸۰٪ درست است): کلمه‌های مختوم به **-tion، -té، -ure، -ette، -ence، -ance** معمولاً مؤنث‌اند (la télévision، la culture)؛ کلمه‌های مختوم به **-age، -ment، -eau، -isme** معمولاً مذکرند (le fromage، le gâteau). استثنا هم دارد: **la plage**، **l'eau** (مؤنث). وقتی شک دارید، دیکشنری را نگاه کنید: n.m. یعنی مذکر، n.f. یعنی مؤنث.\n\n### اکسان‌ها را حتماً بنویسید\nاکسان جزء املای کلمه است: **é** و **e** دو حرف متفاوت‌اند. روی گوشی انگشت را روی حرف e نگه دارید تا é è ê ë ظاهر شوند. در ویندوز کیبورد «United States-International» را اضافه کنید: **'** و بعد **e** می‌شود **é**، **`** و بعد **e** می‌شود **è**، **^** و بعد **e** می‌شود **ê**، و **'** و بعد **c** می‌شود **ç**.\n\n### واکنش نشان دادن\n**Génial !** (عالی!)، **Super !** (معرکه!)، **C'est bien !** (خوبه!)، **Bof…** (ای، بد نیست / چندان مشتاق نیستم)، **C'est nul !** (افتضاحه! — خودمانی).",
+  "examples": [
+    {"fr": "J'aime le cinéma, mais je n'aime pas le théâtre.", "fa": "سینما را دوست دارم، ولی تئاتر را دوست ندارم."},
+    {"fr": "— Tu aimes la musique ? — Oui, j'adore le jazz !", "fa": "— موسیقی دوست داری؟ — آره، عاشق جازم!"},
+    {"fr": "— Vous aimez le métro ? — Non, je préfère le vélo.", "fa": "— مترو را دوست دارید؟ — نه، دوچرخه را ترجیح می‌دهم."},
+    {"fr": "J'aime les films français.", "fa": "فیلم‌های فرانسوی را دوست دارم."}
+  ],
+  "pitfalls_fa": [
+    "بعد از aimer/adorer/détester/préférer حرف تعریف را جا نیندازید: J'aime le football (نه J'aime football).",
+    "در منفی، ne قبل از حرف صدادار n' می‌شود: je n'aime pas، je n'adore pas. در گفتار خودمانی فرانسوی‌ها گاهی ne را نمی‌گویند (J'aime pas)، ولی در نوشتن و امتحان بنویسید.",
+    "s جمع تلفظ نمی‌شود: le film و les films تقریباً یکسان شنیده می‌شوند؛ فرق را حرف تعریف (لُ / لِه) نشان می‌دهد.",
+    "préférer در صیغه‌ی je اکسانش عوض می‌شود: je préfère (è) — با املای مصدر قاطی نکنید.",
+    "l' هم برای مذکر است هم مؤنث؛ پس جنسیت l'opéra را از روی حرف تعریف نمی‌فهمید — در دفتر لغت کنارش (m) یا (f) بنویسید."
+  ],
+  "culture_fa": "فرانسوی‌ها درباره‌ی سلیقه راحت و صریح حرف می‌زنند و «Bof…» همراه با بالا انداختن شانه یک واکنش کاملاً فرانسوی است. عید موسیقی (la Fête de la musique) هر سال ۲۱ ژوئن در سراسر فرانسه برگزار می‌شود و هر کسی می‌تواند در خیابان ساز بزند — موضوع خوبی برای گفتگو درباره‌ی سلیقه‌ی موسیقی.",
+  "conversation_fr": [
+    "Vous aimez le cinéma ?",
+    "Qu'est-ce que vous préférez : le train ou l'avion ?",
+    "Vous aimez la musique iranienne ? Et la musique française ?",
+    "Qu'est-ce que vous n'aimez pas ?"
+  ],
+  "speaking_practice": [
+    "J'aime le cinéma.",
+    "Je n'aime pas le sport.",
+    "J'adore la musique française.",
+    "Je préfère le train.",
+    "Génial !"
+  ],
+  "vocabulary": [
+    {"french": "aimer", "persian": "دوست داشتن", "ipa": "/ɛ.me/", "part_of_speech": "verbe", "example_fr": "J'aime le thé.", "example_fa": "چای دوست دارم."},
+    {"french": "adorer", "persian": "خیلی دوست داشتن، عاشق چیزی بودن", "ipa": "/a.dɔ.ʁe/", "part_of_speech": "verbe"},
+    {"french": "détester", "persian": "متنفر بودن", "ipa": "/de.tɛs.te/", "part_of_speech": "verbe"},
+    {"french": "préférer", "persian": "ترجیح دادن", "ipa": "/pʁe.fe.ʁe/", "part_of_speech": "verbe", "notes": "je préfère (è)"},
+    {"french": "le cinéma", "persian": "سینما", "ipa": "/si.ne.ma/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "le théâtre", "persian": "تئاتر", "ipa": "/te.ɑtʁ/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "la musique", "persian": "موسیقی", "ipa": "/my.zik/", "part_of_speech": "nom", "gender": "f"},
+    {"french": "l'opéra", "persian": "اپرا", "ipa": "/o.pe.ʁa/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "le sport", "persian": "ورزش", "ipa": "/spɔʁ/", "part_of_speech": "nom", "gender": "m", "notes": "t آخر خوانده نمی‌شود: «اِسپُر»"},
+    {"french": "le football", "persian": "فوتبال", "ipa": "/fut.bol/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "le tennis", "persian": "تنیس", "ipa": "/te.nis/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "la danse", "persian": "رقص", "ipa": "/dɑ̃s/", "part_of_speech": "nom", "gender": "f"},
+    {"french": "le métro", "persian": "مترو", "ipa": "/me.tʁo/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "le train", "persian": "قطار", "ipa": "/tʁɛ̃/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "l'avion", "persian": "هواپیما", "ipa": "/a.vjɔ̃/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "le vélo", "persian": "دوچرخه", "ipa": "/ve.lo/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "la voiture", "persian": "ماشین، خودرو", "ipa": "/vwa.tyʁ/", "part_of_speech": "nom", "gender": "f"},
+    {"french": "Génial !", "persian": "عالی!", "ipa": "/ʒe.njal/", "part_of_speech": "interjection"},
+    {"french": "Bof…", "persian": "ای… (بی‌اشتیاق)", "ipa": "/bɔf/", "part_of_speech": "interjection"}
+  ],
+  "exercises": [
+    {"type": "multiple_choice", "skill": "grammar", "instructions_fa": "کدام جمله درست است؟", "prompt": "« سینما دوست دارم »", "options": ["J'aime cinéma.", "J'aime le cinéma.", "J'aime la cinéma."], "answers": ["J'aime le cinéma."], "explanation_fa": "بعد از aimer حرف تعریف معین می‌آید و cinéma مذکر است."},
+    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "حرف تعریف مناسب (le, la, l', les) را بنویسید.", "prompt": "J'adore ___ musique.", "answers": ["la"], "explanation_fa": "musique مؤنث است: la musique."},
+    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "حرف تعریف مناسب (le, la, l', les) را بنویسید.", "prompt": "Tu aimes ___ opéra ?", "answers": ["l'"], "explanation_fa": "قبل از حرف صدادار le/la به l' تبدیل می‌شود."},
+    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "حرف تعریف مناسب (le, la, l', les) را بنویسید.", "prompt": "Je n'aime pas ___ films d'horreur.", "answers": ["les"], "explanation_fa": "films جمع است: les."},
+    {"type": "translation_fa_to_fr", "skill": "writing", "instructions_fa": "به فرانسه ترجمه کنید.", "prompt": "ورزش را دوست ندارم.", "answers": ["Je n'aime pas le sport"], "explanation_fa": "ne + aime → n'aime ؛ pas بعد از فعل ؛ le sport."},
+    {"type": "word_order", "skill": "grammar", "instructions_fa": "کلمه‌ها را مرتب کنید.", "prompt": "le / préfère / train / je", "answers": ["Je préfère le train"], "explanation_fa": "فاعل + فعل + حرف تعریف + اسم."},
+    {"type": "matching", "skill": "vocabulary", "instructions_fa": "هر اسم را با جنسیتش جفت کنید و جواب را به شکل «اسم = m/f» با ویرگول بنویسید.", "prompt": "voiture, vélo, danse, avion", "answers": ["voiture = f, vélo = m, danse = f, avion = m"], "open_ended": true, "explanation_fa": "la voiture، le vélo، la danse، l'avion (m)."},
+    {"type": "dictation", "skill": "listening", "instructions_fa": "گوش کنید و بنویسید (با اکسان‌ها!).", "prompt": "🔊 Écoutez et écrivez.", "audio_text": "Je déteste le métro, je préfère le vélo.", "answers": ["Je déteste le métro, je préfère le vélo", "Je déteste le métro. Je préfère le vélo"], "explanation_fa": "به اکسان‌ها دقت کنید: déteste، métro، préfère، vélo."},
+    {"type": "free_writing", "skill": "writing", "instructions_fa": "۴ جمله درباره‌ی سلیقه‌تان بنویسید: دو چیز که دوست دارید، یک چیز که دوست ندارید و یک چیز که ترجیح می‌دهید.", "prompt": "Vos goûts en 4 phrases.", "open_ended": true, "explanation_fa": "نمونه: J'adore la musique. J'aime le football. Je n'aime pas le métro. Je préfère le vélo."}
+  ],
+  "references": [
+    "https://www.connexionfrance.com/magazine/tricks-to-get-the-gender-of-nouns-correct-in-french/637843",
+    "https://french.kwiziq.com/my-languages/French/view/3",
+    "https://www.busuu.com/en/french/accent-marks",
+    "https://fr.wiktionary.org/wiki/aimer"
+  ]
+}

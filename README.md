@@ -35,7 +35,7 @@ Teacher: نمره: ۷۵ از ۱۰۰ — آفرین! سؤال ۳: **pas de café*
 | **Voice** | Speaks French and Persian with natural neural voices (`edge-tts`, needs internet). Listens through the microphone or a voice-note file and transcribes offline (`faster-whisper`) to check pronunciation word by word. |
 | **Skill** (`skills/french-teacher-fa`) | The same teacher as a Claude skill, for apps that support skills. |
 | **Claude Code plugin** | `.claude-plugin/` + `.mcp.json`: installs the server and the skill together. |
-| **Course maps** | A book-independent CEFR roadmap A1.1 → B1.2, plus the unit map of *Café Crème 1*. Use another book with `FRENCH_TEACHER_CURRICULUM=/path/to/book.json`. |
+| **Course maps** | A book-independent CEFR roadmap A1.1 → B1.2, the unit map of *Café Crème 1*, and what each session of a typical 24-session A1 term (units 0–8) covers. Use another book with `FRENCH_TEACHER_CURRICULUM=/path/to/book.json`. |
 
 Your data stays on your computer in `~/.french-teacher-fa/teacher.db` (SQLite). Set
 `FRENCH_TEACHER_DATA_DIR` to keep it elsewhere, e.g. a synced folder.

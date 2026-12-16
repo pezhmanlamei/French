@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
@@ -17,7 +18,7 @@ from mcp.types import ToolAnnotations
 from pydantic import BaseModel, Field
 
 from . import __version__
-from .curriculum import ROADMAP, find_stages, find_units, load_curriculum, stage_for_unit
+from .curriculum import A1_TERM_SESSIONS, ROADMAP, find_stages, find_units, load_curriculum, sessions_for_unit, stage_for_unit
 from . import speech
 from .dictionary import lookup
 from .library import get_plan, load_library, summary
@@ -154,8 +155,9 @@ def create_server(store: Store | None = None) -> MCPServer:
             Field(description="A topic or grammar word ('partitif', 'passé composé', 'restaurant'), a stage ('A2.1') or a textbook unit number ('5'). Empty = overview."),
         ] = None,
     ) -> dict[str, Any]:
-        """Place a topic on the learner's path: the CEFR roadmap stage (A1.1 … B1.2, book-independent)
-        and the textbook unit(s) (default Café Crème 1) that cover it."""
+        """Place a topic on the learner's path: the CEFR roadmap stage (A1.1 … B1.2, book-independent),
+        the textbook unit(s) (default Café Crème 1) and the class sessions of a typical 24-session A1
+        term that cover it. Query 'session 5' / 'جلسه 5' to see what a class session covers."""
         cur = load_curriculum()
         if not query:
             return {
@@ -163,12 +165,19 @@ def create_server(store: Store | None = None) -> MCPServer:
                 "textbook": cur["book"],
                 "units": [{"unit": u["unit"], "title": u["title"], "theme": u.get("theme")} for u in cur["units"]],
             }
+        m = re.fullmatch(r"(?:session|séance|جلسه)\s*(\d+)", query.strip(), flags=re.I)
+        if m:
+            sess = next((x for x in A1_TERM_SESSIONS if x["session"] == int(m.group(1))), None)
+            return {"query": query, "class_session": sess}
         units = find_units(cur, query)
         return {
             "query": query,
             "roadmap_matches": find_stages(query),
             "textbook": cur["book"],
-            "textbook_matches": [dict(u, stage=stage_for_unit(cur["book"], u["unit"])) for u in units],
+            "textbook_matches": [
+                dict(u, stage=stage_for_unit(cur["book"], u["unit"]), class_sessions=[x["session"] for x in sessions_for_unit(u["unit"])])
+                for u in units
+            ],
         }
 
     # ---------------------------------------------------------------- lessons
@@ -337,6 +346,7 @@ def create_server(store: Store | None = None) -> MCPServer:
             "current_unit": unit,
             "unit_title": unit_syllabus["title"] if unit_syllabus else None,
             "roadmap_stage": {"stage": stage["stage"], "title": stage["title"], "can_do": stage["can_do"]} if stage else None,
+            "class_sessions_for_unit": sessions_for_unit(unit),
             "plans_in_unit": [dict(summary(p), done=p["id"] in done) for p in in_unit],
             "reviews_due": due,
             "weak_points": weak,

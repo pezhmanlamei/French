@@ -1,0 +1,91 @@
+{
+  "id": "a1-1_u01_02_verbes_er",
+  "stage": "A1.1",
+  "unit": "1",
+  "order": 2,
+  "class_session": 3,
+  "level": "A1",
+  "title": "L'alphabet, les verbes en -er, la négation et les questions",
+  "objectives_fa": [
+    "هجی کردن اسم خود و کلمه‌ها با الفبای فرانسه",
+    "شناختن اکسان‌ها و اسمشان",
+    "صرف فعل‌های گروه اول (-er) در زمان حال",
+    "منفی و سؤالی کردن جمله",
+    "جمع بستن اسم و حرف تعریف les"
+  ],
+  "grammar_points": [
+    "l'alphabet et l'épellation",
+    "les accents : aigu, grave, circonflexe, cédille, tréma",
+    "présent des verbes en -er",
+    "ne … pas",
+    "interrogation : intonation, est-ce que",
+    "pluriel des noms ; le, la, l', les"
+  ],
+  "explanation_fa": "### الفبا و هجی کردن\nبرای هجی کردن اسم (مثلاً پشت تلفن) می‌پرسند: **Ça s'écrit comment ?** (چطور نوشته می‌شود؟) یا **Vous pouvez épeler ?** (می‌توانید هجی کنید؟).\nحرف‌هایی که فارسی‌زبان‌ها قاطی می‌کنند:\n- **E** «اُ» (مثل e در je) و **I** «ای»\n- **G** «ژِ» و **J** «ژی» — دقیقاً برعکس انگلیسی!\n- **U** «او»ی گرد شده (لب‌ها گرد، زبان جلو) و **Q** «کو» با همان صدا\n- **H** «آش»، **R** «اِغ»، **W** «دوبل وِ»، **Y** «ایگرِک»، **Z** «زِد»\nحرف تکراری: **deux L** (دو تا L)، مثل appelle.\n\n### اسم اکسان‌ها\n| اکسان | اسم | مثال | نکته |\n|---|---|---|---|\n| é | accent aigu | café | صدای «اِ» بسته |\n| è à ù | accent grave | très، là | روی e صدای «اِ» باز؛ روی a و u فقط معنی را عوض می‌کند (a / à) |\n| ê â î ô û | accent circonflexe | être، hôtel | |\n| ç | cédille | ça، français | c را «س» می‌کند |\n| ë ï | tréma | Noël | دو حرف صدادار را جدا می‌خواند |\nهجی کردن با اکسان: **e accent aigu**، **c cédille**.\n\n### فعل‌های گروه اول (-er)\nبیشتر فعل‌های فرانسه به **-er** ختم می‌شوند (parler، aimer، habiter، écouter). **er** را بردارید و این پایانه‌ها را بگذارید:\n\n| | parler (حرف زدن) |\n|---|---|\n| je | parl**e** |\n| tu | parl**es** |\n| il / elle / on | parl**e** |\n| nous | parl**ons** |\n| vous | parl**ez** |\n| ils / elles | parl**ent** |\n\nراز تلفظ: پایانه‌های **-e، -es، -e، -ent** اصلاً خوانده نمی‌شوند؛ پس je parle، tu parles، il parle و ils parlent هر چهار «پارل» تلفظ می‌شوند! فقط **-ons** («اُن» خیشومی) و **-ez** («اِ») شنیده می‌شوند. قبل از حرف صدادار **je** می‌شود **j'**: **j'aime**، **j'habite**.\n\n### منفی کردن\n**ne** قبل از فعل، **pas** بعد از فعل — مثل یک ساندویچ: **Je ne parle pas anglais.** قبل از حرف صدادار: **Il n'habite pas à Paris.**\n\n### سؤالی کردن\n۱. فقط با بالا بردن آهنگ صدا: **Tu parles français ?** (گفتاری، خیلی رایج)\n۲. با **Est-ce que** در اول جمله: **Est-ce que tu parles français ?** (همه‌جا درست)\n۳. با جابه‌جایی فعل و فاعل: **Parlez-vous français ?** (رسمی؛ بعداً بیشتر می‌خوانیم)\n**Est-ce que** را «اِسکُ» بخوانید؛ قبل از حرف صدادار **est-ce qu'il**.\n\n### جمع اسم‌ها\nمعمولاً یک **s** به آخر اسم اضافه می‌شود که **خوانده نمی‌شود**: le livre → **les livres**. پس فرق مفرد و جمع را در گفتار از حرف تعریف می‌شنویم: **le** «لُ» / **les** «لِه». قبل از حرف صدادار، s در les به صورت «ز» خوانده می‌شود: **les‿amis** «لِه زامی».",
+  "examples": [
+    {"fr": "— Vous vous appelez comment ? — Pezeshki. — Ça s'écrit comment ? — P-E-Z-E-S-H-K-I.", "fa": "— اسمتان چیست؟ — پزشکی. — چطور نوشته می‌شود؟ — پ-اُ-زِد-اُ-اِس-آش-کا-ای."},
+    {"fr": "J'habite à Téhéran. Nous habitons à Lyon.", "fa": "من در تهران زندگی می‌کنم. ما در لیون زندگی می‌کنیم."},
+    {"fr": "Elle ne parle pas italien.", "fa": "او (زن) ایتالیایی حرف نمی‌زند."},
+    {"fr": "Est-ce que vous aimez les livres ?", "fa": "آیا کتاب‌ها را دوست دارید؟"},
+    {"fr": "Les étudiants écoutent la radio.", "fa": "دانشجوها رادیو گوش می‌دهند."}
+  ],
+  "pitfalls_fa": [
+    "ils parlent را «پارلِنت» نخوانید؛ ent آخر فعل خوانده نمی‌شود: «ایل پارل».",
+    "G و J را برعکس انگلیسی بگویید: G «ژِ»، J «ژی».",
+    "در منفی pas را فراموش نکنید: Je ne parle français ← غلط؛ Je ne parle pas français ← درست.",
+    "je قبل از حرف صدادار و h بی‌صدا کوتاه می‌شود: j'aime، j'habite (نه je aime).",
+    "s جمع را نخوانید (les livres «لِه لیوْر»)، ولی قبل از حرف صدادار liaison دارد: les‿amis «لِه زامی».",
+    "à (با اکسان) حرف اضافه است: J'habite à Paris؛ a (بدون اکسان) فعل avoir است: il a."
+  ],
+  "culture_fa": "فرانسوی‌ها در تلفن و اداره خیلی از شما می‌خواهند اسمتان را هجی کنید؛ برای اسم‌های ایرانی آماده باشید و حروفی مثل H «آش»، J «ژی» و Z «زِد» را تمرین کنید. در گفتار روزمره سؤال با آهنگ صدا (Tu parles français ?) از همه رایج‌تر است، و فرانسوی‌ها در محاوره معمولاً ne را حذف می‌کنند (Je parle pas anglais) ولی در نوشتن همیشه می‌نویسند.",
+  "conversation_fr": [
+    "Vous vous appelez comment ? Ça s'écrit comment ?",
+    "Vous habitez où ?",
+    "Est-ce que vous parlez anglais ?",
+    "Vous écoutez la radio en français ?"
+  ],
+  "speaking_practice": [
+    "Je parle, tu parles, il parle, ils parlent.",
+    "Nous parlons, vous parlez.",
+    "Je ne parle pas italien.",
+    "Est-ce que tu aimes les livres ?",
+    "G, J, E, I, U."
+  ],
+  "vocabulary": [
+    {"french": "parler", "persian": "حرف زدن", "ipa": "/paʁ.le/", "part_of_speech": "verbe", "example_fr": "Je parle persan.", "example_fa": "فارسی حرف می‌زنم."},
+    {"french": "habiter", "persian": "زندگی کردن، ساکن بودن", "ipa": "/a.bi.te/", "part_of_speech": "verbe", "notes": "h بی‌صدا: j'habite"},
+    {"french": "écouter", "persian": "گوش دادن", "ipa": "/e.ku.te/", "part_of_speech": "verbe"},
+    {"french": "regarder", "persian": "نگاه کردن، تماشا کردن", "ipa": "/ʁə.ɡaʁ.de/", "part_of_speech": "verbe"},
+    {"french": "travailler", "persian": "کار کردن", "ipa": "/tʁa.va.je/", "part_of_speech": "verbe"},
+    {"french": "épeler", "persian": "هجی کردن", "ipa": "/e.ple/", "part_of_speech": "verbe"},
+    {"french": "Ça s'écrit comment ?", "persian": "چطور نوشته می‌شود؟", "ipa": "/sa se.kʁi kɔ.mɑ̃/", "part_of_speech": "expression"},
+    {"french": "est-ce que…", "persian": "آیا…", "ipa": "/ɛs.kə/", "part_of_speech": "expression"},
+    {"french": "ne … pas", "persian": "نه (منفی‌ساز)", "ipa": "/nə … pa/", "part_of_speech": "adverbe"},
+    {"french": "le livre", "persian": "کتاب", "ipa": "/livʁ/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "l'ami / l'amie", "persian": "دوست (مرد / زن)", "ipa": "/a.mi/", "part_of_speech": "nom", "gender": "m/f"},
+    {"french": "la radio", "persian": "رادیو", "ipa": "/ʁa.djo/", "part_of_speech": "nom", "gender": "f"},
+    {"french": "l'anglais", "persian": "زبان انگلیسی", "ipa": "/ɑ̃.ɡlɛ/", "part_of_speech": "nom", "gender": "m", "notes": "اسم زبان‌ها مذکر است و با حرف کوچک نوشته می‌شود"},
+    {"french": "le persan", "persian": "زبان فارسی", "ipa": "/pɛʁ.sɑ̃/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "l'accent aigu", "persian": "اکسان تند (é)", "ipa": "/ak.sɑ̃.t‿e.ɡy/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "l'accent grave", "persian": "اکسان کُند (è à ù)", "ipa": "/ak.sɑ̃ ɡʁav/", "part_of_speech": "nom", "gender": "m"},
+    {"french": "la cédille", "persian": "سدیل (ç)", "ipa": "/se.dij/", "part_of_speech": "nom", "gender": "f"}
+  ],
+  "exercises": [
+    {"type": "conjugation", "skill": "grammar", "instructions_fa": "فعل داخل پرانتز را صرف کنید.", "prompt": "Nous ___ (habiter) à Téhéran.", "answers": ["habitons"], "explanation_fa": "nous → -ons: habitons."},
+    {"type": "conjugation", "skill": "grammar", "instructions_fa": "فعل داخل پرانتز را صرف کنید.", "prompt": "Ils ___ (écouter) la radio.", "answers": ["écoutent"], "explanation_fa": "ils → -ent (خوانده نمی‌شود): écoutent."},
+    {"type": "conjugation", "skill": "grammar", "instructions_fa": "فعل داخل پرانتز را صرف کنید.", "prompt": "Vous ___ (parler) persan ?", "answers": ["parlez"], "explanation_fa": "vous → -ez: parlez."},
+    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "جمله را منفی کنید (فقط بخش جای خالی را بنویسید).", "prompt": "Je travaille le dimanche. → Je ___ le dimanche.", "answers": ["ne travaille pas"], "explanation_fa": "ne + فعل + pas."},
+    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "جمله را منفی کنید (فقط بخش جای خالی را بنویسید).", "prompt": "Elle aime le café. → Elle ___ le café.", "answers": ["n'aime pas"], "explanation_fa": "قبل از حرف صدادار ne → n'."},
+    {"type": "translation_fa_to_fr", "skill": "writing", "instructions_fa": "با est-ce que به فرانسه ترجمه کنید.", "prompt": "آیا تو انگلیسی حرف می‌زنی؟", "answers": ["Est-ce que tu parles anglais ?"], "explanation_fa": "Est-ce que + جمله‌ی خبری؛ tu parles (با s)."},
+    {"type": "fill_in_blank", "skill": "grammar", "instructions_fa": "جمع کنید.", "prompt": "le livre → ___", "answers": ["les livres"], "explanation_fa": "les + s خوانده‌نشده."},
+    {"type": "multiple_choice", "skill": "pronunciation", "instructions_fa": "در کدام شکل، پایانه‌ی فعل شنیده می‌شود؟", "prompt": "parler", "options": ["je parle", "ils parlent", "vous parlez", "tu parles"], "answers": ["vous parlez"], "explanation_fa": "فقط -ons و -ez خوانده می‌شوند."},
+    {"type": "dictation", "skill": "listening", "instructions_fa": "اسمی که هجی می‌شود را بنویسید.", "prompt": "🔊 Écoutez : on épelle un nom de ville.", "audio_text": "G, R, E, N, O, B, L, E.", "answers": ["Grenoble"], "explanation_fa": "G «ژِ» است، نه «جی»: Grenoble."},
+    {"type": "speaking", "skill": "speaking", "instructions_fa": "اسم و فامیل خود را بلند هجی کنید.", "prompt": "Épelez votre nom et votre prénom.", "open_ended": true, "explanation_fa": "به G/J و E/I و U دقت کنید."}
+  ],
+  "references": [
+    "https://www.laits.utexas.edu/tex/gr/ver1.html",
+    "https://utexas.pressbooks.pub/francais-interactif/chapter/2-2-les-verbes-en-er",
+    "https://www.busuu.com/en/french/accent-marks",
+    "https://www.ou.edu/class/FRINFO/gram/1/3/1.html"
+  ]
+}
