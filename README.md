@@ -34,7 +34,7 @@ Teacher: نمره: ۷۵ از ۱۰۰ — آفرین! سؤال ۳: **pas de café*
 | Part | What it does |
 | --- | --- |
 | **MCP server** (`french-teacher-fa`) | 24 tools: session start and class planning (`next_lesson`), lesson library, voice (`speak`, `listen`), learner profile, CEFR roadmap + textbook map, lessons, vocabulary + Leitner flashcards, exercise sets with a hidden answer key (incl. dictations), automatic checking (accent-aware), feedback and mistake log, progress, Wiktionnaire lookup. 5 prompts and 4 resources. |
-| **Teaching method** | Built into the server's instructions: lead the class, speak Persian, research on the web every session and cite sources, target the classic difficulties of Persian speakers (gender, articles, partitive, être/avoir, u/ou, nasal vowels…). |
+| **Teaching method** | Built into the server's instructions: lead the class, speak Persian, teach in writing and use voice for pronunciation and listening, research on the web every session and cite sources, target the classic difficulties of Persian speakers (gender, articles, partitive, être/avoir, u/ou, nasal vowels…). |
 | **Lesson library** (`src/french_teacher_fa/lessons/`) | A full A1 term: 24 ready-made, researched lesson plans (one per session of a typical 24-session A1 term) that the teacher runs on its own, each with a Persian explanation, examples, pitfalls for Persian speakers, culture, vocabulary with IPA, 9–12 exercises with answer keys, a dictation and a free writing or speaking task, and web sources. Original material, not copied from any textbook. Format: [docs/lesson-plan-format.md](docs/lesson-plan-format.md). |
 | **Your class, privately (optional)** | Not needed to use the teacher. `import_class_export` reads a Telegram Desktop export of your class group or exercises channel on your computer and indexes it by session, textbook page, exercise and workbook unit. `get_class_material` then shows the teacher the exact instructions, exercise photos, answer-key photos and audio explanations, so it can assign the real book exercises and check your answers against the class key. Nothing leaves your computer and nothing goes into this repository. |
 | **Voice** | Speaks French and Persian with natural neural voices (`edge-tts`, needs internet). Listens through the microphone or a voice-note file and transcribes offline (`faster-whisper`) to check pronunciation word by word. |
@@ -123,7 +123,7 @@ calls `import_class_export` once; from then on it knows what your class did in e
 1. **Start**: the teacher calls `start_session` and greets you with your streak, reviews due and weak points.
 2. **Agenda**: with no material from you, `next_lesson` picks today's lesson (next plan in the library for your unit/stage, or one built from the roadmap) plus a warm-up review and a drill on your weakest point. If you paste the day's Telegram posts, those become the lesson.
 3. **Research**: every session the teacher searches the web (Le Robert, Larousse, Wiktionnaire, TV5Monde, RFI…) for the rule, usage and an authentic example or cultural note, with sources.
-4. **Teach and talk**: explanation in Persian, new words spoken aloud, then a few questions in French; you answer by typing or by speaking (`listen`).
+4. **Teach and talk**: explanation in Persian (text), new words and the dialogue as a listen-and-repeat drill (normal, slow, pause to repeat), then a few questions in French; you answer by typing or by speaking (`listen`).
 5. **Exercises**: 6–10 mixed items (fill-in, conjugation, translation fa→fr, word order, multiple choice, dictation, a short writing task).
 6. **Feedback**: answers are checked (accent mistakes are spotted separately), explained in Persian, and every mistake is logged by category.
 7. **Review**: due flashcards (Persian → French). Correct answers come back later and later; wrong ones come back tomorrow.
@@ -136,7 +136,7 @@ calls `import_class_export` once; from then on it knows what your class did in e
 | `next_lesson` | Today's agenda: what to teach next and in what order |
 | `list_lesson_plans`, `begin_lesson_plan`, `complete_lesson_plan` | Run lessons from the library |
 | `import_class_export`, `get_class_material` | Index your class's Telegram export; pull up a session's or page's instructions, exercise and answer photos, audio |
-| `speak` | Say French or Persian aloud (neural voice, optional slow speed) |
+| `speak` | Say French or Persian aloud (neural voice, optional slow speed); `repeat_after_me` builds a drill: each line normal, slow, then a pause to repeat |
 | `listen` | Record the learner (or read a voice note), transcribe, compare with the expected sentence |
 | `update_profile` | Name, level, textbook, current unit, goals, notes |
 | `find_course_unit` | Where a topic sits: CEFR roadmap stage and textbook unit |

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0
+- Voice where it helps, as a real class teacher uses it: the class is taught in writing, and voice is
+  used for new words, dialogues, pronunciation points and dictations. The teaching method now says so.
+- `speak(..., repeat_after_me=True)`: a listen-and-repeat drill in one audio file (each line at
+  normal speed, then slowly, then a pause for the learner to say it aloud), followed by a check with
+  `listen`.
+
 ## 0.5.0
 - Self-contained A1 course: the lesson library now has an original plan for every one of the 24
   sessions of a typical A1 term (Café Crème 1 units 0–8 order): families and possessives, dates,
