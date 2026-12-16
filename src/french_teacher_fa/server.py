@@ -14,12 +14,12 @@ from pathlib import Path
 from typing import Annotated, Any, Literal
 
 from mcp.server.mcpserver import Image, MCPServer
-from mcp.types import ToolAnnotations
+from mcp.types import CallToolResult, TextContent, ToolAnnotations
 from pydantic import BaseModel, Field
 
 from . import __version__
 from .curriculum import A1_TERM_SESSIONS, ROADMAP, find_stages, find_units, load_curriculum, sessions_for_unit, stage_for_unit
-from . import speech, telegram_import
+from . import lesson_page, speech, telegram_import
 from .dictionary import lookup
 from .library import get_plan, load_library, summary
 from .store import Store
@@ -323,7 +323,7 @@ def create_server(store: Store | None = None) -> MCPServer:
         )
         if pending:
             plan = pending[0]
-            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan, teach it in Persian in writing; new words and the dialogue as a speak(repeat_after_me=True) drill, then have the learner repeat.")
+            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan and show_lesson (interactive page), teach it in Persian in writing; new words and the dialogue as a speak(repeat_after_me=True) drill, then have the learner repeat.")
             recommendation = {"type": "library_plan", "plan": summary(plan)}
         else:
             later = [p for p in plans if p["id"] not in done and _after(p["unit"], unit)]
@@ -539,6 +539,93 @@ def create_server(store: Store | None = None) -> MCPServer:
             result["comparison"] = speech.compare(expected_text, result["heard"])
             result["expected"] = expected_text
         return result
+
+    # ------------------------------------------------------- interactive lesson page
+    app_only = {"ui": {"visibility": ["app"]}}
+
+    @mcp.tool(annotations=READ, meta={"ui": {"resourceUri": lesson_page.APP_URI}})
+    def show_lesson(
+        plan_id: Annotated[str, Field(description="Lesson plan id from list_lesson_plans / next_lesson.")],
+        open_in_browser: Annotated[
+            bool, Field(description="Also open the page in the learner's web browser (use when the chat cannot show it).")
+        ] = False,
+    ) -> CallToolResult:
+        """Show the learner the lesson as an interactive page: the Persian explanation, a play / slow /
+        say-it button beside every French word and sentence (pronunciation checked through the
+        microphone), and the exercises answered and checked in place. In Claude Desktop and claude.ai it
+        appears inside the chat; elsewhere set open_in_browser. Keep teaching in the chat alongside it."""
+        plan = get_plan(plan_id)
+        if not plan:
+            return CallToolResult(content=[TextContent(type="text", text=f"No lesson plan '{plan_id}'. Call list_lesson_plans.")], is_error=True)
+        info: dict[str, Any] = {"plan_id": plan_id, "title": plan["title"]}
+        text = (
+            f"The interactive page for « {plan['title']} » is shown to the learner (play, slow, say-it buttons; "
+            "exercises checked on the page; they can send you their answers from it). Teach alongside it in Persian; "
+            "if they say they cannot see it, call show_lesson again with open_in_browser=true."
+        )
+        if open_in_browser:
+            out = speech.audio_dir().parent / "pages"
+            out.mkdir(parents=True, exist_ok=True)
+            path = out / f"{plan_id}.html"
+            path.write_text(lesson_page.render(plan), encoding="utf-8")
+            info["page_file"] = str(path)
+            info["opened"] = speech.play_file(path)
+            text += f" Page file: {path}"
+        return CallToolResult(content=[TextContent(type="text", text=text)], structured_content=info)
+
+    @mcp.tool(annotations=READ, meta=app_only)
+    def lesson_page_content(plan_id: str) -> CallToolResult:
+        """(For the lesson page.) The page markup of a lesson plan."""
+        plan = get_plan(plan_id)
+        if not plan:
+            return CallToolResult(content=[TextContent(type="text", text="not found")], is_error=True)
+        return CallToolResult(
+            content=[TextContent(type="text", text=f"Lesson page for {plan_id}")],
+            structured_content={"plan_id": plan_id, "html": lesson_page.body(plan)},
+        )
+
+    @mcp.tool(annotations=READ, meta=app_only)
+    async def lesson_audio(text: str, slow: bool = False, lang: Literal["fr", "fa"] = "fr") -> CallToolResult:
+        """(For the lesson page.) The neural-voice audio of a word or sentence, as a data: URI."""
+        import base64
+
+        try:
+            path = await speech.synthesize(text, lang=lang, slow=slow)
+        except Exception as exc:
+            return CallToolResult(content=[TextContent(type="text", text=f"Text-to-speech failed: {exc}")], is_error=True)
+        uri = "data:audio/mpeg;base64," + base64.b64encode(path.read_bytes()).decode()
+        return CallToolResult(content=[TextContent(type="text", text="audio")], structured_content={"data_uri": uri})
+
+    @mcp.tool(annotations=READ, meta=app_only)
+    def check_pronunciation(audio_base64: str, expected_text: str, mime_type: str = "audio/webm") -> CallToolResult:
+        """(For the lesson page.) Transcribe the learner's recording and compare it with the sentence."""
+        import base64
+        import tempfile
+
+        ok, msg = speech.voice_available()
+        if not ok:
+            info: dict[str, Any] = {"error": "گوش دادن نصب نشده است؛ جمله را بلند بگویید و ادامه دهید. (" + msg + ")"}
+        else:
+            suffix = ".ogg" if "ogg" in mime_type else ".mp4" if "mp4" in mime_type else ".webm"
+            with tempfile.NamedTemporaryFile(suffix=suffix, delete=False) as f:
+                f.write(base64.b64decode(audio_base64))
+            try:
+                info = speech.transcribe(f.name, language="fr")
+                info["comparison"] = speech.compare(expected_text, info["heard"])
+            except Exception as exc:
+                info = {"error": f"صدا پردازش نشد: {exc}"}
+            finally:
+                Path(f.name).unlink(missing_ok=True)
+        return CallToolResult(content=[TextContent(type="text", text=json.dumps(info, ensure_ascii=False))], structured_content=info)
+
+    @mcp.resource(
+        lesson_page.APP_URI,
+        title="Interactive lesson page",
+        mime_type=lesson_page.APP_MIME,
+        meta={"ui": {"permissions": {"microphone": {}}, "csp": {"resourceDomains": ["https://fonts.googleapis.com", "https://fonts.gstatic.com"]}}},
+    )
+    def lesson_app() -> str:
+        return lesson_page.app_html(__version__)
 
     # ---------------------------------------------------------------- prompts
     @mcp.prompt(title="کلاس امروز — Start today's class (the teacher leads)")

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.0
+- Interactive lesson page (`show_lesson`): each lesson appears inside the chat as an MCP App
+  (Claude Desktop, claude.ai), or in the browser with `open_in_browser`. Every French word and
+  sentence has play, slow and say-it buttons; say-it records from the microphone and marks the words
+  that were understood (offline Whisper on the learner's computer); exercises are answered and
+  checked on the page (accent-aware), and the learner sends the answers to the teacher with one click.
+  No audio files to download.
+- App-only helper tools (`lesson_page_content`, `lesson_audio`, `check_pronunciation`) are hidden
+  from the model.
+
 ## 0.6.0
 - Voice where it helps, as a real class teacher uses it: the class is taught in writing, and voice is
   used for new words, dialogues, pronunciation points and dictations. The teaching method now says so.

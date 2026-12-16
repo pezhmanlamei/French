@@ -199,3 +199,49 @@ def test_repeat_after_me_drill(monkeypatch, tmp_path):
 def test_drill_lines_split_sentences():
     assert speech.drill_lines("Bonjour ! Ça va ? Très bien.") == ["Bonjour !", "Ça va ?", "Très bien."]
     assert speech.drill_lines("- je suis\n- tu es\n\n- vous êtes") == ["je suis", "tu es", "vous êtes"]
+
+
+def test_lesson_page_renders_every_plan():
+    from french_teacher_fa import lesson_page
+
+    for p in load_library():
+        page = lesson_page.render(p)
+        assert page.startswith("<!DOCTYPE html>") and "ftfaInit();" in page
+        assert page.count('class="ex card"') == len(p["exercises"])
+        assert "<script>" not in lesson_page.body(p)  # injected into the in-chat app as markup only
+    md = lesson_page.markdown("### T\n| a | b |\n|---|---|\n| **x** | y |\n- one\n- two")
+    assert "<h4>T</h4>" in md and "<b>x</b>" in md and "<li>two</li>" in md
+    assert lesson_page.speakable("enchanté(e) / bonjour…") == "enchanté, bonjour"
+
+
+async def _app(monkeypatch, tmp_path):
+    from french_teacher_fa import lesson_page
+
+    async def fake_synth(text, lang="fr", slow=False, voice=None):
+        p = tmp_path / "a.mp3"
+        p.write_bytes(b"\xff\xf3AUDIO")
+        return p
+
+    monkeypatch.setattr(speech, "synthesize", fake_synth)
+    monkeypatch.setattr(speech, "voice_available", lambda: (False, "not installed"))
+    async with Client(create_server(Store(":memory:"))) as c:
+        tools = {t.name: t for t in (await c.list_tools()).tools}
+        assert tools["show_lesson"].meta == {"ui": {"resourceUri": lesson_page.APP_URI}}
+        assert tools["lesson_audio"].meta["ui"]["visibility"] == ["app"]
+        page = (await c.read_resource(lesson_page.APP_URI)).contents[0]
+        assert page.mime_type == lesson_page.APP_MIME and "ui/initialize" in page.text
+        assert page.meta["ui"]["permissions"] == {"microphone": {}}
+        r = await c.call_tool("show_lesson", {"plan_id": "a1-1_u00_01_bienvenue"})
+        assert r.structured_content["plan_id"] == "a1-1_u00_01_bienvenue" and "html" not in r.structured_content
+        r = await c.call_tool("lesson_page_content", {"plan_id": "a1-1_u00_01_bienvenue"})
+        assert 'id="lesson"' in r.structured_content["html"]
+        r = await c.call_tool("lesson_audio", {"text": "Bonjour"})
+        assert r.structured_content["data_uri"].startswith("data:audio/mpeg;base64,")
+        r = await c.call_tool("check_pronunciation", {"audio_base64": "AAAA", "expected_text": "Bonjour"})
+        assert "error" in r.structured_content
+        r = await c.call_tool("show_lesson", {"plan_id": "nope"})
+        assert r.is_error
+
+
+def test_in_chat_lesson_app(monkeypatch, tmp_path):
+    anyio.run(_app, monkeypatch, tmp_path)
