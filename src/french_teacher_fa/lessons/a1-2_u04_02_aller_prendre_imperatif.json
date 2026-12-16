@@ -1,0 +1,316 @@
+{
+  "id": "a1-2_u04_02_aller_prendre_imperatif",
+  "stage": "A1.2",
+  "unit": "4",
+  "order": 2,
+  "class_session": 12,
+  "level": "A1",
+  "title": "Aller, prendre, l'impératif et à + article",
+  "objectives_fa": [
+    "صرف فعل‌های بی‌قاعده‌ی aller و prendre",
+    "ترکیب à با حرف تعریف: au، à la، à l'، aux",
+    "امر (impératif) فعل‌های -er",
+    "سؤال با où و quand",
+    "بخش‌های روز: le matin، l'après-midi، le soir"
+  ],
+  "grammar_points": [
+    "aller au présent",
+    "prendre au présent",
+    "à + le = au, à + les = aux",
+    "impératif : regarde ! regardons ! regardez !",
+    "où ? quand ?"
+  ],
+  "explanation_fa": "### aller (رفتن)\n| | |\n|---|---|\n| je **vais** | nous **allons** |\n| tu **vas** | vous **allez** |\n| il / elle / on **va** | ils / elles **vont** |\n\n### prendre (گرفتن، سوار شدن، خوردن)\n| | |\n|---|---|\n| je **prends** | nous **prenons** |\n| tu **prends** | vous **prenez** |\n| il / elle / on **prend** | ils / elles **prennent** (با دو n) |\n\nprendre کاربرد زیادی دارد: **prendre le métro** (سوار مترو شدن)، **prendre un café** (قهوه خوردن)، **prendre rendez-vous**.\n\n### à + حرف تعریف\n| | |\n|---|---|\n| à + **le** → **au** | Je vais **au** cinéma. |\n| à + **la** → à la | Je vais **à la** banque. |\n| à + **l'** → à l' | Il va **à l'**hôpital. |\n| à + **les** → **aux** | On va **aux** Champs-Élysées. |\n\nبا اسم شهر فقط **à**: **Je vais à Paris.** به خانه‌ی کسی: **chez**: **Je vais chez Marie.**\n\n### امر (impératif)\nفقط سه شکل دارد و ضمیر حذف می‌شود:\n- tu: **Regarde !** (نگاه کن) — در فعل‌های -er، **s** شکل tu حذف می‌شود: tu regardes → **regarde**؛ tu vas → **va !**\n- nous: **Regardons !** (بیایید نگاه کنیم)\n- vous: **Regardez !** (نگاه کنید)\nمنفی: **Ne parle pas ! Ne prenez pas le bus !**\n\n### où و quand\n**Où est-ce que tu vas ? / Tu vas où ?** — کجا می‌روی؟ → **Je vais au marché.**\n**Quand est-ce que vous partez ? / Vous partez quand ?** — کی می‌روید؟ → **Demain matin.**\n\n### بخش‌های روز\n**le matin** (صبح)، **l'après-midi** (بعدازظهر)، **le soir** (عصر/شب)، **la nuit** (شب، وقت خواب). **Le matin, je prends le bus.** = صبح‌ها.",
+  "examples": [
+    {
+      "fr": "Le samedi, je vais au marché et après, je prends un café.",
+      "fa": "شنبه‌ها به بازار می‌روم و بعد یک قهوه می‌خورم."
+    },
+    {
+      "fr": "Prenez la deuxième rue à droite.",
+      "fa": "خیابان دوم سمت راست را بگیرید."
+    },
+    {
+      "fr": "Ne prends pas le métro, va à pied !",
+      "fa": "مترو سوار نشو، پیاده برو!"
+    },
+    {
+      "fr": "— Où est-ce que vous allez ? — Nous allons à la gare.",
+      "fa": "— کجا می‌روید؟ — به ایستگاه قطار می‌رویم."
+    }
+  ],
+  "pitfalls_fa": [
+    "«à le» و «à les» ننویسید؛ au و aux.",
+    "در امر tu فعل‌های -er و aller، s ندارد: Va ! Regarde ! (ولی Prends ! چون -er نیست s دارد).",
+    "ils prennent با دو n و صدای «پرِن»؛ nous prenons با یک n و صدای «پرُنُن».",
+    "Je vais à Marie غلط است؛ به خانه‌ی کسی = chez Marie.",
+    "le matin با حرف تعریف یعنی «صبح‌ها» (عادت)؛ ce matin یعنی «امروز صبح»."
+  ],
+  "culture_fa": "در شهرهای فرانسه حمل‌ونقل عمومی خیلی رایج است: le métro، le bus، le tram و le RER (قطار شهری حومه‌ی پاریس). در پاریس با کارت Navigo سفر می‌کنند. خیلی از فرانسوی‌ها هم با دوچرخه‌ی اشتراکی (Vélib' در پاریس، Vélo'v در لیون) جابه‌جا می‌شوند.",
+  "conversation_fr": [
+    "Le week-end, où est-ce que vous allez ?",
+    "Vous prenez le métro ou le bus pour aller au travail ?",
+    "Donnez trois conseils à un touriste à Téhéran (impératif)."
+  ],
+  "speaking_practice": [
+    "Je vais au cinéma ce soir.",
+    "Nous prenons le bus.",
+    "Regardez ! Écoutez ! Répétez !",
+    "Tu vas où ?"
+  ],
+  "vocabulary": [
+    {
+      "french": "aller",
+      "persian": "رفتن",
+      "ipa": "/a.le/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "prendre",
+      "persian": "گرفتن، سوار شدن",
+      "ipa": "/pʁɑ̃dʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "le cinéma",
+      "persian": "سینما",
+      "ipa": "/si.ne.ma/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la banque",
+      "persian": "بانک",
+      "ipa": "/bɑ̃k/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la gare",
+      "persian": "ایستگاه قطار",
+      "ipa": "/ɡaʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le marché",
+      "persian": "بازار",
+      "ipa": "/maʁ.ʃe/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la piscine",
+      "persian": "استخر",
+      "ipa": "/pi.sin/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le musée",
+      "persian": "موزه",
+      "ipa": "/my.ze/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le métro",
+      "persian": "مترو",
+      "ipa": "/me.tʁo/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le bus",
+      "persian": "اتوبوس",
+      "ipa": "/bys/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "à pied",
+      "persian": "پیاده",
+      "ipa": "/a pje/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "chez",
+      "persian": "به/در خانه‌ی",
+      "ipa": "/ʃe/",
+      "part_of_speech": "préposition"
+    },
+    {
+      "french": "le matin",
+      "persian": "صبح",
+      "ipa": "/ma.tɛ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'après-midi",
+      "persian": "بعدازظهر",
+      "ipa": "/a.pʁɛ.mi.di/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le soir",
+      "persian": "عصر، شب",
+      "ipa": "/swaʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "où ?",
+      "persian": "کجا؟",
+      "ipa": "/u/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "quand ?",
+      "persian": "کی؟",
+      "ipa": "/kɑ̃/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "demain",
+      "persian": "فردا",
+      "ipa": "/də.mɛ̃/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "à droite / à gauche",
+      "persian": "سمت راست / سمت چپ",
+      "ipa": "/a dʁwat/ /a ɡoʃ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "tout droit",
+      "persian": "مستقیم",
+      "ipa": "/tu dʁwa/",
+      "part_of_speech": "expression"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل aller را صرف کنید.",
+      "prompt": "Nous ___ à la piscine le dimanche.",
+      "answers": [
+        "allons"
+      ],
+      "explanation_fa": "nous allons."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل aller را صرف کنید.",
+      "prompt": "Mes amis ___ au cinéma ce soir.",
+      "answers": [
+        "vont"
+      ],
+      "explanation_fa": "ils vont."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل prendre را صرف کنید.",
+      "prompt": "Ils ___ le métro le matin.",
+      "answers": [
+        "prennent"
+      ],
+      "explanation_fa": "ils prennent با دو n."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با au، à la، à l' یا aux کامل کنید.",
+      "prompt": "Je vais ___ musée.",
+      "answers": [
+        "au"
+      ],
+      "explanation_fa": "à + le = au."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با au، à la، à l' یا aux کامل کنید.",
+      "prompt": "Elle va ___ université.",
+      "answers": [
+        "à l'"
+      ],
+      "explanation_fa": "قبل از حرف صدادار: à l'."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با au، à la، à l' یا aux کامل کنید.",
+      "prompt": "Nous allons ___ toilettes.",
+      "answers": [
+        "aux"
+      ],
+      "explanation_fa": "à + les = aux."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "به امر (tu) تبدیل کنید.",
+      "prompt": "Tu écoutes la radio. → ___ la radio !",
+      "answers": [
+        "Écoute"
+      ],
+      "explanation_fa": "فعل -er در امر tu بدون s."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "به امر منفی (vous) تبدیل کنید.",
+      "prompt": "Vous prenez le taxi. → ___",
+      "answers": [
+        "Ne prenez pas le taxi !",
+        "Ne prenez pas le taxi"
+      ],
+      "explanation_fa": "ne + فعل + pas."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "کی به پاریس می‌روی؟",
+      "answers": [
+        "Quand est-ce que tu vas à Paris ?",
+        "Tu vas à Paris quand ?",
+        "Quand vas-tu à Paris ?"
+      ],
+      "explanation_fa": "quand + aller + à + شهر."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Le matin, je prends le bus et je vais au travail.",
+        "Le matin je prends le bus et je vais au travail."
+      ],
+      "explanation_fa": "prends با s ؛ au travail.",
+      "audio_text": "Le matin, je prends le bus et je vais au travail."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "برنامه‌ی هفته‌ی خودتان را بنویسید: هر روز کجا می‌روید و با چه وسیله‌ای.",
+      "prompt": "Écrivez votre semaine.",
+      "answers": [],
+      "explanation_fa": "Lundi, je vais au bureau en métro. Mardi soir, je vais à la piscine…",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://laits.utexas.edu/tex/gr/pre2.html",
+    "https://www.lawlessfrench.com/grammar/tu-imperative/",
+    "https://www.lingoda.com/blog/en/imperative-in-french",
+    "https://languagecenter.cla.umn.edu/lc/FrenchSite1022/VERBCONprendre.html"
+  ]
+}

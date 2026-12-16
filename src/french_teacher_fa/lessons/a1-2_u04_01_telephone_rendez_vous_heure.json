@@ -1,0 +1,301 @@
+{
+  "id": "a1-2_u04_01_telephone_rendez_vous_heure",
+  "stage": "A1.2",
+  "unit": "4",
+  "order": 1,
+  "class_session": 11,
+  "level": "A1",
+  "title": "Au téléphone : prendre rendez-vous et dire l'heure",
+  "objectives_fa": [
+    "جمله‌های پایه‌ی تماس تلفنی",
+    "گرفتن وقت (rendez-vous) و پیشنهاد یک زمان",
+    "گذاشتن پیام",
+    "گفتن ساعت به دو روش: رسمی (۲۴ ساعته) و روزمره"
+  ],
+  "grammar_points": [
+    "Quelle heure est-il ? Il est…",
+    "et quart, et demie, moins le quart, moins dix",
+    "à quelle heure ? à + heure",
+    "formules du téléphone"
+  ],
+  "explanation_fa": "### پشت تلفن\n- جواب دادن: **Allô ?** (آلو) / در محل کار: **Cabinet du docteur Martin, bonjour !**\n- خود را معرفی کردن: **Bonjour, c'est Ali.** / **Ici Ali Rezaei.**\n- خواستن کسی: **Je voudrais parler à Madame Dupont, s'il vous plaît.** (مؤدبانه)\n- **Ne quittez pas.** — گوشی دستتان باشد (قطع نکنید).\n- **Elle n'est pas là.** — نیست. **Vous voulez laisser un message ?** — پیغام می‌گذارید؟\n- **Pouvez-vous répéter, s'il vous plaît ?** / **Plus lentement, s'il vous plaît.**\n\n### گرفتن وقت\n**Je voudrais prendre rendez-vous.** → **Quel jour ? — Mardi, c'est possible ? — Mardi à 15 heures, ça vous va ? — Oui, parfait.** / **Non, je ne suis pas libre.**\n\n### ساعت\nسؤال: **Quelle heure est-il ?** (رسمی) / **Il est quelle heure ?** (خودمانی). جواب همیشه با **Il est…**\n\n| ساعت | روزمره | رسمی (۲۴ ساعته) |\n|---|---|---|\n| 8:00 | Il est huit heures. | huit heures |\n| 8:15 | huit heures **et quart** | huit heures quinze |\n| 8:30 | huit heures **et demie** | huit heures trente |\n| 8:45 | neuf heures **moins le quart** | huit heures quarante-cinq |\n| 8:50 | neuf heures **moins dix** | huit heures cinquante |\n| 12:00 / 0:00 | **midi** / **minuit** | douze heures / zéro heure |\n| 14:00 | deux heures de l'après-midi | **quatorze heures** |\n\nدر فرانسه برای ساعت قطار، سینما و وقت دکتر معمولاً از ساعت ۲۴ ساعته استفاده می‌شود و می‌نویسند **14h30**.\n\n«در ساعتِ…» = **à**: **Le cours commence à neuf heures.** سؤال: **À quelle heure… ?**",
+  "examples": [
+    {
+      "fr": "— Allô ? — Bonjour, c'est Sara. Je voudrais parler à Thomas, s'il vous plaît. — Ne quittez pas.",
+      "fa": "— الو؟ — سلام، سارا هستم. می‌خواستم با توما صحبت کنم. — گوشی دستتان باشد."
+    },
+    {
+      "fr": "Je voudrais prendre rendez-vous avec le docteur Martin.",
+      "fa": "می‌خواستم از دکتر مارتن وقت بگیرم."
+    },
+    {
+      "fr": "— Quelle heure est-il ? — Il est dix heures et demie.",
+      "fa": "— ساعت چند است؟ — ده و نیم است."
+    },
+    {
+      "fr": "Le train part à dix-sept heures quinze.",
+      "fa": "قطار ساعت ۱۷:۱۵ حرکت می‌کند."
+    }
+  ],
+  "pitfalls_fa": [
+    "heure مؤنث است: une heure، و demie با e: midi et demi ولی une heure et demie (امروزه midi et demie هم پذیرفته است).",
+    "«ربع کم» = moins le quart (با le)، ولی «ربع گذشته» = et quart (بدون le).",
+    "ساعت را با Il est بگویید، نه C'est.",
+    "در شکل ۲۴ ساعته از et quart / moins le quart استفاده نمی‌کنیم: quatorze heures quinze، نه «quatorze heures et quart».",
+    "liaison: deux‿heures «دُ زُر»، trois‿heures «تروا زُر»، neuf heures «نُو وُر» (f → v)."
+  ],
+  "culture_fa": "فرانسوی‌ها پشت تلفن خیلی مؤدبانه شروع می‌کنند و قبل از هر چیز «Bonjour» می‌گویند؛ شروع کردن بدون سلام بی‌ادبی حساب می‌شود. برای وقت دکتر امروزه اغلب از سایت Doctolib استفاده می‌شود. ناهار معمولاً بین ۱۲ تا ۱۴ است و خیلی از دفترها و مغازه‌های کوچک در این ساعت بسته‌اند.",
+  "conversation_fr": [
+    "Vous commencez le travail à quelle heure ?",
+    "Il est quelle heure maintenant chez vous ?",
+    "Jouons : je suis la secrétaire du dentiste. Prenez rendez-vous !"
+  ],
+  "speaking_practice": [
+    "Allô ? Bonjour, c'est Ali.",
+    "Je voudrais prendre rendez-vous, s'il vous plaît.",
+    "Il est neuf heures moins le quart.",
+    "Mardi à quinze heures, ça vous va ?"
+  ],
+  "vocabulary": [
+    {
+      "french": "Allô ?",
+      "persian": "الو؟",
+      "ipa": "/a.lo/",
+      "part_of_speech": "interjection"
+    },
+    {
+      "french": "le téléphone",
+      "persian": "تلفن",
+      "ipa": "/te.le.fɔn/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "appeler",
+      "persian": "زنگ زدن",
+      "ipa": "/a.ple/",
+      "part_of_speech": "verbe",
+      "notes": "j'appelle (با دو l)"
+    },
+    {
+      "french": "le message",
+      "persian": "پیام",
+      "ipa": "/me.saʒ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "laisser",
+      "persian": "گذاشتن، جا گذاشتن",
+      "ipa": "/le.se/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "Ne quittez pas.",
+      "persian": "گوشی دستتان باشد.",
+      "ipa": "/nə ki.te pa/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "le rendez-vous",
+      "persian": "قرار، وقت ملاقات",
+      "ipa": "/ʁɑ̃.de.vu/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "libre",
+      "persian": "آزاد، وقت‌دار",
+      "ipa": "/libʁ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "occupé(e)",
+      "persian": "مشغول",
+      "ipa": "/ɔ.ky.pe/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "l'heure",
+      "persian": "ساعت (زمان)",
+      "ipa": "/œʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "et quart",
+      "persian": "و ربع",
+      "ipa": "/e kaʁ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "et demie",
+      "persian": "و نیم",
+      "ipa": "/e də.mi/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "moins le quart",
+      "persian": "ربع کم",
+      "ipa": "/mwɛ̃ lə kaʁ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "midi",
+      "persian": "ظهر (۱۲)",
+      "ipa": "/mi.di/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "minuit",
+      "persian": "نیمه‌شب",
+      "ipa": "/mi.nɥi/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la minute",
+      "persian": "دقیقه",
+      "ipa": "/mi.nyt/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "Ça vous va ?",
+      "persian": "برایتان مناسب است؟",
+      "ipa": "/sa vu va/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "je voudrais",
+      "persian": "می‌خواستم (مؤدبانه)",
+      "ipa": "/ʒə vu.dʁɛ/",
+      "part_of_speech": "verbe"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "vocabulary",
+      "instructions_fa": "ساعت را به شکل روزمره و با حروف بنویسید.",
+      "prompt": "۷:۳۰",
+      "answers": [
+        "Il est sept heures et demie",
+        "sept heures et demie"
+      ],
+      "explanation_fa": "و نیم = et demie."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "vocabulary",
+      "instructions_fa": "ساعت را به شکل روزمره و با حروف بنویسید.",
+      "prompt": "۱۰:۴۵",
+      "answers": [
+        "Il est onze heures moins le quart",
+        "onze heures moins le quart"
+      ],
+      "explanation_fa": "۱۰:۴۵ = یازده، ربع کم."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "vocabulary",
+      "instructions_fa": "ساعت را به شکل رسمی (۲۴ ساعته) و با حروف بنویسید.",
+      "prompt": "18:20",
+      "answers": [
+        "dix-huit heures vingt",
+        "Il est dix-huit heures vingt"
+      ],
+      "explanation_fa": "در شکل رسمی دقیقه‌ها را عدد می‌گوییم."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "۱۲ شب را چه می‌گوییم؟",
+      "prompt": "Il est ___.",
+      "answers": [
+        "minuit"
+      ],
+      "explanation_fa": "minuit = ساعت ۱۲ شب؛ midi = ۱۲ ظهر.",
+      "options": [
+        "midi",
+        "minuit",
+        "douze heures du soir"
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "منشی می‌گوید «قطع نکنید». کدام است؟",
+      "prompt": "…",
+      "answers": [
+        "Ne quittez pas."
+      ],
+      "explanation_fa": "ne quittez pas = گوشی دستتان باشد.",
+      "options": [
+        "Ne quittez pas.",
+        "Laissez un message.",
+        "Allô ?"
+      ]
+    },
+    {
+      "type": "word_order",
+      "skill": "speaking",
+      "instructions_fa": "مرتب کنید.",
+      "prompt": "rendez-vous / voudrais / je / prendre",
+      "answers": [
+        "Je voudrais prendre rendez-vous."
+      ],
+      "explanation_fa": "جمله‌ی استاندارد برای گرفتن وقت."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "کامل کنید.",
+      "prompt": "— Le film commence ___ quelle heure ? — ___ vingt heures.",
+      "answers": [
+        "à, À",
+        "à / à",
+        "à à"
+      ],
+      "explanation_fa": "زمان یک رویداد: à + ساعت.",
+      "open_ended": true
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Mardi à quinze heures, ça vous va ?",
+        "Mardi à 15 heures, ça vous va ?"
+      ],
+      "explanation_fa": "à با accent grave ؛ ça با cédille.",
+      "audio_text": "Mardi à quinze heures, ça vous va ?"
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "یک گفتگوی تلفنی کوتاه بنویسید: به مطب دندانپزشک زنگ می‌زنید و برای پنجشنبه وقت می‌گیرید.",
+      "prompt": "Écrivez le dialogue.",
+      "answers": [],
+      "explanation_fa": "Allô, bonjour… Je voudrais prendre rendez-vous… Jeudi à 10 heures, c'est possible ? …",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "ساعت‌های کار روزانه‌تان را بلند بگویید: کی بیدار می‌شوید، کی کار را شروع می‌کنید، کی ناهار می‌خورید.",
+      "prompt": "Dites vos horaires.",
+      "answers": [],
+      "explanation_fa": "Je commence à huit heures et demie. Je déjeune à midi…",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/vocabulary/on-the-phone/",
+    "https://www.commeunefrancaise.com/blog/phone-calls-in-french-scripts-and-manners",
+    "https://www.lawlessfrench.com/grammar/telling-time/",
+    "https://www.connexionfrance.com/magazine/learning-french-how-to-tell-the-time-in-france/729361"
+  ]
+}

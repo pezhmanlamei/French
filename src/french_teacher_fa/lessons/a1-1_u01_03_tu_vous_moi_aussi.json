@@ -1,0 +1,277 @@
+{
+  "id": "a1-1_u01_03_tu_vous_moi_aussi",
+  "stage": "A1.1",
+  "unit": "1",
+  "order": 3,
+  "class_session": 4,
+  "level": "A1",
+  "title": "Tu ou vous ? Moi aussi, moi non plus — parler de ses goûts",
+  "objectives_fa": [
+    "انتخاب درست tu یا vous در موقعیت‌های مختلف",
+    "موافقت و مخالفت با سلیقه‌ی دیگران: moi aussi / moi non plus / moi si / pas moi",
+    "ضمیرهای تأکیدی moi، toi، vous",
+    "گفتگو درباره‌ی سرگرمی‌ها"
+  ],
+  "grammar_points": [
+    "tu / vous",
+    "pronoms toniques : moi, toi, vous",
+    "moi aussi, moi non plus, moi si, pas moi",
+    "verbes en -er : je, tu, vous"
+  ],
+  "explanation_fa": "### tu یا vous؟\n**tu** برای یک نفر آشنا: دوست، خانواده، هم‌کلاسی، بچه. **vous** برای یک نفر غریبه یا محترم (استاد، فروشنده، همکار تازه)، و همچنین برای **چند نفر** (چه آشنا چه غریبه). اگر مطمئن نیستید vous بگویید؛ اگر طرف بگوید **On peut se tutoyer ?** یعنی «می‌توانیم با هم تو صحبت کنیم؟».\n\n### moi، toi، vous\nاین‌ها ضمیرهای «تأکیدی»اند و تنها یا برای تأکید می‌آیند: **Moi, j'adore le jazz. Et toi ?** — «من؟ من عاشق جازم. تو چی؟». در فارسی هم می‌گوییم «من که…». je و tu همیشه کنار فعل‌اند، ولی moi و toi می‌توانند تنها بیایند.\n\n### موافقت و مخالفت\n| جمله‌ی طرف | موافقم | مخالفم |\n|---|---|---|\n| **J'aime le rock.** (مثبت) | **Moi aussi.** (من هم) | **Pas moi.** / **Moi, non.** (من نه) |\n| **Je n'aime pas le rock.** (منفی) | **Moi non plus.** (من هم نه) | **Moi si !** (ولی من دوست دارم!) |\n\nدام اصلی: بعد از جمله‌ی منفی نمی‌گوییم «moi aussi»؛ می‌گوییم **moi non plus**. و برای جواب مثبت به جمله‌ی منفی از **si** استفاده می‌کنیم، نه oui.\n\n### صرف یادآوری\n**danser**: je danse، tu danses، vous dansez — پایانه‌های e و es خوانده نمی‌شوند؛ فقط ez شنیده می‌شود.",
+  "examples": [
+    {
+      "fr": "— Tu aimes danser ? — Oui, j'adore ! Et toi ?",
+      "fa": "— رقصیدن دوست داری؟ — آره، عاشقشم! تو چطور؟"
+    },
+    {
+      "fr": "— Je n'aime pas le football. — Moi non plus.",
+      "fa": "— فوتبال دوست ندارم. — من هم نه."
+    },
+    {
+      "fr": "— Je déteste la photo. — Moi si, j'aime beaucoup la photo !",
+      "fa": "— از عکاسی بدم می‌آید. — ولی من خیلی دوستش دارم!"
+    },
+    {
+      "fr": "Madame, vous aimez la peinture ?",
+      "fa": "خانم، شما نقاشی دوست دارید؟"
+    }
+  ],
+  "pitfalls_fa": [
+    "بعد از جمله‌ی منفی «Moi aussi» نگویید؛ درستش «Moi non plus» است.",
+    "در جواب مثبت به سؤال یا جمله‌ی منفی si می‌گوییم: — Tu n'aimes pas le thé ? — Si !",
+    "Moi j'aime… درست است، ولی «Moi aime» غلط است: moi جای je را نمی‌گیرد.",
+    "با استاد و آدم‌های تازه tu نگویید؛ بی‌ادبی حساب می‌شود.",
+    "vous جمع هم هست: با دو دوست صمیمی هم vous می‌گویید."
+  ],
+  "culture_fa": "در فرانسه رفتن از vous به tu یک لحظه‌ی مهم اجتماعی است و معمولاً فرد بزرگ‌تر یا مقام بالاتر پیشنهادش را می‌دهد. بین جوان‌ها و دانشجوها از همان اول tu رایج است. در شرکت‌های جدید و استارتاپ‌ها هم tu زیاد شنیده می‌شود.",
+  "conversation_fr": [
+    "Vous aimez voyager ?",
+    "Moi, j'adore la musique. Et vous ?",
+    "Je n'aime pas le métro. Et vous ?",
+    "Vous préférez le cinéma ou le théâtre ?"
+  ],
+  "speaking_practice": [
+    "Moi aussi !",
+    "Moi non plus.",
+    "Moi, j'adore voyager. Et toi ?",
+    "Vous aimez la peinture ?"
+  ],
+  "vocabulary": [
+    {
+      "french": "moi",
+      "persian": "من (تأکیدی)",
+      "ipa": "/mwa/",
+      "part_of_speech": "pronom"
+    },
+    {
+      "french": "toi",
+      "persian": "تو (تأکیدی)",
+      "ipa": "/twa/",
+      "part_of_speech": "pronom"
+    },
+    {
+      "french": "moi aussi",
+      "persian": "من هم",
+      "ipa": "/mwa o.si/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "moi non plus",
+      "persian": "من هم نه",
+      "ipa": "/mwa nɔ̃ ply/",
+      "part_of_speech": "expression",
+      "notes": "بعد از جمله‌ی منفی"
+    },
+    {
+      "french": "moi si",
+      "persian": "ولی من بله",
+      "ipa": "/mwa si/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "pas moi",
+      "persian": "من نه",
+      "ipa": "/pa mwa/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "danser",
+      "persian": "رقصیدن",
+      "ipa": "/dɑ̃.se/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "chanter",
+      "persian": "آواز خواندن",
+      "ipa": "/ʃɑ̃.te/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "voyager",
+      "persian": "سفر کردن",
+      "ipa": "/vwa.ja.ʒe/",
+      "part_of_speech": "verbe",
+      "notes": "nous voyageons (با e)"
+    },
+    {
+      "french": "la peinture",
+      "persian": "نقاشی",
+      "ipa": "/pɛ̃.tyʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la photo",
+      "persian": "عکاسی، عکس",
+      "ipa": "/fo.to/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le rock",
+      "persian": "موسیقی راک",
+      "ipa": "/ʁɔk/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le jazz",
+      "persian": "جاز",
+      "ipa": "/dʒaz/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "beaucoup",
+      "persian": "خیلی، زیاد",
+      "ipa": "/bo.ku/",
+      "part_of_speech": "adverbe",
+      "example_fr": "J'aime beaucoup le thé.",
+      "example_fa": "چای را خیلی دوست دارم."
+    },
+    {
+      "french": "bizarre",
+      "persian": "عجیب",
+      "ipa": "/bi.zaʁ/",
+      "part_of_speech": "adjectif"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "skill": "culture",
+      "instructions_fa": "با استاد دانشگاه صحبت می‌کنید. کدام درست است؟",
+      "prompt": "Professeur, ___ aimez le cinéma ?",
+      "answers": [
+        "vous"
+      ],
+      "explanation_fa": "با استاد vous می‌گوییم.",
+      "options": [
+        "tu",
+        "vous"
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "جواب مناسب را انتخاب کنید (شما هم موافقید).",
+      "prompt": "— Je n'aime pas le métro. — …",
+      "answers": [
+        "Moi non plus."
+      ],
+      "explanation_fa": "بعد از جمله‌ی منفی، موافقت = moi non plus.",
+      "options": [
+        "Moi aussi.",
+        "Moi non plus.",
+        "Moi si."
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "جواب مناسب را انتخاب کنید (شما مخالفید و دوست دارید).",
+      "prompt": "— Je n'aime pas danser. — …",
+      "answers": [
+        "Moi si !"
+      ],
+      "explanation_fa": "مخالفت با جمله‌ی منفی = moi si.",
+      "options": [
+        "Moi aussi !",
+        "Moi non plus !",
+        "Moi si !"
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با moi یا toi کامل کنید.",
+      "prompt": "___, j'adore le jazz. Et ___ ?",
+      "answers": [
+        "Moi, toi",
+        "Moi / toi",
+        "moi toi"
+      ],
+      "explanation_fa": "اول خودم (moi)، بعد از طرف می‌پرسم (toi).",
+      "open_ended": true
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل را صرف کنید.",
+      "prompt": "Tu ___ (chanter) bien !",
+      "answers": [
+        "chantes"
+      ],
+      "explanation_fa": "tu → -es."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل را صرف کنید.",
+      "prompt": "Vous ___ (voyager) beaucoup ?",
+      "answers": [
+        "voyagez"
+      ],
+      "explanation_fa": "vous → -ez."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "— من عکاسی دوست دارم. — من هم!",
+      "answers": [
+        "J'aime la photo. Moi aussi !",
+        "— J'aime la photo. — Moi aussi !",
+        "J'aime la photo. — Moi aussi"
+      ],
+      "explanation_fa": "J'aime + la photo ؛ موافقت با جمله‌ی مثبت: moi aussi."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Je n'aime pas le rock. Moi non plus.",
+        "Je n'aime pas le rock, moi non plus."
+      ],
+      "explanation_fa": "n'aime با آپوستروف؛ non plus دو کلمه.",
+      "audio_text": "Je n'aime pas le rock. Moi non plus."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "یک گفتگوی کوتاه (۴ خط) بین خودتان و یک دوست درباره‌ی سلیقه بنویسید و از moi aussi / moi non plus / moi si استفاده کنید.",
+      "prompt": "Écrivez un mini-dialogue.",
+      "answers": [],
+      "explanation_fa": "نمونه: — J'aime voyager. — Moi aussi ! — Je n'aime pas le métro. — Moi si !",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/grammar/stressed-pronouns/",
+    "https://www.connexionfrance.com/news/top-tips-for-french-etiquette/606231",
+    "https://fr.wiktionary.org/wiki/non_plus"
+  ]
+}

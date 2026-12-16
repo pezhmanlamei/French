@@ -1,0 +1,253 @@
+{
+  "id": "a1-1_u02_03_nationalites_nombres",
+  "stage": "A1.1",
+  "unit": "2",
+  "order": 3,
+  "class_session": 7,
+  "level": "A1",
+  "title": "Pays et nationalités, les nombres de 0 à 20 — bilan des unités 1 et 2",
+  "objectives_fa": [
+    "گفتن کشور و ملیت (مذکر و مؤنث)",
+    "اعداد ۰ تا ۲۰ و گفتن شماره‌تلفن",
+    "مرور درس‌های ۱ و ۲"
+  ],
+  "grammar_points": [
+    "adjectifs de nationalité : masculin / féminin / pluriel",
+    "le, la, l' + pays ; à / en / au + pays",
+    "nombres 0–20",
+    "révision : être, -er, articles"
+  ],
+  "explanation_fa": "### ملیت‌ها\nصفت ملیت با **حرف کوچک** نوشته می‌شود و با فاعل هم‌جنس می‌شود:\n| مذکر | مؤنث | قاعده |\n|---|---|---|\n| français، anglais، japonais، chinois | française، anglaise، japonaise، chinoise | + e (s خوانده‌نشده حالا «ز» می‌شود) |\n| iranien، italien، canadien | iranienne، italienne، canadienne | -ien → -ienne |\n| allemand، américain، espagnol | allemande، américaine، espagnole | + e |\n| belge، suisse، russe | همان | با -e تمام می‌شود |\nجمع: + s (اگر به s تمام نشود): **Ils sont iraniens.** / **Elles sont françaises.**\n\n### کشورها\nکشورها حرف تعریف دارند: **la France، l'Iran (m)، l'Italie، l'Allemagne، le Japon، le Canada، la Chine، les États-Unis**. در کشوری بودن/رفتن: **en** + مؤنث یا شروع با حرف صدادار (en France، en Iran)، **au** + مذکر (au Japon، au Canada)، **aux** + جمع (aux États-Unis). این را بعداً بیشتر تمرین می‌کنیم.\n\n### اعداد ۰ تا ۲۰\nzéro، un، deux، trois، quatre، cinq، six، sept، huit، neuf، dix، onze، douze، treize، quatorze، quinze، seize، dix-sept، dix-huit، dix-neuf، vingt.\nشماره‌تلفن فرانسه دوتا دوتا خوانده می‌شود: **06 12 15 18 20** = «zéro six، douze، quinze، dix-huit، vingt».",
+  "examples": [
+    {
+      "fr": "Je suis iranien et ma femme est iranienne aussi.",
+      "fa": "من ایرانی هستم و همسرم هم ایرانی است."
+    },
+    {
+      "fr": "Kyoko est japonaise, elle habite au Japon.",
+      "fa": "کیوکو ژاپنی است، در ژاپن زندگی می‌کند."
+    },
+    {
+      "fr": "Mon numéro, c'est le 06 14 17 12 09.",
+      "fa": "شماره‌ام ۰۶ ۱۴ ۱۷ ۱۲ ۰۹ است."
+    },
+    {
+      "fr": "Ils sont canadiens, ils parlent français et anglais.",
+      "fa": "آن‌ها کانادایی‌اند، فرانسه و انگلیسی حرف می‌زنند."
+    }
+  ],
+  "pitfalls_fa": [
+    "ملیت را با حرف کوچک بنویسید: Je suis français (ولی اسم مردم با حرف بزرگ: les Français).",
+    "در مؤنث صدای آخر عوض می‌شود: français «فرانسه» → française «فرانسز»؛ iranien «ایرانیَن» → iranienne «ایرانیِن».",
+    "six و dix وقتی تنها می‌آیند s/x آخرشان «س» خوانده می‌شود، و huit «ویت».",
+    "l'Iran مذکر است: en Iran، l'Iran est grand."
+  ],
+  "culture_fa": "شماره‌ی موبایل در فرانسه با 06 یا 07 شروع می‌شود و ده رقمی است؛ همیشه آن را دو رقم دو رقم می‌خوانند. کد کشور فرانسه +33 و ایران +98 است.",
+  "conversation_fr": [
+    "Vous êtes de quelle nationalité ?",
+    "Quel est votre numéro de téléphone ? (inventez-le)",
+    "Vous parlez quelles langues ?"
+  ],
+  "speaking_practice": [
+    "Je suis iranien. Elle est iranienne.",
+    "Il est français. Elle est française.",
+    "Zéro six, douze, quinze, dix-huit, vingt.",
+    "onze, douze, treize, quatorze, quinze, seize"
+  ],
+  "vocabulary": [
+    {
+      "french": "iranien / iranienne",
+      "persian": "ایرانی",
+      "ipa": "/i.ʁa.njɛ̃/ /i.ʁa.njɛn/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "français / française",
+      "persian": "فرانسوی",
+      "ipa": "/fʁɑ̃.sɛ/ /fʁɑ̃.sɛz/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "anglais / anglaise",
+      "persian": "انگلیسی",
+      "ipa": "/ɑ̃.ɡlɛ/ /ɑ̃.ɡlɛz/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "allemand / allemande",
+      "persian": "آلمانی",
+      "ipa": "/al.mɑ̃/ /al.mɑ̃d/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "italien / italienne",
+      "persian": "ایتالیایی",
+      "ipa": "/i.ta.ljɛ̃/ /i.ta.ljɛn/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "japonais / japonaise",
+      "persian": "ژاپنی",
+      "ipa": "/ʒa.pɔ.nɛ/ /ʒa.pɔ.nɛz/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "espagnol / espagnole",
+      "persian": "اسپانیایی",
+      "ipa": "/ɛs.pa.ɲɔl/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "suisse",
+      "persian": "سوئیسی",
+      "ipa": "/sɥis/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "la France",
+      "persian": "فرانسه",
+      "ipa": "/fʁɑ̃s/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "l'Iran",
+      "persian": "ایران",
+      "ipa": "/i.ʁɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le Japon",
+      "persian": "ژاپن",
+      "ipa": "/ʒa.pɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le numéro de téléphone",
+      "persian": "شماره‌تلفن",
+      "ipa": "/ny.me.ʁo də te.le.fɔn/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la langue",
+      "persian": "زبان",
+      "ipa": "/lɑ̃ɡ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "quinze",
+      "persian": "پانزده",
+      "ipa": "/kɛ̃z/",
+      "part_of_speech": "nombre"
+    },
+    {
+      "french": "seize",
+      "persian": "شانزده",
+      "ipa": "/sɛz/",
+      "part_of_speech": "nombre"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "شکل مؤنث را بنویسید.",
+      "prompt": "Il est italien. → Elle est ___.",
+      "answers": [
+        "italienne"
+      ],
+      "explanation_fa": "-ien → -ienne."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "شکل مؤنث را بنویسید.",
+      "prompt": "Il est allemand. → Elle est ___.",
+      "answers": [
+        "allemande"
+      ],
+      "explanation_fa": "+ e."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "شکل مؤنث را بنویسید.",
+      "prompt": "Il est suisse. → Elle est ___.",
+      "answers": [
+        "suisse"
+      ],
+      "explanation_fa": "با -e تمام می‌شود و تغییر نمی‌کند."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "جمع کنید.",
+      "prompt": "Elle est française. → Elles sont ___.",
+      "answers": [
+        "françaises"
+      ],
+      "explanation_fa": "+ s."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "شماره‌تلفن را با رقم بنویسید.",
+      "prompt": "🔊 Écoutez le numéro.",
+      "answers": [
+        "06 12 15 18 20",
+        "0612151820"
+      ],
+      "explanation_fa": "شماره‌ها دوتا دوتا خوانده می‌شوند.",
+      "audio_text": "zéro six, douze, quinze, dix-huit, vingt"
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "عدد را با حروف بنویسید.",
+      "prompt": "14 = ___",
+      "answers": [
+        "quatorze"
+      ],
+      "explanation_fa": "quatorze."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "عدد را با حروف بنویسید.",
+      "prompt": "17 = ___",
+      "answers": [
+        "dix-sept"
+      ],
+      "explanation_fa": "dix + sept با خط تیره."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "او (زن) ایرانی است و فرانسه حرف می‌زند.",
+      "answers": [
+        "Elle est iranienne et elle parle français",
+        "Elle est iranienne, elle parle français"
+      ],
+      "explanation_fa": "iranienne با دو n."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "مرور: درباره‌ی یک دوست خارجی (واقعی یا خیالی) ۴ جمله بنویسید: اسم، ملیت، شغل، شهر، زبان‌ها.",
+      "prompt": "Présentez un ami étranger.",
+      "answers": [],
+      "explanation_fa": "نمونه: C'est Marco. Il est italien. Il est architecte. Il habite à Rome. Il parle italien et anglais.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/vocabulary/nationalities/",
+    "https://www.laits.utexas.edu/tex/gr/adj2.html",
+    "https://boisestate.pressbooks.pub/french101/?p=171"
+  ]
+}

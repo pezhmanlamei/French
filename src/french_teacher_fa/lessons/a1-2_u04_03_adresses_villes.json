@@ -1,0 +1,305 @@
+{
+  "id": "a1-2_u04_03_adresses_villes",
+  "stage": "A1.2",
+  "unit": "4",
+  "order": 3,
+  "class_session": 13,
+  "level": "A1",
+  "title": "Se donner rendez-vous en ville : adresses et lieux",
+  "objectives_fa": [
+    "قرار گذاشتن با دوست: کجا، کی، ساعت چند",
+    "پرسیدن و گفتن آدرس",
+    "خواندن آدرس فرانسوی (شماره، خیابان، کد پستی)",
+    "آشنایی با شهرها و فضاهای شهری فرانسه"
+  ],
+  "grammar_points": [
+    "proposer : On va… ? Tu veux… ?",
+    "accepter / refuser : D'accord ! Volontiers. Désolé(e), je ne peux pas.",
+    "Quelle est votre adresse ? J'habite au 12, rue…",
+    "révision : à + article, aller, l'heure"
+  ],
+  "explanation_fa": "### پیشنهاد دادن\n- **On va au cinéma ce soir ?** — امشب بریم سینما؟ (on = ما، خودمانی)\n- **Tu veux prendre un café ?** — می‌خوای قهوه بخوریم؟\n- **On se retrouve où ? / à quelle heure ?** — کجا / ساعت چند همدیگر را ببینیم؟\n- **On se retrouve devant la gare à 19 heures.** — ساعت ۷ جلوی ایستگاه.\n\n### قبول یا رد\n| قبول | رد |\n|---|---|\n| **D'accord !** / **OK !** / **Avec plaisir !** / **Volontiers.** | **Désolé(e), je ne peux pas.** / **Je ne suis pas libre.** / **Une autre fois ?** |\n\n### آدرس\nسؤال: **Quelle est votre adresse ?** / **Tu habites où ?**\nجواب: **J'habite au 12, rue Victor-Hugo.** — یعنی «در شماره‌ی ۱۲». در فرانسه **اول شماره‌ی پلاک** می‌آید، بعد نوع خیابان و اسمش، بعد **کد پستی** (۵ رقم) و اسم شهر:\n\n```\nM. Ali REZAEI\n12, rue Victor-Hugo\n75015 Paris\n```\n\nدر پاریس دو رقم آخر کد پستی شماره‌ی **arrondissement** (منطقه) است: 75015 = منطقه‌ی ۱۵. پاریس ۲۰ منطقه دارد که مثل حلزون از مرکز به بیرون شماره‌گذاری شده‌اند.\n\nانواع خیابان: **la rue** (خیابان)، **l'avenue** (خیابان پهن)، **le boulevard** (بلوار)، **la place** (میدان)، **l'impasse** (بن‌بست).\n\nشماره‌ی طبقه: **au troisième étage** (طبقه‌ی سوم) — **le rez-de-chaussée** همکف است.",
+  "examples": [
+    {
+      "fr": "— On va au restaurant samedi ? — D'accord ! On se retrouve où ?",
+      "fa": "— شنبه بریم رستوران؟ — باشه! کجا همدیگر را ببینیم؟"
+    },
+    {
+      "fr": "On se retrouve devant le musée à quatorze heures.",
+      "fa": "ساعت دو جلوی موزه همدیگر را می‌بینیم."
+    },
+    {
+      "fr": "Désolée, je ne peux pas. Je travaille.",
+      "fa": "ببخشید، نمی‌توانم. کار دارم."
+    },
+    {
+      "fr": "J'habite au 8, avenue de la République, au deuxième étage.",
+      "fa": "در پلاک ۸ خیابان رپوبلیک، طبقه‌ی دوم زندگی می‌کنم."
+    }
+  ],
+  "pitfalls_fa": [
+    "در آدرس فرانسوی شماره قبل از اسم خیابان می‌آید: 12, rue… (نه rue…, 12).",
+    "J'habite au 12 (با au)، یعنی «در پلاک ۱۲».",
+    "devant = جلوی، derrière = پشتِ؛ devant le cinéma (de لازم نیست).",
+    "Désolé برای مرد، Désolée برای زن (تلفظ یکسان)."
+  ],
+  "culture_fa": "شهرهای فرانسه معمولاً یک مرکز تاریخی (le centre-ville) دارند با یک میدان اصلی، کلیسا (l'église)، شهرداری (la mairie) و بازار هفتگی. در هر شهر کوچک یا بزرگ تقریباً همیشه یک «Rue Victor-Hugo»، «Place de la République» یا «Avenue Jean-Jaurès» پیدا می‌شود؛ خیابان‌ها اغلب به نام آدم‌های مشهور یا تاریخ‌های مهم‌اند. خانه‌ها در پاریس معمولاً آپارتمان‌اند و ورودی ساختمان کد دارد (le digicode).",
+  "conversation_fr": [
+    "Je vous propose d'aller au musée samedi. Vous êtes libre ?",
+    "Quel est votre quartier préféré dans votre ville ?",
+    "Décrivez où vous habitez : rue, étage, quartier."
+  ],
+  "speaking_practice": [
+    "On va au cinéma ce soir ?",
+    "D'accord, avec plaisir !",
+    "Désolé, je ne peux pas.",
+    "J'habite au douze, rue Victor-Hugo."
+  ],
+  "vocabulary": [
+    {
+      "french": "l'adresse",
+      "persian": "آدرس",
+      "ipa": "/a.dʁɛs/",
+      "part_of_speech": "nom",
+      "gender": "f",
+      "notes": "با یک d و دو s"
+    },
+    {
+      "french": "la rue",
+      "persian": "خیابان",
+      "ipa": "/ʁy/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "l'avenue",
+      "persian": "خیابان پهن",
+      "ipa": "/av.ny/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le boulevard",
+      "persian": "بلوار",
+      "ipa": "/bul.vaʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la place",
+      "persian": "میدان",
+      "ipa": "/plas/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le code postal",
+      "persian": "کد پستی",
+      "ipa": "/kɔd pɔs.tal/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le quartier",
+      "persian": "محله",
+      "ipa": "/kaʁ.tje/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'arrondissement",
+      "persian": "منطقه‌ی شهری (پاریس، لیون، مارسی)",
+      "ipa": "/a.ʁɔ̃.dis.mɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'étage",
+      "persian": "طبقه",
+      "ipa": "/e.taʒ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le rez-de-chaussée",
+      "persian": "همکف",
+      "ipa": "/ʁe.də.ʃo.se/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "devant",
+      "persian": "جلوی",
+      "ipa": "/də.vɑ̃/",
+      "part_of_speech": "préposition"
+    },
+    {
+      "french": "derrière",
+      "persian": "پشتِ",
+      "ipa": "/dɛ.ʁjɛʁ/",
+      "part_of_speech": "préposition"
+    },
+    {
+      "french": "se retrouver",
+      "persian": "همدیگر را دیدن (در جایی)",
+      "ipa": "/sə ʁə.tʁu.ve/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "d'accord",
+      "persian": "باشه، موافقم",
+      "ipa": "/da.kɔʁ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "volontiers",
+      "persian": "با کمال میل",
+      "ipa": "/vɔ.lɔ̃.tje/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "désolé(e)",
+      "persian": "متأسف",
+      "ipa": "/de.zɔ.le/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "la mairie",
+      "persian": "شهرداری",
+      "ipa": "/mɛ.ʁi/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le centre-ville",
+      "persian": "مرکز شهر",
+      "ipa": "/sɑ̃.tʁə.vil/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "skill": "speaking",
+      "instructions_fa": "دوستتان پیشنهاد سینما می‌دهد و شما می‌خواهید قبول کنید.",
+      "prompt": "— On va au cinéma ce soir ? — …",
+      "answers": [
+        "Avec plaisir !"
+      ],
+      "explanation_fa": "Avec plaisir = با کمال میل.",
+      "options": [
+        "Désolé, je ne peux pas.",
+        "Avec plaisir !",
+        "Une autre fois ?"
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "culture",
+      "instructions_fa": "در آدرس 75011 Paris، شماره‌ی منطقه (arrondissement) چند است؟",
+      "prompt": "75011 Paris → ___ arrondissement",
+      "answers": [
+        "11"
+      ],
+      "explanation_fa": "دو رقم آخر کد پستی پاریس = شماره‌ی منطقه.",
+      "options": [
+        "7",
+        "75",
+        "11",
+        "1"
+      ]
+    },
+    {
+      "type": "word_order",
+      "skill": "writing",
+      "instructions_fa": "آدرس را به ترتیب درست بنویسید.",
+      "prompt": "Paris / rue de la Paix / 75002 / 5,",
+      "answers": [
+        "5, rue de la Paix, 75002 Paris",
+        "5, rue de la Paix 75002 Paris",
+        "5 rue de la Paix 75002 Paris"
+      ],
+      "explanation_fa": "شماره، خیابان، کد پستی، شهر."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "کامل کنید.",
+      "prompt": "On se retrouve ___ la gare à 18 heures ? (جلوی)",
+      "answers": [
+        "devant"
+      ],
+      "explanation_fa": "devant = جلوی."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "مرور à + article: کامل کنید.",
+      "prompt": "On va ___ restaurant ou ___ pizzeria ?",
+      "answers": [
+        "au, à la",
+        "au / à la",
+        "au à la"
+      ],
+      "explanation_fa": "restaurant مذکر → au ؛ pizzeria مؤنث → à la.",
+      "open_ended": true
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "ببخشید (زن)، نمی‌توانم. آزاد نیستم.",
+      "answers": [
+        "Désolée, je ne peux pas. Je ne suis pas libre."
+      ],
+      "explanation_fa": "Désolée با e برای زن."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "در طبقه‌ی سوم زندگی می‌کنم.",
+      "answers": [
+        "J'habite au troisième étage"
+      ],
+      "explanation_fa": "au troisième étage."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "On se retrouve devant le musée à quatorze heures.",
+        "On se retrouve devant le musée à 14 heures."
+      ],
+      "explanation_fa": "se retrouve ؛ à با accent.",
+      "audio_text": "On se retrouve devant le musée à quatorze heures."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "یک پیامک (SMS) به دوستتان بنویسید و برای آخر هفته قرار بگذارید: کجا، کی، ساعت چند، کجا همدیگر را ببینید.",
+      "prompt": "Écrivez un SMS.",
+      "answers": [],
+      "explanation_fa": "Salut Léa ! On va au musée samedi ? On se retrouve devant la gare à 14 h ? Bisous !",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "آدرس خودتان (یا یک آدرس خیالی در فرانسه) را بلند بگویید و هجی کنید.",
+      "prompt": "Dites et épelez votre adresse.",
+      "answers": [],
+      "explanation_fa": "J'habite au 25, rue des Lilas, 69003 Lyon. Lilas : L-I-L-A-S.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/FraFr.pdf",
+    "https://ling-app.com/blog/french-addresses/",
+    "https://fluentu.com/blog/french/french-phone-conversation",
+    "https://www.lawlessfrench.com/grammar/telling-time/"
+  ]
+}

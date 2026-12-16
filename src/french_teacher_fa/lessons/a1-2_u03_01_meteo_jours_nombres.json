@@ -1,0 +1,287 @@
+{
+  "id": "a1-2_u03_01_meteo_jours_nombres",
+  "stage": "A1.2",
+  "unit": "3",
+  "order": 1,
+  "class_session": 8,
+  "level": "A1",
+  "title": "Quel temps fait-il ? Les jours, les saisons et les nombres jusqu'à 100",
+  "objectives_fa": [
+    "حرف زدن درباره‌ی آب‌وهوا",
+    "روزهای هفته و فصل‌ها",
+    "اعداد ۲۰ تا ۱۰۰ (به‌خصوص ۷۰، ۸۰، ۹۰)"
+  ],
+  "grammar_points": [
+    "il fait + adjectif ; il pleut, il neige ; il y a du vent / du soleil",
+    "jours de la semaine (sans majuscule)",
+    "saisons : en été, en automne, en hiver, au printemps",
+    "nombres 20–100"
+  ],
+  "explanation_fa": "### هوا چطور است؟\n**Quel temps fait-il ?** (کِل تان فِ‌تیل) — هوا چطور است؟\n- **Il fait beau / chaud / froid / mauvais.** — هوا خوب / گرم / سرد / بد است.\n- **Il pleut.** باران می‌آید. **Il neige.** برف می‌آید.\n- **Il y a du soleil / du vent / des nuages.** آفتابی / باد / ابری است.\n- **Il fait 25 degrés.** — ۲۵ درجه است.\nدر فارسی می‌گوییم «هوا گرم است»، ولی در فرانسه فاعل **il** است و فعل **faire**: il fait chaud.\n\n### روزهای هفته (با حرف کوچک)\nlundi، mardi، mercredi، jeudi، vendredi، samedi، dimanche. هفته‌ی فرانسوی از **دوشنبه** شروع می‌شود. **le lundi** = دوشنبه‌ها (عادت)؛ **lundi** = همین دوشنبه.\n\n### فصل‌ها\n**le printemps** (بهار)، **l'été** (تابستان)، **l'automne** (پاییز)، **l'hiver** (زمستان) — همه مذکر. «در»: **en** été، **en** automne، **en** hiver ولی **au** printemps.\n\n### اعداد تا ۱۰۰\n۲۰ vingt، ۳۰ trente، ۴۰ quarante، ۵۰ cinquante، ۶۰ soixante. ۲۱ **vingt et un**، ۲۲ vingt-deux …\nمنطق عجیب فرانسوی:\n- ۷۰ = ۶۰+۱۰ → **soixante-dix**، ۷۱ soixante **et** onze، ۷۵ soixante-quinze\n- ۸۰ = ۴×۲۰ → **quatre-vingts**، ۸۱ quatre-vingt-un (بدون et و بدون s)\n- ۹۰ = ۴×۲۰+۱۰ → **quatre-vingt-dix**، ۹۹ quatre-vingt-dix-neuf\n- ۱۰۰ **cent**\nدر بلژیک و سوئیس septante (۷۰) و nonante (۹۰) می‌گویند.",
+  "examples": [
+    {
+      "fr": "Aujourd'hui, il fait beau et il fait 22 degrés.",
+      "fa": "امروز هوا خوب است و ۲۲ درجه است."
+    },
+    {
+      "fr": "En hiver, à Téhéran, il neige parfois.",
+      "fa": "زمستان در تهران گاهی برف می‌آید."
+    },
+    {
+      "fr": "Le samedi, je joue au football.",
+      "fa": "شنبه‌ها فوتبال بازی می‌کنم."
+    },
+    {
+      "fr": "Mon grand-père a quatre-vingt-deux ans.",
+      "fa": "پدربزرگم ۸۲ سال دارد."
+    }
+  ],
+  "pitfalls_fa": [
+    "«Le temps est chaud» نگویید؛ بگویید Il fait chaud.",
+    "روزها و ماه‌ها در فرانسه با حرف کوچک نوشته می‌شوند: lundi، juin.",
+    "au printemps ولی en été / en automne / en hiver.",
+    "۸۰ = quatre-vingts (با s) ولی ۸۳ = quatre-vingt-trois (بدون s).",
+    "هفته از lundi شروع می‌شود، نه از samedi مثل ایران."
+  ],
+  "culture_fa": "۲۱ ژوئن، اولین روز تابستان، در فرانسه «عید موسیقی» (la Fête de la musique) است که از ۱۹۸۲ شروع شد: هر کسی می‌تواند در خیابان ساز بزند و کنسرت‌ها رایگان‌اند. پیش‌بینی هوا را فرانسوی‌ها در سایت Météo-France یا آخر اخبار تلویزیون می‌بینند.",
+  "conversation_fr": [
+    "Quel temps fait-il aujourd'hui chez vous ?",
+    "Quelle saison préférez-vous ? Pourquoi ?",
+    "Qu'est-ce que vous faites le vendredi ?"
+  ],
+  "speaking_practice": [
+    "Quel temps fait-il ?",
+    "Il fait beau, il fait chaud.",
+    "Il pleut et il y a du vent.",
+    "soixante-dix, quatre-vingts, quatre-vingt-dix",
+    "lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche"
+  ],
+  "vocabulary": [
+    {
+      "french": "le temps",
+      "persian": "هوا؛ زمان",
+      "ipa": "/tɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "il fait beau",
+      "persian": "هوا خوب است",
+      "ipa": "/il fɛ bo/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "il fait chaud / froid",
+      "persian": "هوا گرم / سرد است",
+      "ipa": "/ʃo/ /fʁwa/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "il pleut",
+      "persian": "باران می‌آید",
+      "ipa": "/il plø/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "il neige",
+      "persian": "برف می‌آید",
+      "ipa": "/il nɛʒ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "le soleil",
+      "persian": "خورشید، آفتاب",
+      "ipa": "/sɔ.lɛj/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le vent",
+      "persian": "باد",
+      "ipa": "/vɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le nuage",
+      "persian": "ابر",
+      "ipa": "/nɥaʒ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le degré",
+      "persian": "درجه",
+      "ipa": "/də.ɡʁe/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "lundi",
+      "persian": "دوشنبه",
+      "ipa": "/lœ̃.di/",
+      "part_of_speech": "nom",
+      "gender": "m",
+      "notes": "همه‌ی روزها مذکرند"
+    },
+    {
+      "french": "samedi",
+      "persian": "شنبه",
+      "ipa": "/sam.di/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "dimanche",
+      "persian": "یکشنبه",
+      "ipa": "/di.mɑ̃ʃ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le printemps",
+      "persian": "بهار",
+      "ipa": "/pʁɛ̃.tɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'été",
+      "persian": "تابستان",
+      "ipa": "/e.te/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'hiver",
+      "persian": "زمستان",
+      "ipa": "/i.vɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "soixante-dix",
+      "persian": "هفتاد",
+      "ipa": "/swa.sɑ̃t.dis/",
+      "part_of_speech": "nombre"
+    },
+    {
+      "french": "quatre-vingts",
+      "persian": "هشتاد",
+      "ipa": "/ka.tʁə.vɛ̃/",
+      "part_of_speech": "nombre"
+    },
+    {
+      "french": "quatre-vingt-dix",
+      "persian": "نود",
+      "ipa": "/ka.tʁə.vɛ̃.dis/",
+      "part_of_speech": "nombre"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "کدام جمله یعنی «هوا سرد است»؟",
+      "prompt": "…",
+      "answers": [
+        "Il fait froid."
+      ],
+      "explanation_fa": "il fait + صفت.",
+      "options": [
+        "Il est froid.",
+        "Il fait froid.",
+        "Le temps froid."
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "روز بعد را بنویسید.",
+      "prompt": "mardi → ___",
+      "answers": [
+        "mercredi"
+      ],
+      "explanation_fa": "lundi, mardi, mercredi…"
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "en یا au؟",
+      "prompt": "___ printemps, il fait doux.",
+      "answers": [
+        "Au",
+        "au"
+      ],
+      "explanation_fa": "فقط printemps با au می‌آید."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "عدد را با حروف بنویسید.",
+      "prompt": "71 = ___",
+      "answers": [
+        "soixante et onze"
+      ],
+      "explanation_fa": "۶۰ + ۱۱."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "عدد را با حروف بنویسید.",
+      "prompt": "80 = ___",
+      "answers": [
+        "quatre-vingts"
+      ],
+      "explanation_fa": "۴ × ۲۰، با s."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "عدد را با حروف بنویسید.",
+      "prompt": "95 = ___",
+      "answers": [
+        "quatre-vingt-quinze"
+      ],
+      "explanation_fa": "۸۰ + ۱۵."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "عددها را با رقم بنویسید (با ویرگول جدا کنید).",
+      "prompt": "🔊 Écoutez les nombres.",
+      "answers": [
+        "72, 88, 91",
+        "72 88 91",
+        "72,88,91"
+      ],
+      "explanation_fa": "soixante-douze = 72 ؛ quatre-vingt-huit = 88 ؛ quatre-vingt-onze = 91.",
+      "audio_text": "soixante-douze, quatre-vingt-huit, quatre-vingt-onze"
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "امروز باران می‌آید و باد می‌وزد.",
+      "answers": [
+        "Aujourd'hui, il pleut et il y a du vent",
+        "Aujourd'hui il pleut et il y a du vent"
+      ],
+      "explanation_fa": "il pleut ؛ il y a du vent."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "آب‌وهوای شهرتان را در ۴ فصل توصیف کنید (هر فصل یک جمله).",
+      "prompt": "Le temps dans ma ville.",
+      "answers": [],
+      "explanation_fa": "نمونه: Au printemps, il fait doux. En été, il fait très chaud. En automne, il pleut. En hiver, il fait froid.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.berlitz.com/blog/weather-expressions-french",
+    "https://boisestate.pressbooks.pub/french101/chapter/partie-un-le-temps-les-saisons-chiffres-70-a-100-vocabulaire/",
+    "https://www.lawlessfrench.com/vocabulary/numbers/"
+  ]
+}

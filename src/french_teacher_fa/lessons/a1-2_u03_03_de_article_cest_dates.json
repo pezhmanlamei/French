@@ -1,0 +1,330 @@
+{
+  "id": "a1-2_u03_03_de_article_cest_dates",
+  "stage": "A1.2",
+  "unit": "3",
+  "order": 3,
+  "class_session": 10,
+  "level": "A1",
+  "title": "De + article, c'est / il est, et la date",
+  "objectives_fa": [
+    "ترکیب de با حرف تعریف: du، de la، de l'، des",
+    "فرق c'est و il/elle est",
+    "گفتن و نوشتن تاریخ و ماه‌ها",
+    "پرسیدن تاریخ تولد"
+  ],
+  "grammar_points": [
+    "de + le = du, de + les = des",
+    "c'est + nom / il est + adjectif",
+    "la date : le 14 juillet, le premier mai",
+    "les mois de l'année"
+  ],
+  "explanation_fa": "### de + حرف تعریف\n**de** یعنی «از» یا «ـِ» (مالکیت/ارتباط): **la voiture de Paul** (ماشینِ پل). وقتی de کنار le یا les بیاید، با هم ترکیب می‌شوند:\n\n| | |\n|---|---|\n| de + **le** → **du** | le père **du** garçon |\n| de + **la** → de la (بدون تغییر) | la porte **de la** maison |\n| de + **l'** → de l' (بدون تغییر) | le nom **de l'**hôtel |\n| de + **les** → **des** | la mère **des** enfants |\n\nهمین را بعد از **près de** (نزدیکِ)، **en face de** (روبه‌روی)، **à côté de** (کنارِ) هم می‌بینید: **à côté du cinéma**.\n\n### c'est یا il est؟\n- **c'est** + اسم (معمولاً با حرف تعریف یا صفت ملکی) یا اسم خاص: **C'est mon frère. C'est un acteur. C'est Paul.**\n- **il / elle est** + صفت یا شغل بدون حرف تعریف: **Il est grand. Elle est médecin.**\n- برای نظر دادن درباره‌ی یک موقعیت: **C'est génial ! C'est cher.**\n\n### تاریخ\n**On est le combien ?** / **Quelle est la date aujourd'hui ?** → **Nous sommes le 14 juillet.** / **On est le 14 juillet.**\n- روزها با عدد معمولی گفته می‌شوند، فقط روز اول: **le premier** (le 1er): **le premier mai**.\n- ماه‌ها و روزهای هفته با حرف کوچک نوشته می‌شوند: **lundi 3 mars**.\n- ماه‌ها: janvier، février، mars، avril، mai، juin، juillet، août، septembre، octobre، novembre، décembre. «در ماهِ…» = **en** mars یا **au mois de** mars.\n- سال: **en 2026** (deux mille vingt-six).\n- تولد: **Mon anniversaire, c'est le 21 mars.** / **Je suis né(e) le 21 mars 1998.**",
+  "examples": [
+    {
+      "fr": "C'est la voiture du professeur.",
+      "fa": "این ماشینِ استاد است."
+    },
+    {
+      "fr": "Le café est à côté de la gare.",
+      "fa": "کافه کنار ایستگاه قطار است."
+    },
+    {
+      "fr": "— C'est qui ? — C'est Lucie. Elle est très sympa.",
+      "fa": "— این کیه؟ — لوسیه. خیلی مهربان است."
+    },
+    {
+      "fr": "Aujourd'hui, nous sommes le premier avril.",
+      "fa": "امروز اول آوریل است."
+    },
+    {
+      "fr": "Mon anniversaire, c'est le 3 octobre.",
+      "fa": "تولدم سوم اکتبر است."
+    }
+  ],
+  "pitfalls_fa": [
+    "«de le» و «de les» هرگز نمی‌نویسیم؛ du و des.",
+    "«C'est grand» درباره‌ی یک موقعیت یا چیز کلی است؛ برای یک آدم بگویید Il est grand.",
+    "«Il est un acteur» غلط است؛ C'est un acteur یا Il est acteur.",
+    "روز اول ماه: le premier، نه «le un».",
+    "ماه‌ها با حرف بزرگ نوشته نمی‌شوند: mars، نه Mars.",
+    "août را «اوت» یا «او» بخوانید؛ a خوانده نمی‌شود."
+  ],
+  "culture_fa": "۱۴ ژوییه (le 14 juillet) روز ملی فرانسه است و با رژه و آتش‌بازی جشن گرفته می‌شود. «le poisson d'avril» شوخی اول آوریل است: بچه‌ها یک ماهی کاغذی به پشت دیگران می‌چسبانند. در فرانسه تاریخ را به ترتیب روز/ماه/سال می‌نویسند: 21/03/2026.",
+  "conversation_fr": [
+    "On est le combien aujourd'hui ?",
+    "C'est quand, votre anniversaire ?",
+    "Quel est votre mois préféré ? Pourquoi ?",
+    "Qui est-ce ? (montrez une photo) Qu'est-ce qu'il fait ?"
+  ],
+  "speaking_practice": [
+    "On est le premier mai.",
+    "Mon anniversaire, c'est le vingt et un mars.",
+    "C'est la maison du professeur.",
+    "Il est sympa, c'est mon ami."
+  ],
+  "vocabulary": [
+    {
+      "french": "janvier",
+      "persian": "ژانویه",
+      "ipa": "/ʒɑ̃.vje/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "février",
+      "persian": "فوریه",
+      "ipa": "/fe.vʁi.je/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "mars",
+      "persian": "مارس",
+      "ipa": "/maʁs/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "avril",
+      "persian": "آوریل",
+      "ipa": "/a.vʁil/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "mai",
+      "persian": "مه",
+      "ipa": "/mɛ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "juin",
+      "persian": "ژوئن",
+      "ipa": "/ʒɥɛ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "juillet",
+      "persian": "ژوئیه",
+      "ipa": "/ʒɥi.jɛ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "août",
+      "persian": "اوت",
+      "ipa": "/u(t)/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "septembre",
+      "persian": "سپتامبر",
+      "ipa": "/sɛp.tɑ̃bʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "octobre",
+      "persian": "اکتبر",
+      "ipa": "/ɔk.tɔbʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "novembre",
+      "persian": "نوامبر",
+      "ipa": "/nɔ.vɑ̃bʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "décembre",
+      "persian": "دسامبر",
+      "ipa": "/de.sɑ̃bʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la date",
+      "persian": "تاریخ",
+      "ipa": "/dat/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "l'anniversaire",
+      "persian": "تولد، سالگرد",
+      "ipa": "/a.ni.vɛʁ.sɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "premier / première",
+      "persian": "اول",
+      "ipa": "/pʁə.mje/ /pʁə.mjɛʁ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "aujourd'hui",
+      "persian": "امروز",
+      "ipa": "/o.ʒuʁ.dɥi/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "à côté de",
+      "persian": "کنارِ",
+      "ipa": "/a ko.te də/",
+      "part_of_speech": "préposition"
+    },
+    {
+      "french": "en face de",
+      "persian": "روبه‌رویِ",
+      "ipa": "/ɑ̃ fas də/",
+      "part_of_speech": "préposition"
+    },
+    {
+      "french": "près de",
+      "persian": "نزدیکِ",
+      "ipa": "/pʁɛ də/",
+      "part_of_speech": "préposition"
+    },
+    {
+      "french": "sympa",
+      "persian": "مهربان، باحال",
+      "ipa": "/sɛ̃.pa/",
+      "part_of_speech": "adjectif"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با du، de la، de l' یا des کامل کنید.",
+      "prompt": "C'est le livre ___ professeur.",
+      "answers": [
+        "du"
+      ],
+      "explanation_fa": "de + le = du."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با du، de la، de l' یا des کامل کنید.",
+      "prompt": "Voici la photo ___ enfants.",
+      "answers": [
+        "des"
+      ],
+      "explanation_fa": "de + les = des."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با du، de la، de l' یا des کامل کنید.",
+      "prompt": "Le restaurant est en face ___ hôpital.",
+      "answers": [
+        "de l'"
+      ],
+      "explanation_fa": "قبل از حرف صدادار یا h بی‌صدا: de l'."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "C'est یا Il est؟",
+      "prompt": "___ un ami de Paul.",
+      "answers": [
+        "C'est"
+      ],
+      "explanation_fa": "اسم با حرف تعریف → c'est.",
+      "options": [
+        "C'est",
+        "Il est"
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "C'est یا Elle est؟",
+      "prompt": "Voici Sophie. ___ très sympa.",
+      "answers": [
+        "Elle est"
+      ],
+      "explanation_fa": "صفت برای یک نفر → elle est.",
+      "options": [
+        "C'est",
+        "Elle est"
+      ]
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "تاریخ را به فرانسه بنویسید (با حروف).",
+      "prompt": "امروز اول مه است.",
+      "answers": [
+        "Aujourd'hui, nous sommes le premier mai",
+        "Aujourd'hui, on est le premier mai",
+        "Nous sommes le premier mai",
+        "On est le premier mai",
+        "Aujourd'hui c'est le premier mai"
+      ],
+      "explanation_fa": "روز اول = le premier ؛ ماه با حرف کوچک."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "نوروز در کدام ماه میلادی است؟",
+      "prompt": "Norouz, c'est en ___.",
+      "answers": [
+        "mars"
+      ],
+      "explanation_fa": "نوروز ۲۰ یا ۲۱ مارس است.",
+      "options": [
+        "janvier",
+        "mars",
+        "juin",
+        "octobre"
+      ]
+    },
+    {
+      "type": "word_order",
+      "skill": "grammar",
+      "instructions_fa": "مرتب کنید.",
+      "prompt": "anniversaire / quand / c'est / votre / ?",
+      "answers": [
+        "C'est quand, votre anniversaire ?",
+        "C'est quand votre anniversaire ?",
+        "Votre anniversaire, c'est quand ?"
+      ],
+      "explanation_fa": "سؤال تاریخ تولد."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Mon anniversaire, c'est le quatorze juillet.",
+        "Mon anniversaire c'est le 14 juillet."
+      ],
+      "explanation_fa": "juillet با دو l ؛ حرف کوچک.",
+      "audio_text": "Mon anniversaire, c'est le quatorze juillet."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "تاریخ تولد سه نفر از خانواده‌تان را بنویسید و بگویید چه کسی هستند.",
+      "prompt": "Écrivez trois anniversaires.",
+      "answers": [],
+      "explanation_fa": "نمونه: C'est ma mère. Son anniversaire, c'est le 2 février.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/pronunciation/contractions/",
+    "https://laits.utexas.edu/tex/gr/pre2.html",
+    "https://www.lingoda.com/blog/en/how-to-say-and-write-the-date-in-french",
+    "https://ecampusontario.pressbooks.pub/introductiontofrench2nded/chapter/3-1-la-date/"
+  ]
+}

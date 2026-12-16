@@ -1,0 +1,334 @@
+{
+  "id": "a1-2_u03_02_famille_avoir_possessifs",
+  "stage": "A1.2",
+  "unit": "3",
+  "order": 2,
+  "class_session": 9,
+  "level": "A1",
+  "title": "La famille : avoir et les adjectifs possessifs",
+  "objectives_fa": [
+    "معرفی اعضای خانواده",
+    "صرف فعل avoir (داشتن) و گفتن سن",
+    "صفت‌های ملکی: mon، ma، mes، ton، son، notre، votre، leur…",
+    "معرفی دیگران: Je vous présente…"
+  ],
+  "grammar_points": [
+    "avoir au présent",
+    "avoir + âge : j'ai 25 ans",
+    "adjectifs possessifs",
+    "mon + nom féminin à voyelle (mon amie)",
+    "Je te / vous présente…"
+  ],
+  "explanation_fa": "### فعل avoir (داشتن)\n| | |\n|---|---|\n| j'**ai** | nous **avons** |\n| tu **as** | vous **avez** |\n| il / elle / on **a** | ils / elles **ont** |\n\nliaison: nous‿avons «نو زاوُن»، vous‿avez «وو زاوه»، ils‿ont «ایل زُن».\n\n**سن با avoir گفته می‌شود، نه être:** **J'ai trente ans.** (سی سال دارم). سؤال: **Tu as quel âge ?** / **Quel âge avez-vous ?**\n\n### صفت‌های ملکی\nدر فرانسه صفت ملکی با **چیزی که مال کسی است** هماهنگ می‌شود (جنس و تعداد)، نه با صاحبش.\n\n| صاحب | مذکر مفرد | مؤنث مفرد | جمع |\n|---|---|---|---|\n| من | **mon** père | **ma** mère | **mes** parents |\n| تو | **ton** frère | **ta** sœur | **tes** amis |\n| او (مرد یا زن) | **son** fils | **sa** fille | **ses** enfants |\n| ما | **notre** oncle | **notre** tante | **nos** cousins |\n| شما | **votre** mari | **votre** femme | **vos** enfants |\n| آن‌ها | **leur** fils | **leur** fille | **leurs** enfants |\n\n**مهم:** son / sa معنای «پسرِ او» یا «دخترِ او» را می‌دهد و جنس صاحب مهم نیست: **sa mère** می‌تواند «مادرِ علی» یا «مادرِ مریم» باشد.\n\n**قاعده‌ی آوایی:** قبل از اسم مؤنثی که با حرف صدادار یا h بی‌صدا شروع می‌شود، ma/ta/sa می‌شود **mon/ton/son**: **mon amie**، **son école**، **ton histoire**.\n\n### معرفی کردن\n**Je te présente ma sœur, Sara.** (دوستانه) / **Je vous présente mon mari.** (رسمی) — جواب: **Enchanté(e) !**",
+  "examples": [
+    {
+      "fr": "J'ai deux frères et une sœur.",
+      "fa": "دو برادر و یک خواهر دارم."
+    },
+    {
+      "fr": "Ma fille a sept ans.",
+      "fa": "دخترم هفت سال دارد."
+    },
+    {
+      "fr": "Je vous présente mon amie Léa.",
+      "fa": "دوستم لئا را به شما معرفی می‌کنم."
+    },
+    {
+      "fr": "Paul et Marie habitent avec leurs enfants à Lyon.",
+      "fa": "پل و ماری با بچه‌هایشان در لیون زندگی می‌کنند."
+    }
+  ],
+  "pitfalls_fa": [
+    "سن را با avoir بگویید: «Je suis 30 ans» غلط است؛ درستش J'ai 30 ans.",
+    "ans را حذف نکنید: J'ai vingt ans (نه J'ai vingt).",
+    "sa mère یعنی مادرِ او، چه او مرد باشد چه زن.",
+    "ma amie غلط است؛ mon amie درست است (به خاطر حرف صدادار).",
+    "ils sont «ایل سُن» (هستند) و ils ont «ایل زُن» (دارند) را جدا تلفظ کنید."
+  ],
+  "culture_fa": "در فرانسه خانواده‌های «ترکیبی» (famille recomposée) رایج‌اند؛ برای همین واژه‌های le demi-frère (برادر ناتنی)، la belle-mère (نامادری یا مادرشوهر/مادرزن) و le beau-père زیاد شنیده می‌شوند. «mamie» و «papi» اسم‌های خودمانی مادربزرگ و پدربزرگ‌اند.",
+  "conversation_fr": [
+    "Vous avez des frères et sœurs ?",
+    "Comment s'appelle votre mère ? Qu'est-ce qu'elle fait ?",
+    "Quel âge a votre meilleur ami ?",
+    "Présentez-moi votre famille."
+  ],
+  "speaking_practice": [
+    "J'ai trente ans.",
+    "Je vous présente ma sœur.",
+    "Mon amie habite à Paris.",
+    "Ils ont deux enfants."
+  ],
+  "vocabulary": [
+    {
+      "french": "la famille",
+      "persian": "خانواده",
+      "ipa": "/fa.mij/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le père",
+      "persian": "پدر",
+      "ipa": "/pɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la mère",
+      "persian": "مادر",
+      "ipa": "/mɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "les parents",
+      "persian": "والدین؛ خویشاوندان",
+      "ipa": "/pa.ʁɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m",
+      "notes": "همیشه جمع: les parents"
+    },
+    {
+      "french": "le frère",
+      "persian": "برادر",
+      "ipa": "/fʁɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la sœur",
+      "persian": "خواهر",
+      "ipa": "/sœʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le fils",
+      "persian": "پسر (فرزند)",
+      "ipa": "/fis/",
+      "part_of_speech": "nom",
+      "gender": "m",
+      "notes": "l خوانده نمی‌شود، s خوانده می‌شود"
+    },
+    {
+      "french": "la fille",
+      "persian": "دختر",
+      "ipa": "/fij/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "l'enfant",
+      "persian": "بچه",
+      "ipa": "/ɑ̃.fɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "le mari",
+      "persian": "شوهر",
+      "ipa": "/ma.ʁi/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la femme",
+      "persian": "زن؛ همسر",
+      "ipa": "/fam/",
+      "part_of_speech": "nom",
+      "gender": "f",
+      "notes": "تلفظ «فام»"
+    },
+    {
+      "french": "le grand-père / la grand-mère",
+      "persian": "پدربزرگ / مادربزرگ",
+      "ipa": "/ɡʁɑ̃.pɛʁ/ /ɡʁɑ̃.mɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "l'oncle / la tante",
+      "persian": "عمو، دایی / عمه، خاله",
+      "ipa": "/ɔ̃kl/ /tɑ̃t/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "le cousin / la cousine",
+      "persian": "پسرعمو... / دخترعمو...",
+      "ipa": "/ku.zɛ̃/ /ku.zin/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "avoir",
+      "persian": "داشتن",
+      "ipa": "/a.vwaʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "l'âge",
+      "persian": "سن",
+      "ipa": "/ɑʒ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "un an / des ans",
+      "persian": "سال (برای سن)",
+      "ipa": "/ɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "présenter",
+      "persian": "معرفی کردن",
+      "ipa": "/pʁe.zɑ̃.te/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "marié(e)",
+      "persian": "متأهل",
+      "ipa": "/ma.ʁje/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "célibataire",
+      "persian": "مجرد",
+      "ipa": "/se.li.ba.tɛʁ/",
+      "part_of_speech": "adjectif"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل avoir را صرف کنید.",
+      "prompt": "Nous ___ deux enfants.",
+      "answers": [
+        "avons"
+      ],
+      "explanation_fa": "nous avons."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل avoir را صرف کنید.",
+      "prompt": "Mes parents ___ une maison à Shiraz.",
+      "answers": [
+        "ont"
+      ],
+      "explanation_fa": "ils/elles ont."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "grammar",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "من بیست‌وپنج سال دارم.",
+      "answers": [
+        "J'ai vingt-cinq ans",
+        "J'ai 25 ans"
+      ],
+      "explanation_fa": "سن با avoir و کلمه‌ی ans."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با mon، ma یا mes کامل کنید.",
+      "prompt": "___ mère s'appelle Maryam et ___ frères habitent à Tabriz.",
+      "answers": [
+        "Ma, mes",
+        "Ma / mes",
+        "ma mes"
+      ],
+      "explanation_fa": "mère مؤنث مفرد → ma ؛ frères جمع → mes.",
+      "open_ended": true
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "گزینه‌ی درست را انتخاب کنید.",
+      "prompt": "C'est ___ amie Sophie.",
+      "answers": [
+        "mon"
+      ],
+      "explanation_fa": "amie با حرف صدادار شروع می‌شود → mon.",
+      "options": [
+        "ma",
+        "mon",
+        "mes"
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "«مادرِ علی» = ؟",
+      "prompt": "Ali habite avec ___ mère.",
+      "answers": [
+        "sa"
+      ],
+      "explanation_fa": "صفت ملکی با mère (مؤنث) هماهنگ است، نه با Ali.",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با notre، votre، leur یا leurs کامل کنید.",
+      "prompt": "Ils aiment beaucoup ___ enfants.",
+      "answers": [
+        "leurs"
+      ],
+      "explanation_fa": "صاحب: ils ؛ enfants جمع → leurs."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "خواهرم را به شما معرفی می‌کنم.",
+      "answers": [
+        "Je vous présente ma sœur",
+        "Je vous présente ma soeur"
+      ],
+      "explanation_fa": "Je vous présente + ma sœur."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Mon frère a vingt ans et ma sœur a douze ans."
+      ],
+      "explanation_fa": "mon frère / ma sœur؛ سن با a … ans.",
+      "audio_text": "Mon frère a vingt ans et ma sœur a douze ans."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "خانواده‌تان را در ۵ جمله معرفی کنید: اسم، سن، شغل، شهر.",
+      "prompt": "Présentez votre famille.",
+      "answers": [],
+      "explanation_fa": "نمونه: Mon père s'appelle Reza. Il a soixante ans. Il est médecin. Ma sœur…",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "بلند بگویید و سؤال جواب دهید: Tu as quel âge ? Tu as des frères et sœurs ?",
+      "prompt": "Répondez à voix haute.",
+      "answers": [],
+      "explanation_fa": "J'ai … ans. J'ai un frère / Je n'ai pas de frère.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/grammar/possessive-adjectives/",
+    "https://progress.lawlessfrench.com/my-languages/french/view/132",
+    "https://www.berlitz.com/blog/possessive-adjectives-french",
+    "https://ecampusontario.pressbooks.pub/introductiontofrench2nded/chapter/3-5-possessive-adjectives/"
+  ]
+}

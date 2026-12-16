@@ -47,6 +47,7 @@ ExerciseType = Literal[
     "speaking",
     "listening",
     "true_false",
+    "transformation",
 ]
 Skill = Literal["vocabulary", "grammar", "reading", "writing", "listening", "speaking", "pronunciation", "culture"]
 MistakeCategory = Literal[tuple(MISTAKE_CATEGORIES)]  # type: ignore[valid-type]

@@ -158,3 +158,15 @@ async def _class_material():
 
 def test_class_material_tools():
     anyio.run(_class_material)
+
+
+def test_every_plan_matches_the_tool_models():
+    from french_teacher_fa.library import load_library
+    from french_teacher_fa.server import Exercise, VocabItem
+
+    for p in load_library():
+        for v in p["vocabulary"]:
+            VocabItem.model_validate(v)
+        for e in p["exercises"]:
+            Exercise.model_validate(e)
+        assert any(e["type"] == "dictation" and e.get("audio_text") for e in p["exercises"]), p["id"]

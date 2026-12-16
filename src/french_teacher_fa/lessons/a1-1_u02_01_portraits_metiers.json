@@ -1,0 +1,266 @@
+{
+  "id": "a1-1_u02_01_portraits_metiers",
+  "stage": "A1.1",
+  "unit": "2",
+  "order": 1,
+  "class_session": 5,
+  "level": "A1",
+  "title": "Portraits : qui est-ce ? Les métiers et les lieux de travail",
+  "objectives_fa": [
+    "معرفی دیگران: اسم، شغل، محل کار",
+    "شکل مذکر و مؤنث شغل‌ها",
+    "پرسیدن «این کیه؟» و «شغلت چیه؟»"
+  ],
+  "grammar_points": [
+    "Qui est-ce ? C'est…",
+    "il / elle est + métier (sans article)",
+    "masculin / féminin des métiers",
+    "travailler à / dans"
+  ],
+  "explanation_fa": "### این کیه؟\n**Qui est-ce ?** (کی‌سْ) — این کیست؟ → **C'est Marie.** / **C'est mon ami Paul.**\n\n### شغل\n- **Il est médecin.** — او (مرد) پزشک است.\n- **Elle est infirmière.** — او (زن) پرستار است.\n**نکته‌ی مهم:** بعد از il est / elle est / je suis، شغل **بدون حرف تعریف** می‌آید (مثل فارسی: «او پزشک است»). ولی با **c'est** حرف تعریف لازم است: **C'est un médecin.**\n\nپرسیدن: **Qu'est-ce que vous faites ?** / **Quelle est votre profession ?** (شغلتان چیست؟) — خودمانی: **Tu fais quoi dans la vie ?**\n\n### مذکر و مؤنث شغل‌ها\n| مذکر | مؤنث | قاعده |\n|---|---|---|\n| étudiant | étudiant**e** | + e |\n| infirmi**er** | infirmi**ère** | -er → -ère |\n| serv**eur** | serv**euse** | -eur → -euse |\n| ac**teur** | ac**trice** | -teur → -trice |\n| journalist**e** / architect**e** | همان | با -e تمام می‌شود، تغییر نمی‌کند |\n| médecin، professeur | médecin، professeur**e** | امروزه professeure، ingénieure، auteure هم رایج است |\n\n### محل کار\n**Il travaille à l'hôpital / dans un bureau / dans une école.** با اسم شهر **à**: **Elle travaille à Paris.**",
+  "examples": [
+    {
+      "fr": "— Qui est-ce ? — C'est Léa. Elle est journaliste.",
+      "fa": "— این کیه؟ — لئاست. او روزنامه‌نگار است."
+    },
+    {
+      "fr": "Paul est infirmier, il travaille à l'hôpital.",
+      "fa": "پل پرستار است، در بیمارستان کار می‌کند."
+    },
+    {
+      "fr": "— Qu'est-ce que vous faites ? — Je suis ingénieur.",
+      "fa": "— شغلتان چیست؟ — مهندسم."
+    },
+    {
+      "fr": "C'est un acteur célèbre.",
+      "fa": "او یک بازیگر مشهور است."
+    }
+  ],
+  "pitfalls_fa": [
+    "«Il est un médecin» غلط است؛ بگویید Il est médecin یا C'est un médecin.",
+    "برای زن شکل مؤنث شغل را بگویید: Elle est étudiante (تلفظ t آخر شنیده می‌شود: «اِتودیانت»).",
+    "infirmière با è نوشته می‌شود؛ serveuse با eu.",
+    "Qu'est-ce que vous faites ? یعنی «شغلتان چیست؟» نه فقط «الان چه می‌کنید؟»."
+  ],
+  "culture_fa": "در فرانسه از سال‌های ۱۹۹۰ به بعد شکل مؤنث شغل‌ها رسمی‌تر شده است (la ministre، la professeure، l'ingénieure)؛ در کبک کانادا این کار زودتر شروع شد. هنوز هم شنیدن «Madame le directeur» ممکن است، ولی شکل مؤنث رایج‌تر شده است.",
+  "conversation_fr": [
+    "Qu'est-ce que vous faites dans la vie ?",
+    "Vous travaillez où ?",
+    "Qui est votre acteur préféré ? Il est français ?"
+  ],
+  "speaking_practice": [
+    "Qui est-ce ?",
+    "C'est Léa. Elle est journaliste.",
+    "Il est infirmier, il travaille à l'hôpital.",
+    "Je suis étudiant."
+  ],
+  "vocabulary": [
+    {
+      "french": "le médecin",
+      "persian": "پزشک",
+      "ipa": "/med.sɛ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'infirmier / l'infirmière",
+      "persian": "پرستار (مرد / زن)",
+      "ipa": "/ɛ̃.fiʁ.mje/ /ɛ̃.fiʁ.mjɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "le serveur / la serveuse",
+      "persian": "پیشخدمت (مرد / زن)",
+      "ipa": "/sɛʁ.vœʁ/ /sɛʁ.vøz/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "l'acteur / l'actrice",
+      "persian": "بازیگر (مرد / زن)",
+      "ipa": "/ak.tœʁ/ /ak.tʁis/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "le / la journaliste",
+      "persian": "روزنامه‌نگار",
+      "ipa": "/ʒuʁ.na.list/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "l'ingénieur(e)",
+      "persian": "مهندس",
+      "ipa": "/ɛ̃.ʒe.njœʁ/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "l'architecte",
+      "persian": "معمار",
+      "ipa": "/aʁ.ʃi.tɛkt/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "le chauffeur de taxi",
+      "persian": "راننده‌ی تاکسی",
+      "ipa": "/ʃo.fœʁ də tak.si/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le professeur / la professeure",
+      "persian": "معلم، استاد",
+      "ipa": "/pʁɔ.fɛ.sœʁ/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "l'étudiant / l'étudiante",
+      "persian": "دانشجو",
+      "ipa": "/e.ty.djɑ̃/ /e.ty.djɑ̃t/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "l'hôpital",
+      "persian": "بیمارستان",
+      "ipa": "/o.pi.tal/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le bureau",
+      "persian": "دفتر کار",
+      "ipa": "/by.ʁo/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'école",
+      "persian": "مدرسه",
+      "ipa": "/e.kɔl/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "travailler",
+      "persian": "کار کردن",
+      "ipa": "/tʁa.va.je/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "Qui est-ce ?",
+      "persian": "این کیست؟",
+      "ipa": "/ki ɛs/",
+      "part_of_speech": "expression"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "شکل مؤنث را بنویسید.",
+      "prompt": "Il est serveur. → Elle est ___.",
+      "answers": [
+        "serveuse"
+      ],
+      "explanation_fa": "-eur → -euse."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "شکل مؤنث را بنویسید.",
+      "prompt": "Il est infirmier. → Elle est ___.",
+      "answers": [
+        "infirmière"
+      ],
+      "explanation_fa": "-er → -ère (با è)."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "شکل مؤنث را بنویسید.",
+      "prompt": "Il est acteur. → Elle est ___.",
+      "answers": [
+        "actrice"
+      ],
+      "explanation_fa": "-teur → -trice."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "جمله‌ی درست را انتخاب کنید.",
+      "prompt": "« او پزشک است »",
+      "answers": [
+        "Il est médecin."
+      ],
+      "explanation_fa": "بعد از il est شغل بدون حرف تعریف می‌آید.",
+      "options": [
+        "Il est un médecin.",
+        "Il est médecin.",
+        "C'est médecin."
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با un، une یا – (هیچ) کامل کنید.",
+      "prompt": "C'est ___ architecte célèbre. (مرد)",
+      "answers": [
+        "un"
+      ],
+      "explanation_fa": "بعد از c'est حرف تعریف لازم است."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "او (زن) دانشجوست و در پاریس زندگی می‌کند.",
+      "answers": [
+        "Elle est étudiante et elle habite à Paris",
+        "Elle est étudiante, elle habite à Paris"
+      ],
+      "explanation_fa": "étudiante (مؤنث) ؛ habiter à + شهر."
+    },
+    {
+      "type": "word_order",
+      "skill": "grammar",
+      "instructions_fa": "مرتب کنید.",
+      "prompt": "faites / que / vous / qu'est-ce",
+      "answers": [
+        "Qu'est-ce que vous faites ?"
+      ],
+      "explanation_fa": "سؤال شغل."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Elle est infirmière, elle travaille à l'hôpital.",
+        "Elle est infirmière. Elle travaille à l'hôpital."
+      ],
+      "explanation_fa": "infirmière با è ؛ l'hôpital با ô.",
+      "audio_text": "Elle est infirmière, elle travaille à l'hôpital."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "سه نفر از خانواده یا دوستانتان را معرفی کنید: اسم، شغل، محل کار.",
+      "prompt": "Présentez trois personnes.",
+      "answers": [],
+      "explanation_fa": "نمونه: C'est Ali. Il est ingénieur. Il travaille à Téhéran.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/vocabulary/professions/",
+    "https://francais.yabla.com/lesson-The-Gender-of-Job-Titles-1796",
+    "https://www.lingoda.com/blog/en/professions-french/"
+  ]
+}

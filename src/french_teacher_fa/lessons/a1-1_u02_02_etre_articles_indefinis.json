@@ -1,0 +1,267 @@
+{
+  "id": "a1-1_u02_02_etre_articles_indefinis",
+  "stage": "A1.1",
+  "unit": "2",
+  "order": 2,
+  "class_session": 6,
+  "level": "A1",
+  "title": "Le verbe être, les articles indéfinis et les questions d'identité",
+  "objectives_fa": [
+    "صرف کامل فعل être",
+    "حرف تعریف نامعین un، une، des",
+    "پرسیدن و جواب دادن درباره‌ی هویت: اسم، شغل، ملیت، شهر",
+    "مرور صرف کامل فعل‌های -er"
+  ],
+  "grammar_points": [
+    "être au présent",
+    "articles indéfinis un, une, des",
+    "c'est un… / ce sont des…",
+    "Qu'est-ce que c'est ?",
+    "verbes en -er (toutes les personnes)"
+  ],
+  "explanation_fa": "### صرف فعل être (بودن)\n| | |\n|---|---|\n| je **suis** | nous **sommes** |\n| tu **es** | vous **êtes** |\n| il / elle / on **est** | ils / elles **sont** |\n\nتلفظ: es و est هر دو «اِ» خوانده می‌شوند. ils sont «ایل سُن» (با s) را با ils ont «ایل زُن» (از avoir) اشتباه نکنید.\n\n### حرف تعریف نامعین\nبرای چیزی که اولین بار نام می‌بریم یا «یک…» است:\n- **un** + مفرد مذکر: **un livre**\n- **une** + مفرد مؤنث: **une table**\n- **des** + جمع: **des livres**، **des tables** (در فارسی معمولاً ترجمه نمی‌شود: «چند کتاب / کتاب‌هایی»)\n\nفرق با le/la: **J'ai un livre** (یک کتاب) / **Le livre est sur la table** (همان کتاب مشخص).\n\n### این چیست؟ این کیست؟\n- **Qu'est-ce que c'est ?** (کِس کُ سِ) — این چیست؟ → **C'est un stylo.** / **Ce sont des clés.**\n- **Qui est-ce ?** — این کیست؟ → **C'est Paul.**\n\n### سؤال‌های هویتی\n**Vous vous appelez comment ? — Vous êtes de quelle nationalité ? — Vous habitez où ? — Qu'est-ce que vous faites ?**",
+  "examples": [
+    {
+      "fr": "Nous sommes iraniens. Vous êtes français ?",
+      "fa": "ما ایرانی هستیم. شما فرانسوی هستید؟"
+    },
+    {
+      "fr": "— Qu'est-ce que c'est ? — C'est une carte de Paris.",
+      "fa": "— این چیست؟ — یک نقشه‌ی پاریس است."
+    },
+    {
+      "fr": "Ce sont des étudiants italiens.",
+      "fa": "این‌ها دانشجوهای ایتالیایی هستند."
+    },
+    {
+      "fr": "Ils parlent anglais et ils habitent à Londres.",
+      "fa": "آن‌ها انگلیسی حرف می‌زنند و در لندن زندگی می‌کنند."
+    }
+  ],
+  "pitfalls_fa": [
+    "ils sont «ایل سُن» و ils ont «ایل زُن» را قاطی نکنید.",
+    "جمع un/une همیشه des است: un livre → des livres.",
+    "در جمع c'est می‌شود ce sont: Ce sont des amis.",
+    "vous‿êtes و nous sommes: در vous êtes liaison داریم («وو زِت»).",
+    "des در فارسی ترجمه نمی‌شود ولی در فرانسه نباید حذف شود: J'ai des amis (نه J'ai amis)."
+  ],
+  "culture_fa": "در فرم‌های اداری فرانسه (une fiche) معمولاً می‌پرسند: Nom (نام خانوادگی)، Prénom (نام)، Nationalité، Profession، Adresse، Date de naissance. نام خانوادگی را اغلب با حروف بزرگ می‌نویسند: Ali REZAEI.",
+  "conversation_fr": [
+    "Vous êtes de quelle nationalité ?",
+    "Qu'est-ce que c'est ? (montrez un objet)",
+    "Vos amis sont étudiants ?"
+  ],
+  "speaking_practice": [
+    "Je suis, tu es, il est.",
+    "Nous sommes, vous êtes, ils sont.",
+    "Qu'est-ce que c'est ? C'est un livre.",
+    "Ce sont des amis."
+  ],
+  "vocabulary": [
+    {
+      "french": "être",
+      "persian": "بودن",
+      "ipa": "/ɛtʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "nous sommes",
+      "persian": "ما هستیم",
+      "ipa": "/nu sɔm/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "ils sont",
+      "persian": "آن‌ها هستند",
+      "ipa": "/il sɔ̃/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "un / une / des",
+      "persian": "یک / یک / چند (نامعین)",
+      "ipa": "/œ̃/ /yn/ /de/",
+      "part_of_speech": "article"
+    },
+    {
+      "french": "Qu'est-ce que c'est ?",
+      "persian": "این چیست؟",
+      "ipa": "/kɛs kə sɛ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "ce sont…",
+      "persian": "این‌ها … هستند",
+      "ipa": "/sə sɔ̃/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "le stylo",
+      "persian": "خودکار",
+      "ipa": "/sti.lo/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la clé",
+      "persian": "کلید",
+      "ipa": "/kle/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la carte",
+      "persian": "نقشه، کارت",
+      "ipa": "/kaʁt/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la fiche",
+      "persian": "فرم",
+      "ipa": "/fiʃ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le nom",
+      "persian": "نام خانوادگی، اسم",
+      "ipa": "/nɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le prénom",
+      "persian": "نام کوچک",
+      "ipa": "/pʁe.nɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'adresse",
+      "persian": "نشانی",
+      "ipa": "/a.dʁɛs/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la nationalité",
+      "persian": "ملیت",
+      "ipa": "/na.sjɔ.na.li.te/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "شکل درست être.",
+      "prompt": "Nous ___ étudiants.",
+      "answers": [
+        "sommes"
+      ],
+      "explanation_fa": "nous sommes."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "شکل درست être.",
+      "prompt": "Elles ___ architectes.",
+      "answers": [
+        "sont"
+      ],
+      "explanation_fa": "elles sont."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "شکل درست être.",
+      "prompt": "Tu ___ fatigué ?",
+      "answers": [
+        "es"
+      ],
+      "explanation_fa": "tu es."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "un، une یا des؟",
+      "prompt": "C'est ___ clé.",
+      "answers": [
+        "une"
+      ],
+      "explanation_fa": "clé مؤنث است."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "un، une یا des؟",
+      "prompt": "Ce sont ___ stylos.",
+      "answers": [
+        "des"
+      ],
+      "explanation_fa": "جمع → des."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "جمله را جمع کنید.",
+      "prompt": "C'est un livre. → ___",
+      "answers": [
+        "Ce sont des livres"
+      ],
+      "explanation_fa": "c'est → ce sont ؛ un → des ؛ s جمع."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل را صرف کنید.",
+      "prompt": "Nous ___ (parler) persan.",
+      "answers": [
+        "parlons"
+      ],
+      "explanation_fa": "nous → -ons."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "سؤال مناسب برای این جواب: « C'est un stylo. »",
+      "prompt": "…",
+      "answers": [
+        "Qu'est-ce que c'est ?"
+      ],
+      "explanation_fa": "برای اشیا Qu'est-ce que c'est، برای آدم‌ها Qui est-ce.",
+      "options": [
+        "Qui est-ce ?",
+        "Qu'est-ce que c'est ?",
+        "Comment ça va ?"
+      ]
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Ils sont journalistes et ils habitent à Lyon.",
+        "Ils sont journalistes, ils habitent à Lyon."
+      ],
+      "explanation_fa": "ils sont (با s) ؛ journalistes جمع.",
+      "audio_text": "Ils sont journalistes et ils habitent à Lyon."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "یک فرم ساده برای خودتان پر کنید و بعد در ۳ جمله خودتان را معرفی کنید.",
+      "prompt": "Nom, prénom, nationalité, profession, ville.",
+      "answers": [],
+      "explanation_fa": "نمونه: Je m'appelle … Je suis iranien(ne). Je suis … J'habite à …",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/grammar/indefinite-articles/",
+    "https://www.laits.utexas.edu/tex/gr/det4.html",
+    "https://fr.wiktionary.org/wiki/%C3%AAtre"
+  ]
+}
