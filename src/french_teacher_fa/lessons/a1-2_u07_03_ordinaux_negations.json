@@ -1,0 +1,292 @@
+{
+  "id": "a1-2_u07_03_ordinaux_negations",
+  "stage": "A1.2",
+  "unit": "7",
+  "order": 3,
+  "class_session": 21,
+  "level": "A1",
+  "title": "Ordinaux, beaucoup / très / trop / assez, pronoms et négations",
+  "objectives_fa": [
+    "عددهای ترتیبی: premier، deuxième… (برای طبقه‌ها)",
+    "فرق beaucoup، très، trop، assez",
+    "ضمیرهای مفعولی ساده le، la، les",
+    "منفی‌های دیگر: ne…rien، ne…personne، ne…plus، ne…jamais"
+  ],
+  "grammar_points": [
+    "nombres ordinaux",
+    "très + adjectif / beaucoup + verbe / trop, assez",
+    "pronoms COD : le, la, l', les",
+    "ne … rien / personne / plus / jamais"
+  ],
+  "explanation_fa": "### عددهای ترتیبی\nعدد + **-ième**: deux → **deuxième**، trois → **troisième**، quatre → **quatrième** (e حذف)، cinq → **cinquième** (u اضافه)، neuf → **neuvième** (f→v). استثنا: **premier / première**.\nدر فروشگاه: **Le rayon hommes est au deuxième étage.** نوشتن کوتاه: 1er، 1re، 2e، 3e.\n\n### très، beaucoup، trop، assez\n- **très** + صفت یا قید: **très cher**، **très bien**\n- **beaucoup** با فعل: **J'aime beaucoup.** / **beaucoup de** + اسم\n- **trop** = بیش از حد (منفی): **trop cher**، **trop de monde**\n- **assez** = به اندازه‌ی کافی / نسبتاً: **assez grand**، **assez d'argent**\nدام: «très beaucoup» غلط است.\n\n### ضمیر مفعولی le، la، les\nجای اسم مفعول (بدون حرف اضافه) و **قبل از فعل** می‌آید:\n**Tu prends ce pull ? — Oui, je le prends.** / **Cette robe ? Je la trouve jolie.** / **Ces chaussures ? Je les achète.**\nقبل از حرف صدادار: **l'**: **Je l'aime.** منفی: **Je ne le prends pas.**\n\n### منفی‌های دیگر\n| مثبت | منفی | معنی |\n|---|---|---|\n| quelque chose | **ne … rien** | هیچ چیز |\n| quelqu'un | **ne … personne** | هیچ کس |\n| encore / toujours | **ne … plus** | دیگر نه |\n| toujours / souvent | **ne … jamais** | هرگز |\n\n**Je n'achète rien. Il n'y a personne. Je ne fume plus. Elle ne porte jamais de jupe.**\nدر passé composé: **Je n'ai rien acheté.** ولی **Je n'ai vu personne** (personne بعد از اسم مفعول!).\nمثل pas، بعد از این منفی‌ها هم un/une/du/des → de: **Je ne bois jamais de café.**",
+  "examples": [
+    {
+      "fr": "Les chaussures sont au troisième étage.",
+      "fa": "کفش‌ها در طبقه‌ی سوم هستند."
+    },
+    {
+      "fr": "Cette veste est très belle mais elle est trop chère.",
+      "fa": "این کت خیلی قشنگ است ولی زیادی گران است."
+    },
+    {
+      "fr": "— Tu prends ce pantalon ? — Non, je ne le prends pas.",
+      "fa": "— این شلوار را برمی‌داری؟ — نه، برنمی‌دارم."
+    },
+    {
+      "fr": "Je n'ai rien acheté aux soldes : il y avait trop de monde !",
+      "fa": "در حراج هیچ چیز نخریدم: خیلی شلوغ بود!"
+    },
+    {
+      "fr": "Il ne mange plus de viande.",
+      "fa": "او دیگر گوشت نمی‌خورد."
+    }
+  ],
+  "pitfalls_fa": [
+    "«très beaucoup» غلط است؛ beaucoup به تنهایی یعنی خیلی.",
+    "trop منفی است: «trop belle» یعنی بیش از حد زیبا (در زبان جوانان گاهی به معنی «خیلی» هم می‌آید، ولی رسمی نیست).",
+    "ضمیر le/la/les قبل از فعل: Je le prends (نه «Je prends le»).",
+    "ne را فراموش نکنید: Je ne vois personne.",
+    "Je n'ai vu personne (personne بعد از vu)، ولی Je n'ai rien vu (rien قبل از vu)."
+  ],
+  "culture_fa": "در گفتار روزمره‌ی فرانسوی ne اغلب حذف می‌شود: «J'ai rien compris», «Je fume plus». این غیررسمی است؛ در نوشتن و صحبت رسمی ne را بگذارید. ولی برای فهمیدن فیلم‌ها و آهنگ‌ها باید آن را بشناسید.",
+  "conversation_fr": [
+    "Vous habitez à quel étage ?",
+    "Qu'est-ce que vous ne faites jamais ?",
+    "Qu'est-ce que vous ne mangez plus ?",
+    "Vous aimez beaucoup faire les magasins ?"
+  ],
+  "speaking_practice": [
+    "J'habite au deuxième étage.",
+    "C'est trop cher !",
+    "Je le prends.",
+    "Je n'ai rien acheté."
+  ],
+  "vocabulary": [
+    {
+      "french": "premier / première",
+      "persian": "اول",
+      "ipa": "/pʁə.mje/ /pʁə.mjɛʁ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "deuxième",
+      "persian": "دوم",
+      "ipa": "/dø.zjɛm/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "troisième",
+      "persian": "سوم",
+      "ipa": "/tʁwa.zjɛm/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "dernier / dernière",
+      "persian": "آخر",
+      "ipa": "/dɛʁ.nje/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "très",
+      "persian": "خیلی (با صفت)",
+      "ipa": "/tʁɛ/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "beaucoup",
+      "persian": "خیلی (با فعل)",
+      "ipa": "/bo.ku/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "trop",
+      "persian": "بیش از حد",
+      "ipa": "/tʁo/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "assez",
+      "persian": "به اندازه‌ی کافی؛ نسبتاً",
+      "ipa": "/a.se/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "ne … rien",
+      "persian": "هیچ چیز",
+      "ipa": "/nə ʁjɛ̃/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "ne … personne",
+      "persian": "هیچ کس",
+      "ipa": "/nə pɛʁ.sɔn/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "ne … plus",
+      "persian": "دیگر نه",
+      "ipa": "/nə ply/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "ne … jamais",
+      "persian": "هرگز",
+      "ipa": "/nə ʒa.mɛ/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "quelque chose",
+      "persian": "چیزی",
+      "ipa": "/kɛl.kə ʃoz/",
+      "part_of_speech": "pronom"
+    },
+    {
+      "french": "quelqu'un",
+      "persian": "کسی",
+      "ipa": "/kɛl.kœ̃/",
+      "part_of_speech": "pronom"
+    },
+    {
+      "french": "le monde",
+      "persian": "مردم (il y a du monde = شلوغ است)؛ دنیا",
+      "ipa": "/mɔ̃d/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "عدد ترتیبی را بنویسید.",
+      "prompt": "5 → ___",
+      "answers": [
+        "cinquième"
+      ],
+      "explanation_fa": "cinq + u + ième."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "عدد ترتیبی را بنویسید.",
+      "prompt": "9 → ___",
+      "answers": [
+        "neuvième"
+      ],
+      "explanation_fa": "f → v."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "گزینه‌ی درست؟",
+      "prompt": "Ce manteau est ___ chaud.",
+      "answers": [
+        "très"
+      ],
+      "explanation_fa": "با صفت → très.",
+      "options": [
+        "très",
+        "beaucoup",
+        "beaucoup de"
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "گزینه‌ی درست؟",
+      "prompt": "Il y a ___ monde ici, je pars !",
+      "answers": [
+        "trop de"
+      ],
+      "explanation_fa": "trop de + اسم: بیش از حد.",
+      "options": [
+        "très",
+        "trop de",
+        "assez"
+      ]
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "با ضمیر جواب دهید.",
+      "prompt": "Tu achètes cette robe ? — Oui, ___",
+      "answers": [
+        "je l'achète",
+        "je l'achète."
+      ],
+      "explanation_fa": "cette robe → la → l' قبل از حرف صدادار."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "با ضمیر جواب دهید.",
+      "prompt": "Vous prenez ces chaussures ? — Non, ___",
+      "answers": [
+        "je ne les prends pas",
+        "nous ne les prenons pas",
+        "je ne les prends pas."
+      ],
+      "explanation_fa": "les قبل از فعل، ne…pas دور هر دو.",
+      "open_ended": true
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "مخالفش را بنویسید (ne…rien).",
+      "prompt": "J'achète quelque chose. → ___",
+      "answers": [
+        "Je n'achète rien.",
+        "Je n'achète rien"
+      ],
+      "explanation_fa": "quelque chose ↔ ne…rien."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "مخالفش را بنویسید (ne…personne).",
+      "prompt": "Je vois quelqu'un. → ___",
+      "answers": [
+        "Je ne vois personne.",
+        "Je ne vois personne"
+      ],
+      "explanation_fa": "quelqu'un ↔ ne…personne."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "من دیگر سیگار نمی‌کشم و هرگز قهوه نمی‌نوشم.",
+      "answers": [
+        "Je ne fume plus et je ne bois jamais de café"
+      ],
+      "explanation_fa": "ne…plus ؛ ne…jamais + de."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Je n'ai rien acheté, c'est trop cher.",
+        "Je n'ai rien acheté. C'est trop cher."
+      ],
+      "explanation_fa": "n'ai rien acheté.",
+      "audio_text": "Je n'ai rien acheté, c'est trop cher."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "پنج جمله درباره‌ی عادت‌های خودتان با jamais، plus، rien، personne بنویسید.",
+      "prompt": "Écrivez cinq phrases négatives.",
+      "answers": [],
+      "explanation_fa": "Je ne mange jamais de fast-food. Je ne regarde plus la télé…",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://laits.utexas.edu/tex/gr/neg3.html",
+    "https://www.lingoda.com/blog/en/negation-in-french",
+    "https://www.lawlessfrench.com/vocabulary/numerical-adjectives-and-nouns/",
+    "https://www.lawlessfrench.com/grammar/direct-objects/"
+  ]
+}

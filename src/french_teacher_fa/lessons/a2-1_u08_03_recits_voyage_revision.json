@@ -1,0 +1,312 @@
+{
+  "id": "a2-1_u08_03_recits_voyage_revision",
+  "stage": "A2.1",
+  "unit": "8",
+  "order": 3,
+  "class_session": 24,
+  "level": "A1",
+  "title": "Raconter un voyage, les couleurs de la France et révision finale A1",
+  "objectives_fa": [
+    "تعریف کردن یک سفر با passé composé (avoir و être)",
+    "ترتیب دادن روایت: d'abord، ensuite، après، enfin",
+    "آشنایی با مناطق و نمادهای فرانسه",
+    "مرور کلی ترم A1"
+  ],
+  "grammar_points": [
+    "récit au passé composé (avoir / être)",
+    "connecteurs : d'abord, puis, ensuite, après, enfin",
+    "c'était + adjectif (expression figée)",
+    "révision : présent, futur proche, passé composé, articles, négations"
+  ],
+  "explanation_fa": "### تعریف سفر\nبرای تعریف رویدادها passé composé به کار می‌رود. با کلمه‌های ربط داستان را مرتب کنید:\n**D'abord** (اول)، **puis / ensuite** (سپس)، **après** (بعد)، **enfin / finalement** (در آخر).\n\n**L'été dernier, je suis allé(e) en Bretagne. D'abord, j'ai pris le train jusqu'à Rennes. Ensuite, j'ai visité Saint-Malo. Après, je suis resté(e) trois jours à la mer. Enfin, je suis rentré(e) à Paris.**\n\nبرای نظر کلی درباره‌ی سفر یک عبارت آماده یاد بگیرید: **C'était génial / super / magnifique !** (عالی بود!) — این زمان دیگری است (imparfait) که سال بعد یاد می‌گیرید؛ فعلاً آن را مثل یک عبارت حفظ کنید.\n\n### مرور کل ترم در یک نگاه\n| موضوع | نمونه |\n|---|---|\n| être / avoir | Je suis iranien. J'ai 30 ans. |\n| فعل‌های -er و -ir | Je parle، je choisis |\n| بی‌قاعده‌ها | aller، prendre، faire، venir، pouvoir، vouloir، devoir |\n| حروف تعریف | le/la/les — un/une/des — du/de la/des — pas de |\n| au / du ترکیبی | Je vais au cinéma. Je viens du Canada. |\n| صفت ملکی و اشاره | mon/ma/mes — ce/cet/cette/ces |\n| منفی | ne…pas، ne…jamais، ne…plus، ne…rien، ne…personne |\n| ضمیرها | moi/toi/lui — le/la/les — en |\n| زمان‌ها | حال، futur proche (je vais partir)، passé composé (j'ai mangé / je suis allé) |\n| زمان و تاریخ | Il est 8 h. Le 1er mai. |",
+  "examples": [
+    {
+      "fr": "L'année dernière, nous sommes allés en Provence et nous avons vu les champs de lavande.",
+      "fa": "سال گذشته به پرووانس رفتیم و مزرعه‌های اسطوخودوس را دیدیم."
+    },
+    {
+      "fr": "D'abord, j'ai visité le musée, ensuite j'ai mangé dans un petit restaurant.",
+      "fa": "اول از موزه دیدن کردم، بعد در یک رستوران کوچک غذا خوردم."
+    },
+    {
+      "fr": "Le voyage ? C'était génial !",
+      "fa": "سفر؟ عالی بود!"
+    },
+    {
+      "fr": "Elle est rentrée dimanche soir, très fatiguée.",
+      "fa": "او یکشنبه شب خیلی خسته برگشت."
+    }
+  ],
+  "pitfalls_fa": [
+    "در روایت، فعل‌های حرکتی را با être بیاورید: je suis allé، je suis rentré.",
+    "هماهنگی با فاعل مؤنث یا جمع: nous sommes allés، elles sont parties.",
+    "visiter برای مکان است (visiter un musée)؛ برای دیدن آدم‌ها rendre visite à.",
+    "«C'est génial» (حال) و «C'était génial» (گذشته) را جدا کنید."
+  ],
+  "culture_fa": "«رنگ‌های فرانسه»: پرچم سه‌رنگ (le drapeau tricolore) آبی، سفید و قرمز است و به همین دلیل تیم ملی فوتبال را «les Bleus» می‌نامند. هر منطقه رنگ و نماد خودش را دارد: بنفش اسطوخودوس در Provence، سبز تاکستان‌ها در Bourgogne و Bordeaux، آبی دریا در Côte d'Azur، سفید کوه‌های Alpes، و خانه‌های سنگی خاکستری Bretagne. فرانسه از ۲۰۱۶ به ۱۳ منطقه‌ی اصلی (régions) در خاک اروپایی تقسیم شده است.",
+  "conversation_fr": [
+    "Racontez votre meilleur voyage. Où êtes-vous allé(e) ? Qu'est-ce que vous avez fait ?",
+    "Quelle région de France voulez-vous visiter ? Pourquoi ?",
+    "Qu'est-ce que vous avez appris pendant ce trimestre ?"
+  ],
+  "speaking_practice": [
+    "L'été dernier, je suis allé(e) en France.",
+    "D'abord, j'ai visité Paris. Ensuite, je suis parti(e) à Nice.",
+    "C'était génial !",
+    "Je vais continuer à apprendre le français."
+  ],
+  "vocabulary": [
+    {
+      "french": "le voyage",
+      "persian": "سفر",
+      "ipa": "/vwa.jaʒ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "visiter",
+      "persian": "بازدید کردن (مکان)",
+      "ipa": "/vi.zi.te/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "d'abord",
+      "persian": "اول",
+      "ipa": "/da.bɔʁ/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "ensuite",
+      "persian": "سپس",
+      "ipa": "/ɑ̃.sɥit/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "puis",
+      "persian": "بعد",
+      "ipa": "/pɥi/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "après",
+      "persian": "بعد از آن",
+      "ipa": "/a.pʁɛ/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "enfin",
+      "persian": "در آخر",
+      "ipa": "/ɑ̃.fɛ̃/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "l'année dernière",
+      "persian": "سال گذشته",
+      "ipa": "/a.ne dɛʁ.njɛʁ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "la région",
+      "persian": "منطقه، استان",
+      "ipa": "/ʁe.ʒjɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le drapeau",
+      "persian": "پرچم",
+      "ipa": "/dʁa.po/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la lavande",
+      "persian": "اسطوخودوس",
+      "ipa": "/la.vɑ̃d/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le paysage",
+      "persian": "منظره",
+      "ipa": "/pe.i.zaʒ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la plage",
+      "persian": "ساحل",
+      "ipa": "/plaʒ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le château",
+      "persian": "قلعه، کاخ",
+      "ipa": "/ʃɑ.to/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "C'était génial !",
+      "persian": "عالی بود!",
+      "ipa": "/se.tɛ ʒe.njal/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "apprendre",
+      "persian": "یاد گرفتن",
+      "ipa": "/a.pʁɑ̃dʁ/",
+      "part_of_speech": "verbe",
+      "notes": "مثل prendre: j'ai appris"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "avoir یا être؟ به passé composé ببرید.",
+      "prompt": "L'été dernier, nous ___ (aller) en Bretagne et nous ___ (visiter) Saint-Malo.",
+      "answers": [
+        "sommes allés, avons visité",
+        "sommes allés / avons visité",
+        "sommes allées, avons visité"
+      ],
+      "explanation_fa": "aller → être ؛ visiter → avoir.",
+      "open_ended": true
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "به passé composé ببرید.",
+      "prompt": "Ma sœur ___ (rester) deux semaines à Paris.",
+      "answers": [
+        "est restée"
+      ],
+      "explanation_fa": "rester با être ؛ مؤنث → restée."
+    },
+    {
+      "type": "word_order",
+      "skill": "writing",
+      "instructions_fa": "جمله‌ها را با ترتیب درست کلمات ربط مرتب کنید.",
+      "prompt": "enfin / d'abord / ensuite",
+      "answers": [
+        "d'abord, ensuite, enfin",
+        "d'abord ensuite enfin"
+      ],
+      "explanation_fa": "اول → سپس → در آخر."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "culture",
+      "instructions_fa": "تیم ملی فوتبال فرانسه را چه می‌نامند؟",
+      "prompt": "…",
+      "answers": [
+        "les Bleus"
+      ],
+      "explanation_fa": "به خاطر رنگ آبی پرچم و پیراهن.",
+      "options": [
+        "les Rouges",
+        "les Bleus",
+        "les Coqs"
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "مرور: گزینه‌ی درست؟",
+      "prompt": "Je ne bois jamais ___ café.",
+      "answers": [
+        "de"
+      ],
+      "explanation_fa": "بعد از منفی → de.",
+      "options": [
+        "du",
+        "de",
+        "le"
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "مرور: au، à la، en یا aux؟",
+      "prompt": "Je vais ___ Canada et ensuite ___ France.",
+      "answers": [
+        "au, en",
+        "au / en",
+        "au en"
+      ],
+      "explanation_fa": "Canada مذکر → au ؛ France مؤنث → en.",
+      "open_ended": true
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "مرور: به آینده‌ی نزدیک ببرید.",
+      "prompt": "Je visite le Louvre. → ___",
+      "answers": [
+        "Je vais visiter le Louvre.",
+        "Je vais visiter le Louvre"
+      ],
+      "explanation_fa": "aller + مصدر."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "مرور: با en جواب دهید.",
+      "prompt": "Tu as des photos du voyage ? — Oui, ___ beaucoup.",
+      "answers": [
+        "j'en ai"
+      ],
+      "explanation_fa": "des photos → en ؛ beaucoup در آخر."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "سال گذشته به فرانسه رفتم. عالی بود!",
+      "answers": [
+        "L'année dernière, je suis allé en France. C'était génial !",
+        "L'année dernière, je suis allée en France. C'était génial !",
+        "L'année dernière je suis allé en France. C'était génial !",
+        "L'année dernière je suis allée en France. C'était génial !"
+      ],
+      "explanation_fa": "je suis allé(e) ؛ en France ؛ c'était."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "D'abord, nous sommes allés à la plage, ensuite nous avons visité le château."
+      ],
+      "explanation_fa": "sommes allés (être) / avons visité (avoir).",
+      "audio_text": "D'abord, nous sommes allés à la plage, ensuite nous avons visité le château."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "پروژه‌ی پایان ترم: بهترین سفرتان را در ۸ تا ۱۰ جمله تعریف کنید (کجا، کی، با چه، چه کارهایی، با d'abord / ensuite / enfin، و یک جمله‌ی C'était…).",
+      "prompt": "Racontez votre meilleur voyage.",
+      "answers": [],
+      "explanation_fa": "L'année dernière, je suis allé(e) à Ispahan avec ma famille. D'abord, nous avons pris le bus… C'était magnifique !",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "یک دقیقه بدون توقف درباره‌ی خودتان صحبت کنید: اسم، سن، شغل، خانواده، سلیقه‌ها، عادت‌ها و آخرین سفر.",
+      "prompt": "Présentez-vous en une minute.",
+      "answers": [],
+      "explanation_fa": "این تمرین کل ترم A1 را مرور می‌کند. از حال، futur proche و passé composé استفاده کنید.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://laits.utexas.edu/tex/gr/tap3.html",
+    "https://laits.utexas.edu/tex/gr/tap2.html",
+    "https://en.wikipedia.org/wiki/Regions_of_France",
+    "https://en.wikipedia.org/wiki/Flag_of_France"
+  ]
+}

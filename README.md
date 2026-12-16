@@ -2,10 +2,13 @@
 
 **A French teacher for Persian (Farsi) speakers, as an MCP connector for Claude.**
 
-**The teacher leads the class.** Open a chat and it greets you, sets today's agenda from your
+**The teacher leads the class, and it works out of the box for anyone.** It ships with a complete
+A1 course: **24 ready lessons** (Café Crème 1 units 0–8 order) with explanations in Persian,
+vocabulary with IPA, exercises with answer keys, dictations and speaking tasks, all original
+material written for this project. Open a chat and it greets you, sets today's agenda from your
 level, your weak points and its lesson library, and teaches, **in Persian**, by text and by voice.
-Paste the day's material from your class (e.g. from the class Telegram group) and that becomes the
-lesson instead. Every session it **researches on the web** (rules, usage, authentic examples,
+You need no class, no book and no files. If you do have a class, paste the day's material and that
+becomes the lesson instead. Every session it **researches on the web** (rules, usage, authentic examples,
 culture, with sources), talks with you in simple French, **speaks** new words and sentences aloud,
 **listens** to you speak and points out pronunciation problems, gives exercises, corrects them, and
 keeps your vocabulary in a spaced-repetition deck. Everything is saved locally, so every lesson
@@ -31,8 +34,8 @@ Teacher: نمره: ۷۵ از ۱۰۰ — آفرین! سؤال ۳: **pas de café*
 | --- | --- |
 | **MCP server** (`french-teacher-fa`) | 24 tools: session start and class planning (`next_lesson`), lesson library, voice (`speak`, `listen`), learner profile, CEFR roadmap + textbook map, lessons, vocabulary + Leitner flashcards, exercise sets with a hidden answer key (incl. dictations), automatic checking (accent-aware), feedback and mistake log, progress, Wiktionnaire lookup. 5 prompts and 4 resources. |
 | **Teaching method** | Built into the server's instructions: lead the class, speak Persian, research on the web every session and cite sources, target the classic difficulties of Persian speakers (gender, articles, partitive, être/avoir, u/ou, nasal vowels…). |
-| **Lesson library** (`src/french_teacher_fa/lessons/`) | Ready-made, researched lesson plans the teacher can run on its own. It grows after every real class session. Format: [docs/lesson-plan-format.md](docs/lesson-plan-format.md). |
-| **Your class, privately** | `import_class_export` reads a Telegram Desktop export of your class group or exercises channel on your computer and indexes it by session, textbook page, exercise and workbook unit. `get_class_material` then shows the teacher the exact instructions, exercise photos, answer-key photos and audio explanations, so it can assign the real book exercises and check your answers against the class key. Nothing leaves your computer and nothing goes into this repository. |
+| **Lesson library** (`src/french_teacher_fa/lessons/`) | A full A1 term: 24 ready-made, researched lesson plans (one per session of a typical 24-session A1 term) that the teacher runs on its own, each with a Persian explanation, examples, pitfalls for Persian speakers, culture, vocabulary with IPA, 9–12 exercises with answer keys, a dictation and a free writing or speaking task, and web sources. Original material, not copied from any textbook. Format: [docs/lesson-plan-format.md](docs/lesson-plan-format.md). |
+| **Your class, privately (optional)** | Not needed to use the teacher. `import_class_export` reads a Telegram Desktop export of your class group or exercises channel on your computer and indexes it by session, textbook page, exercise and workbook unit. `get_class_material` then shows the teacher the exact instructions, exercise photos, answer-key photos and audio explanations, so it can assign the real book exercises and check your answers against the class key. Nothing leaves your computer and nothing goes into this repository. |
 | **Voice** | Speaks French and Persian with natural neural voices (`edge-tts`, needs internet). Listens through the microphone or a voice-note file and transcribes offline (`faster-whisper`) to check pronunciation word by word. |
 | **Skill** (`skills/french-teacher-fa`) | The same teacher as a Claude skill, for apps that support skills. |
 | **Claude Code plugin** | `.claude-plugin/` + `.mcp.json`: installs the server and the skill together. |
@@ -105,8 +108,10 @@ add that URL under Settings → Connectors → Add custom connector. The server 
 own, so anyone with the URL could read your lessons: only do this behind an authenticating proxy
 or for short sessions.
 
-## Bring your own class
+## Optional: bring your own class
 
+The teacher does not need this: the built-in lessons cover the whole A1 term. It is only for
+learners who follow a class on Telegram and want the teacher to use that class's own exercises.
 In Telegram Desktop open your class group or channel → ⋮ → **Export chat history** → format
 **HTML** (tick photos, voice messages and files). Then tell the teacher:
 «کلاس من را از این پوشه وارد کن: C:\Users\you\Downloads\Telegram Desktop\ChatExport_…». It

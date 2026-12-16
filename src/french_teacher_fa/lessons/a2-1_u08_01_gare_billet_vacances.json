@@ -1,0 +1,311 @@
+{
+  "id": "a2-1_u08_01_gare_billet_vacances",
+  "stage": "A2.1",
+  "unit": "8",
+  "order": 1,
+  "class_session": 22,
+  "level": "A1",
+  "title": "À la gare : acheter un billet et parler des vacances",
+  "objectives_fa": [
+    "واژه‌های ایستگاه قطار",
+    "خریدن بلیت یک‌طرفه و رفت‌وبرگشت",
+    "فهمیدن اعلان‌های ایستگاه",
+    "صحبت درباره‌ی تعطیلات و برنامه‌ی سفر"
+  ],
+  "grammar_points": [
+    "Je voudrais un aller simple / un aller-retour pour…",
+    "à quelle heure part / arrive le train ?",
+    "partir de / arriver à",
+    "aller + infinitif (futur proche) : je vais partir",
+    "en / au / aux + pays"
+  ],
+  "explanation_fa": "### در گیشه (au guichet) یا دستگاه بلیت\n- **Je voudrais un aller simple pour Lyon.** — یک بلیت یک‌طرفه به لیون.\n- **Un aller-retour Paris–Marseille, s'il vous plaît.** — رفت‌وبرگشت.\n- **En première ou en seconde classe ?** — درجه یک یا دو؟\n- **Le train part à quelle heure ? / Il arrive à quelle heure ?**\n- **C'est quel quai ? / Quelle voie ?** — کدام سکو؟\n- **Il y a une correspondance ?** — تعویض قطار دارد؟ **C'est direct.**\n\nاعلان‌ها: **Le train à destination de Bordeaux partira voie 7.** — **Le train a un retard de 10 minutes.** (۱۰ دقیقه تأخیر) — **Le train est supprimé.** (لغو شد)\n\n### آینده‌ی نزدیک\n**aller (حال) + مصدر** = «می‌خواهم / قرار است»: **Je vais partir en vacances. Nous allons prendre le TGV.**\n\n### کشورها\n- کشور مؤنث (معمولاً با -e): **en** France، **en** Italie، **en** Iran (با حرف صدادار هم en)\n- کشور مذکر: **au** Canada، **au** Japon، **au** Maroc\n- جمع: **aux** États-Unis\n- شهر: **à** Rome\n\n### تعطیلات\n**Où est-ce que tu pars en vacances ? — Je pars à la mer / à la montagne / à la campagne.**",
+  "examples": [
+    {
+      "fr": "Bonjour, je voudrais un aller-retour pour Nice, en seconde classe.",
+      "fa": "سلام، یک بلیت رفت‌وبرگشت به نیس، درجه دو می‌خواستم."
+    },
+    {
+      "fr": "Le train part à 9 h 12 de la voie B.",
+      "fa": "قطار ساعت ۹:۱۲ از سکوی B حرکت می‌کند."
+    },
+    {
+      "fr": "Cet été, nous allons partir en Espagne.",
+      "fa": "این تابستان قرار است به اسپانیا برویم."
+    },
+    {
+      "fr": "Je vais au Canada et après aux États-Unis.",
+      "fa": "به کانادا می‌روم و بعد به آمریکا."
+    }
+  ],
+  "pitfalls_fa": [
+    "aller-retour با خط تیره؛ aller simple بدون خط تیره.",
+    "«en Canada» غلط است؛ au Canada (مذکر).",
+    "Iran مذکر است ولی چون با حرف صدادار شروع می‌شود: en Iran.",
+    "partir de (از) / arriver à (به): Le train part de Paris et arrive à Lyon.",
+    "futur proche: Je vais partir (نه «Je vais pars»)."
+  ],
+  "culture_fa": "شرکت ملی راه‌آهن فرانسه SNCF است و قطارهای سریع‌السیر آن TGV INOUI و نسخه‌ی ارزان‌ترش OUIGO نام دارند؛ قطارهای منطقه‌ای TER هستند. امروزه بیشتر بلیت‌ها الکترونیکی‌اند و از اپلیکیشن SNCF Connect خریده می‌شوند. قبلاً باید بلیت کاغذی را در دستگاه زرد (composter) سوراخ می‌کردند؛ برای بیشتر بلیت‌های امروزی لازم نیست، ولی برای بعضی بلیت‌های کاغذی منطقه‌ای هنوز اعتبارسنجی لازم است. فرانسوی‌ها ۵ هفته مرخصی سالانه دارند و ماه اوت ماه اصلی تعطیلات است.",
+  "conversation_fr": [
+    "Où est-ce que vous allez partir en vacances cette année ?",
+    "Vous préférez la mer ou la montagne ? Pourquoi ?",
+    "Jouons : je suis au guichet. Vous voulez un billet pour où ?"
+  ],
+  "speaking_practice": [
+    "Je voudrais un aller-retour pour Lyon.",
+    "Le train part à quelle heure ?",
+    "Je vais partir en Italie.",
+    "C'est quel quai ?"
+  ],
+  "vocabulary": [
+    {
+      "french": "la gare",
+      "persian": "ایستگاه قطار",
+      "ipa": "/ɡaʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le train",
+      "persian": "قطار",
+      "ipa": "/tʁɛ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le billet",
+      "persian": "بلیت",
+      "ipa": "/bi.jɛ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'aller simple",
+      "persian": "بلیت یک‌طرفه",
+      "ipa": "/a.le sɛ̃pl/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'aller-retour",
+      "persian": "بلیت رفت‌وبرگشت",
+      "ipa": "/a.le ʁə.tuʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le guichet",
+      "persian": "گیشه",
+      "ipa": "/ɡi.ʃɛ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le quai / la voie",
+      "persian": "سکو / خط",
+      "ipa": "/ke/ /vwa/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "le départ",
+      "persian": "حرکت",
+      "ipa": "/de.paʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'arrivée",
+      "persian": "رسیدن",
+      "ipa": "/a.ʁi.ve/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le retard",
+      "persian": "تأخیر",
+      "ipa": "/ʁə.taʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la correspondance",
+      "persian": "تعویض (قطار)",
+      "ipa": "/kɔ.ʁɛs.pɔ̃.dɑ̃s/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "partir",
+      "persian": "رفتن، حرکت کردن",
+      "ipa": "/paʁ.tiʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "arriver",
+      "persian": "رسیدن",
+      "ipa": "/a.ʁi.ve/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "les vacances",
+      "persian": "تعطیلات",
+      "ipa": "/va.kɑ̃s/",
+      "part_of_speech": "nom",
+      "gender": "f",
+      "notes": "همیشه جمع"
+    },
+    {
+      "french": "la mer",
+      "persian": "دریا",
+      "ipa": "/mɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la montagne",
+      "persian": "کوهستان",
+      "ipa": "/mɔ̃.taɲ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la campagne",
+      "persian": "روستا، طبیعت",
+      "ipa": "/kɑ̃.paɲ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la valise",
+      "persian": "چمدان",
+      "ipa": "/va.liz/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "می‌خواهید بروید و برگردید. چه بلیتی؟",
+      "prompt": "Je voudrais un ___ pour Lille.",
+      "answers": [
+        "aller-retour"
+      ],
+      "explanation_fa": "رفت‌وبرگشت = aller-retour.",
+      "options": [
+        "aller simple",
+        "aller-retour",
+        "retard"
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با en، au یا aux کامل کنید.",
+      "prompt": "Je pars ___ Japon et ma sœur part ___ Italie.",
+      "answers": [
+        "au, en",
+        "au / en",
+        "au en"
+      ],
+      "explanation_fa": "Japon مذکر → au ؛ Italie مؤنث → en.",
+      "open_ended": true
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با en، au یا aux کامل کنید.",
+      "prompt": "Ils habitent ___ États-Unis.",
+      "answers": [
+        "aux"
+      ],
+      "explanation_fa": "جمع → aux."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "به آینده‌ی نزدیک (aller + مصدر) ببرید.",
+      "prompt": "Nous prenons le train. → ___",
+      "answers": [
+        "Nous allons prendre le train.",
+        "Nous allons prendre le train"
+      ],
+      "explanation_fa": "allons + prendre."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "speaking",
+      "instructions_fa": "به فرانسه بگویید.",
+      "prompt": "قطار ساعت چند حرکت می‌کند؟",
+      "answers": [
+        "Le train part à quelle heure ?",
+        "À quelle heure part le train ?"
+      ],
+      "explanation_fa": "partir: il part."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "listening",
+      "instructions_fa": "اعلان: «Le train a un retard de vingt minutes.» یعنی؟",
+      "prompt": "…",
+      "answers": [
+        "قطار ۲۰ دقیقه تأخیر دارد."
+      ],
+      "explanation_fa": "retard = تأخیر.",
+      "options": [
+        "قطار ۲۰ دقیقه تأخیر دارد.",
+        "قطار لغو شد.",
+        "قطار ۲۰ دقیقه دیگر می‌رسد."
+      ]
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "این تابستان قرار است به ایران بروم.",
+      "answers": [
+        "Cet été, je vais aller en Iran",
+        "Cet été je vais aller en Iran",
+        "Cet été, je vais partir en Iran"
+      ],
+      "explanation_fa": "Iran با حرف صدادار → en ؛ futur proche."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Je voudrais un aller-retour pour Marseille, s'il vous plaît."
+      ],
+      "explanation_fa": "aller-retour با خط تیره.",
+      "audio_text": "Je voudrais un aller-retour pour Marseille, s'il vous plaît."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "برنامه‌ی سفر بعدی‌تان را با futur proche بنویسید: کجا، کی، با چه وسیله‌ای، چه کار خواهید کرد.",
+      "prompt": "Écrivez vos projets de vacances.",
+      "answers": [],
+      "explanation_fa": "En août, je vais partir en France. Je vais prendre l'avion jusqu'à Paris, puis le TGV…",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "گفتگوی گیشه را بلند تمرین کنید: بلیت رفت‌وبرگشت به بوردو، درجه دو، ساعت حرکت و سکو را بپرسید.",
+      "prompt": "Au guichet.",
+      "answers": [],
+      "explanation_fa": "Bonjour, je voudrais un aller-retour pour Bordeaux en seconde classe. Le train part à quelle heure ? C'est quelle voie ?",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/vocabulary/train/",
+    "https://francetoday.com/learn/french-language/au-guichet-de-la-gare/",
+    "https://help.raileurope.com/article/41699-how-to-read-a-french-train-ticket",
+    "https://www.thelocal.fr/20260604/supprime-to-bouchons-essential-french-travel-words-to-know-this-summer"
+  ]
+}

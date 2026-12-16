@@ -1,0 +1,303 @@
+{
+  "id": "a1-2_u07_01_couleurs_magasin",
+  "stage": "A1.2",
+  "unit": "7",
+  "order": 1,
+  "class_session": 19,
+  "level": "A1",
+  "title": "Les couleurs et les achats : au grand magasin",
+  "objectives_fa": [
+    "رنگ‌ها و هماهنگی آن‌ها با اسم",
+    "جمله‌های پایه‌ی خرید در فروشگاه",
+    "پرو کردن لباس و گفتن نظر",
+    "پرسیدن قیمت"
+  ],
+  "grammar_points": [
+    "accord des couleurs : vert / verte / verts / vertes",
+    "couleurs invariables : marron, orange",
+    "place de l'adjectif de couleur : après le nom",
+    "Je peux essayer… ? / Ça coûte combien ?"
+  ],
+  "explanation_fa": "### رنگ‌ها\nرنگ‌ها صفت‌اند، **بعد از اسم** می‌آیند و با آن هماهنگ می‌شوند:\n| مذکر | مؤنث | نکته |\n|---|---|---|\n| noir | noir**e** | |\n| vert | vert**e** | t در مؤنث خوانده می‌شود |\n| gris | gris**e** | |\n| bleu | bleu**e** | تلفظ یکسان |\n| blanc | blan**che** | بی‌قاعده |\n| violet | violet**te** | |\n| rouge، jaune، rose، beige | همان | با e تمام می‌شوند |\n| marron، orange | همان (حتی در جمع!) | از اسم میوه/شاه‌بلوط آمده‌اند |\n\nجمع: **des chaussures noires**، **des pulls verts**، ولی **des sacs marron**.\nرنگ‌های ترکیبی بدون تغییر: **une robe bleu foncé** (آبی تیره)، **bleu clair** (آبی روشن).\n\n### در فروشگاه\n- فروشنده: **Je peux vous aider ?** / **Vous cherchez quelque chose ?**\n- شما: **Je cherche une veste noire.** / **Je regarde seulement, merci.** (فقط نگاه می‌کنم)\n- **Je peux essayer ?** — می‌توانم پرو کنم؟ → **Les cabines sont là-bas.**\n- نظر: **Ça me va bien ?** (به من می‌آید؟) — **Ça vous va très bien !** / **C'est trop grand / petit.**\n- قیمت: **Ça coûte combien ? / C'est combien ?** → **Quarante-neuf euros.**\n- پرداخت: **Vous payez comment ? — Par carte. / En espèces.**\n\n### بخش‌های فروشگاه بزرگ\n**le rayon** (بخش): le rayon femmes / hommes / enfants / chaussures. **la caisse** (صندوق).",
+  "examples": [
+    {
+      "fr": "Je cherche une chemise blanche, taille M.",
+      "fa": "دنبال یک پیراهن سفید سایز M هستم."
+    },
+    {
+      "fr": "Elle porte une jupe verte et des chaussures marron.",
+      "fa": "او یک دامن سبز و کفش قهوه‌ای پوشیده است."
+    },
+    {
+      "fr": "— Je peux essayer ce pantalon ? — Bien sûr, les cabines sont au fond.",
+      "fa": "— می‌توانم این شلوار را پرو کنم؟ — البته، اتاق پرو ته فروشگاه است."
+    },
+    {
+      "fr": "Ça coûte combien ? — Trente-cinq euros.",
+      "fa": "قیمتش چند است؟ — سی‌وپنج یورو."
+    }
+  ],
+  "pitfalls_fa": [
+    "رنگ بعد از اسم می‌آید: une voiture rouge (نه «une rouge voiture»).",
+    "blanc → blanche (نه «blance»).",
+    "marron و orange جمع نمی‌شوند: des yeux marron.",
+    "«Ça me va» یعنی «به من می‌آید»، نه «با من می‌آید».",
+    "شماره‌ی قیمت: 9,99 € را می‌خوانند «neuf euros quatre-vingt-dix-neuf»."
+  ],
+  "culture_fa": "فروشگاه‌های بزرگ (les grands magasins) مثل Galeries Lafayette و Printemps در پاریس معروف‌اند. حراج‌های رسمی (les soldes) در فرانسه دو بار در سال و در تاریخ‌های تعیین‌شده توسط دولت برگزار می‌شوند: زمستان (ژانویه) و تابستان (ژوئن تا ژوئیه). ورود به مغازه با «Bonjour» و خروج با «Merci, au revoir» الزامی است.",
+  "conversation_fr": [
+    "Quelle est votre couleur préférée ?",
+    "Qu'est-ce que vous portez aujourd'hui ? De quelle couleur ?",
+    "Jouons : je suis le vendeur. Je peux vous aider ?"
+  ],
+  "speaking_practice": [
+    "Je cherche une veste noire.",
+    "Je peux essayer ?",
+    "Ça me va bien ?",
+    "Ça coûte combien ?"
+  ],
+  "vocabulary": [
+    {
+      "french": "la couleur",
+      "persian": "رنگ",
+      "ipa": "/ku.lœʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "noir(e)",
+      "persian": "سیاه",
+      "ipa": "/nwaʁ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "blanc / blanche",
+      "persian": "سفید",
+      "ipa": "/blɑ̃/ /blɑ̃ʃ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "rouge",
+      "persian": "قرمز",
+      "ipa": "/ʁuʒ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "bleu(e)",
+      "persian": "آبی",
+      "ipa": "/blø/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "vert(e)",
+      "persian": "سبز",
+      "ipa": "/vɛʁ/ /vɛʁt/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "jaune",
+      "persian": "زرد",
+      "ipa": "/ʒon/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "gris(e)",
+      "persian": "خاکستری",
+      "ipa": "/ɡʁi/ /ɡʁiz/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "marron",
+      "persian": "قهوه‌ای",
+      "ipa": "/ma.ʁɔ̃/",
+      "part_of_speech": "adjectif",
+      "notes": "تغییرناپذیر"
+    },
+    {
+      "french": "rose",
+      "persian": "صورتی",
+      "ipa": "/ʁoz/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "orange",
+      "persian": "نارنجی",
+      "ipa": "/ɔ.ʁɑ̃ʒ/",
+      "part_of_speech": "adjectif",
+      "notes": "تغییرناپذیر"
+    },
+    {
+      "french": "violet / violette",
+      "persian": "بنفش",
+      "ipa": "/vjɔ.lɛ/ /vjɔ.lɛt/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "le grand magasin",
+      "persian": "فروشگاه بزرگ",
+      "ipa": "/ɡʁɑ̃ ma.ɡa.zɛ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le rayon",
+      "persian": "بخش (فروشگاه)",
+      "ipa": "/ʁɛ.jɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la cabine d'essayage",
+      "persian": "اتاق پرو",
+      "ipa": "/ka.bin de.sɛ.jaʒ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "essayer",
+      "persian": "امتحان کردن، پرو کردن",
+      "ipa": "/e.se.je/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "coûter",
+      "persian": "قیمت داشتن",
+      "ipa": "/ku.te/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "la caisse",
+      "persian": "صندوق",
+      "ipa": "/kɛs/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "les soldes",
+      "persian": "حراج",
+      "ipa": "/sɔld/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le vendeur / la vendeuse",
+      "persian": "فروشنده",
+      "ipa": "/vɑ̃.dœʁ/ /vɑ̃.døz/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "رنگ را هماهنگ کنید.",
+      "prompt": "une chemise (blanc) → une chemise ___",
+      "answers": [
+        "blanche"
+      ],
+      "explanation_fa": "blanc → blanche."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "رنگ را هماهنگ کنید.",
+      "prompt": "des chaussures (vert) → des chaussures ___",
+      "answers": [
+        "vertes"
+      ],
+      "explanation_fa": "مؤنث جمع → vertes."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "رنگ را هماهنگ کنید.",
+      "prompt": "des sacs (marron) → des sacs ___",
+      "answers": [
+        "marron"
+      ],
+      "explanation_fa": "marron تغییرناپذیر است."
+    },
+    {
+      "type": "word_order",
+      "skill": "grammar",
+      "instructions_fa": "مرتب کنید.",
+      "prompt": "rouge / porte / elle / robe / une",
+      "answers": [
+        "Elle porte une robe rouge."
+      ],
+      "explanation_fa": "رنگ بعد از اسم."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "speaking",
+      "instructions_fa": "می‌خواهید لباس را پرو کنید. چه می‌گویید؟",
+      "prompt": "…",
+      "answers": [
+        "Je peux essayer ?"
+      ],
+      "explanation_fa": "essayer = پرو کردن.",
+      "options": [
+        "Je peux essayer ?",
+        "Je regarde seulement.",
+        "L'addition, s'il vous plaît."
+      ]
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "speaking",
+      "instructions_fa": "به فرانسه بگویید.",
+      "prompt": "قیمتش چند است؟",
+      "answers": [
+        "Ça coûte combien ?",
+        "C'est combien ?",
+        "Combien ça coûte ?"
+      ],
+      "explanation_fa": "ça coûte combien."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "دنبال یک کیف سیاه هستم.",
+      "answers": [
+        "Je cherche un sac noir"
+      ],
+      "explanation_fa": "sac مذکر → noir."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Je cherche une veste bleue et un pantalon gris."
+      ],
+      "explanation_fa": "bleue با e (veste مؤنث) ؛ gris (pantalon مذکر).",
+      "audio_text": "Je cherche une veste bleue et un pantalon gris."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "لباسی که امروز پوشیده‌اید را با رنگ‌ها توصیف کنید (حداقل ۴ جمله).",
+      "prompt": "Décrivez vos vêtements.",
+      "answers": [],
+      "explanation_fa": "Aujourd'hui, je porte un pantalon noir, une chemise blanche…",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "رنگ پرچم ایران و فرانسه را بلند بگویید.",
+      "prompt": "Les couleurs des drapeaux.",
+      "answers": [],
+      "explanation_fa": "Le drapeau iranien est vert, blanc et rouge. Le drapeau français est bleu, blanc, rouge.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/vocabulary/colors/",
+    "https://www.busuu.com/en/french/demonstrative-adjective",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F24037"
+  ]
+}

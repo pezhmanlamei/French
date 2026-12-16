@@ -1,0 +1,309 @@
+{
+  "id": "a2-1_u08_02_loisirs_passe_compose_etre",
+  "stage": "A2.1",
+  "unit": "8",
+  "order": 2,
+  "class_session": 23,
+  "level": "A1",
+  "title": "Loisirs et fréquence : tout, pouvoir/vouloir/devoir et le passé composé avec être",
+  "objectives_fa": [
+    "صحبت درباره‌ی سرگرمی‌ها و تعداد دفعات",
+    "tout، toute، tous، toutes",
+    "صرف partir، sortir، descendre",
+    "فعل‌های کمکی pouvoir، vouloir، devoir + مصدر",
+    "passé composé با être و هماهنگی",
+    "مرور جایگاه و هماهنگی صفت"
+  ],
+  "grammar_points": [
+    "fréquence : toujours, souvent, parfois, rarement, ne…jamais",
+    "tout / toute / tous / toutes",
+    "partir, sortir, descendre",
+    "pouvoir, vouloir, devoir + infinitif",
+    "passé composé avec être + accord",
+    "accord et place des adjectifs (beau, grand, petit, jeune…)"
+  ],
+  "explanation_fa": "### چند وقت یک بار؟\n**toujours** (همیشه) > **souvent** (اغلب) > **parfois / quelquefois** (گاهی) > **rarement** (به ندرت) > **ne … jamais** (هرگز). همچنین: **une fois par semaine** (هفته‌ای یک بار)، **tous les jours** (هر روز)، **le week-end**.\n\n### tout\n| | مفرد | جمع |\n|---|---|---|\n| مذکر | **tout** le temps | **tous** les jours |\n| مؤنث | **toute** la journée | **toutes** les semaines |\ntout le monde = همه (فعل مفرد): **Tout le monde est là.**\n\n### partir، sortir، descendre\n| partir | sortir | descendre |\n|---|---|---|\n| je pars | je sors | je descends |\n| il part | il sort | il descend |\n| nous partons | nous sortons | nous descendons |\n| ils partent | ils sortent | ils descendent |\n\n### pouvoir، vouloir، devoir + مصدر\n| pouvoir (توانستن) | vouloir (خواستن) | devoir (مجبور بودن، باید) |\n|---|---|---|\n| je peux | je veux | je dois |\n| tu peux | tu veux | tu dois |\n| il peut | il veut | il doit |\n| nous pouvons | nous voulons | nous devons |\n| vous pouvez | vous voulez | vous devez |\n| ils peuvent | ils veulent | ils doivent |\n**Tu veux sortir ce soir ? — Je ne peux pas, je dois travailler.**\n\n### passé composé با être\nحدود ۱۵ فعل حرکتی/تغییر حالت با **être** صرف می‌شوند: aller، venir، partir، arriver، entrer، sortir، monter، descendre، naître، mourir، rester، tomber، passer، retourner، revenir (+ همه‌ی فعل‌های ضمیری مثل se lever).\nدر این حالت اسم مفعول **با فاعل هماهنگ می‌شود**، مثل صفت:\n- **Il est parti.** / **Elle est partie.** / **Ils sont partis.** / **Elles sont parties.**\n- **Je suis allé(e) à Nice. Nous sommes arrivé(e)s hier.**\nتصویر کمکی: «خانه‌ی être» — هر حرکتی که از در خانه وارد یا خارج می‌شود، بالا و پایین می‌رود، به دنیا می‌آید یا می‌میرد.\n\n### مرور صفت\nبیشتر صفت‌ها بعد از اسم: **un film intéressant**. چند صفت کوتاه و پرکاربرد قبل از اسم (BAGS: زیبایی، سن، خوبی، اندازه): **un beau voyage، une jeune fille، un bon restaurant، une petite ville، un grand appartement**. beau → **bel** قبل از حرف صدادار: **un bel hôtel**؛ مؤنث **belle**.",
+  "examples": [
+    {
+      "fr": "Je vais souvent au cinéma, mais je ne vais jamais à l'opéra.",
+      "fa": "اغلب به سینما می‌روم، ولی هرگز به اپرا نمی‌روم."
+    },
+    {
+      "fr": "Elle fait du yoga tous les matins.",
+      "fa": "او هر صبح یوگا کار می‌کند."
+    },
+    {
+      "fr": "Samedi, nous sommes sortis avec des amis et nous sommes rentrés à minuit.",
+      "fa": "شنبه با دوستان بیرون رفتیم و نیمه‌شب برگشتیم."
+    },
+    {
+      "fr": "Marie est allée à Nice et elle est restée une semaine.",
+      "fa": "ماری به نیس رفت و یک هفته ماند."
+    },
+    {
+      "fr": "Je voudrais venir, mais je dois travailler.",
+      "fa": "دلم می‌خواهد بیایم، ولی باید کار کنم."
+    }
+  ],
+  "pitfalls_fa": [
+    "«J'ai allé» غلط است؛ Je suis allé(e).",
+    "با être هماهنگی را فراموش نکنید: Elle est arrivée (با e اضافه).",
+    "tous در «tous les jours» آخرش s خوانده نمی‌شود («تو»)، ولی وقتی ضمیر است خوانده می‌شود: Ils sont tous là («توس»).",
+    "بعد از pouvoir/vouloir/devoir فعل دوم مصدر است: Je peux venir (نه «Je peux viens»).",
+    "ils peuvent / ils veulent / ils doivent: پایانه‌ی -ent خوانده نمی‌شود."
+  ],
+  "culture_fa": "فرانسوی‌ها اوقات فراغت زیادی را به بیرون رفتن (sortir) با دوستان، رفتن به سینما و جشنواره‌ها اختصاص می‌دهند. «La Fête de la musique» هر سال ۲۱ ژوئن است: در همه‌ی خیابان‌ها رایگان موسیقی اجرا می‌شود. سینما در فرانسه خیلی محبوب است و روز چهارشنبه روز اکران فیلم‌های جدید است.",
+  "conversation_fr": [
+    "Qu'est-ce que vous faites souvent le week-end ?",
+    "Qu'est-ce que vous avez fait le week-end dernier ? Vous êtes sorti(e) ?",
+    "Qu'est-ce que vous voulez faire cet été ? Qu'est-ce que vous devez faire demain ?"
+  ],
+  "speaking_practice": [
+    "Je vais souvent au cinéma.",
+    "Je suis allé(e) à Paris l'année dernière.",
+    "Elle est partie hier.",
+    "Je ne peux pas, je dois travailler."
+  ],
+  "vocabulary": [
+    {
+      "french": "les loisirs",
+      "persian": "سرگرمی‌ها، اوقات فراغت",
+      "ipa": "/lwa.ziʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "toujours",
+      "persian": "همیشه",
+      "ipa": "/tu.ʒuʁ/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "souvent",
+      "persian": "اغلب",
+      "ipa": "/su.vɑ̃/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "parfois",
+      "persian": "گاهی",
+      "ipa": "/paʁ.fwa/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "rarement",
+      "persian": "به ندرت",
+      "ipa": "/ʁaʁ.mɑ̃/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "tous les jours",
+      "persian": "هر روز",
+      "ipa": "/tu le ʒuʁ/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "tout le monde",
+      "persian": "همه",
+      "ipa": "/tu lə mɔ̃d/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "sortir",
+      "persian": "بیرون رفتن",
+      "ipa": "/sɔʁ.tiʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "descendre",
+      "persian": "پایین آمدن، پیاده شدن",
+      "ipa": "/de.sɑ̃dʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "monter",
+      "persian": "بالا رفتن، سوار شدن",
+      "ipa": "/mɔ̃.te/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "rentrer",
+      "persian": "برگشتن (به خانه)",
+      "ipa": "/ʁɑ̃.tʁe/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "rester",
+      "persian": "ماندن",
+      "ipa": "/ʁɛs.te/",
+      "part_of_speech": "verbe",
+      "notes": "به معنی «استراحت کردن» نیست!"
+    },
+    {
+      "french": "tomber",
+      "persian": "افتادن",
+      "ipa": "/tɔ̃.be/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "naître",
+      "persian": "به دنیا آمدن",
+      "ipa": "/nɛtʁ/",
+      "part_of_speech": "verbe",
+      "notes": "je suis né(e)"
+    },
+    {
+      "french": "pouvoir",
+      "persian": "توانستن",
+      "ipa": "/pu.vwaʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "vouloir",
+      "persian": "خواستن",
+      "ipa": "/vu.lwaʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "devoir",
+      "persian": "مجبور بودن، باید",
+      "ipa": "/də.vwaʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "beau / bel / belle",
+      "persian": "زیبا",
+      "ipa": "/bo/ /bɛl/",
+      "part_of_speech": "adjectif"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با tout، toute، tous یا toutes کامل کنید.",
+      "prompt": "Je travaille ___ la journée et je fais du sport ___ les soirs.",
+      "answers": [
+        "toute, tous",
+        "toute / tous",
+        "toute tous"
+      ],
+      "explanation_fa": "journée مؤنث مفرد → toute ؛ soirs مذکر جمع → tous.",
+      "open_ended": true
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل pouvoir را صرف کنید.",
+      "prompt": "Vous ___ répéter, s'il vous plaît ?",
+      "answers": [
+        "pouvez"
+      ],
+      "explanation_fa": "vous pouvez."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل devoir را صرف کنید.",
+      "prompt": "Ils ___ partir à six heures.",
+      "answers": [
+        "doivent"
+      ],
+      "explanation_fa": "ils doivent."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل sortir را صرف کنید.",
+      "prompt": "Le samedi soir, je ___ avec mes amis.",
+      "answers": [
+        "sors"
+      ],
+      "explanation_fa": "je sors."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "avoir یا être؟",
+      "prompt": "Hier, nous ___ allés au théâtre.",
+      "answers": [
+        "sommes"
+      ],
+      "explanation_fa": "aller با être.",
+      "options": [
+        "avons",
+        "sommes"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "به passé composé ببرید (فاعل زن است).",
+      "prompt": "Sara ___ (arriver) à Paris lundi.",
+      "answers": [
+        "est arrivée"
+      ],
+      "explanation_fa": "être + arrivée (هماهنگی مؤنث)."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "به passé composé ببرید.",
+      "prompt": "Mes parents ___ (partir) en vacances.",
+      "answers": [
+        "sont partis"
+      ],
+      "explanation_fa": "ils sont partis (جمع مذکر)."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "شکل درست beau را بنویسید.",
+      "prompt": "C'est un ___ hôtel et une ___ ville.",
+      "answers": [
+        "bel, belle",
+        "bel / belle",
+        "bel belle"
+      ],
+      "explanation_fa": "قبل از حرف صدادار bel ؛ مؤنث belle.",
+      "open_ended": true
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "من اغلب بیرون می‌روم، ولی امشب نمی‌توانم.",
+      "answers": [
+        "Je sors souvent, mais ce soir je ne peux pas",
+        "Je sors souvent mais ce soir, je ne peux pas"
+      ],
+      "explanation_fa": "souvent بعد از فعل ؛ ne…pas دور peux."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Elle est partie à Nice et elle est restée une semaine."
+      ],
+      "explanation_fa": "partie و restée با e (فاعل مؤنث).",
+      "audio_text": "Elle est partie à Nice et elle est restée une semaine."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "آخر هفته‌ی گذشته‌تان را تعریف کنید و حداقل ۳ فعل با être (aller، sortir، rentrer، rester…) به کار ببرید.",
+      "prompt": "Racontez votre week-end.",
+      "answers": [],
+      "explanation_fa": "Samedi, je suis allé(e) au parc. Le soir, je suis sorti(e) avec des amis et je suis rentré(e) tard. Dimanche, je suis resté(e) à la maison.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://laits.utexas.edu/tex/gr/tap3.html",
+    "https://human.libretexts.org/Bookshelves/Languages/French/French_OER_1_(Carrasco_Zahedi_and_Parrish)/06%3A_Unite_6_-_La_maison_et_le_quartier/6.12%3A_Structure_-_Passe_compose_avec_etre",
+    "https://laits.utexas.edu/tex/gr/det9.html",
+    "https://www.gymglish.com/en/frantastique/french-grammar/the-pronunciation-of-tous"
+  ]
+}

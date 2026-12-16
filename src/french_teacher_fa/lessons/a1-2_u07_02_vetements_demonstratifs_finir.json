@@ -1,0 +1,311 @@
+{
+  "id": "a1-2_u07_02_vetements_demonstratifs_finir",
+  "stage": "A1.2",
+  "unit": "7",
+  "order": 2,
+  "class_session": 20,
+  "level": "A1",
+  "title": "Vêtements et tailles : ce, cet, cette, ces ; choisir, finir, acheter, payer",
+  "objectives_fa": [
+    "نام لباس‌ها، سایز لباس و شماره‌ی کفش",
+    "صفت اشاره: ce، cet، cette، ces",
+    "فعل‌های گروه دوم (-ir): choisir، finir در حال و گذشته",
+    "acheter و payer",
+    "نظر دادن: je pense que…"
+  ],
+  "grammar_points": [
+    "adjectifs démonstratifs",
+    "verbes en -ir (2e groupe)",
+    "acheter : j'achète",
+    "payer : je paie / je paye",
+    "je pense que / je trouve que + phrase"
+  ],
+  "explanation_fa": "### لباس و سایز\n**Quelle est votre taille ?** — سایز لباستان چیست? → **Je fais du 40. / Je fais du M.**\n**Quelle est votre pointure ?** — شماره‌ی کفشتان؟ → **Je fais du 42.** (با faire du!)\n\n### این / آن: ce، cet، cette، ces\n| | |\n|---|---|\n| **ce** + مذکر | **ce** pull |\n| **cet** + مذکر با حرف صدادار / h | **cet** anorak، **cet** homme |\n| **cette** + مؤنث | **cette** robe |\n| **ces** + جمع | **ces** chaussures |\n\nبرای «این‌جا / آن‌جا»: **ce pull-ci** (این یکی) / **ce pull-là** (آن یکی).\n\n### فعل‌های -ir (گروه دوم)\nمثل **finir** (تمام کردن)، **choisir** (انتخاب کردن)، **grossir** (چاق شدن)، **maigrir** (لاغر شدن):\n| | |\n|---|---|\n| je chois**is** | nous chois**issons** |\n| tu chois**is** | vous chois**issez** |\n| il chois**it** | ils chois**issent** |\n\npassé composé: **j'ai choisi، j'ai fini** (اسم مفعول -i).\n\n### acheter و payer\n- **acheter**: j'ach**è**te، tu ach**è**tes، il ach**è**te، nous achetons، vous achetez، ils ach**è**tent (è وقتی پایانه خوانده نمی‌شود).\n- **payer**: je paie (یا je paye)، nous payons، vous payez، ils paient. **payer par carte / en espèces**.\n\n### نظر دادن\n**Je pense que** / **Je trouve que** + جمله: **Je pense que cette robe est trop chère.** — **Je trouve que ce pull te va bien.**\nسؤال: **Qu'est-ce que tu en penses ?** (نظرت درباره‌اش چیست؟)",
+  "examples": [
+    {
+      "fr": "Ce manteau est joli, mais je préfère cette veste.",
+      "fa": "این پالتو قشنگ است، ولی این کاپشن را ترجیح می‌دهم."
+    },
+    {
+      "fr": "— Quelle est votre pointure ? — Je fais du 39.",
+      "fa": "— شماره‌ی کفشتان چند است؟ — ۳۹."
+    },
+    {
+      "fr": "J'ai choisi ces chaussures et j'ai payé par carte.",
+      "fa": "این کفش‌ها را انتخاب کردم و با کارت پرداختم."
+    },
+    {
+      "fr": "Je trouve que cet anorak est trop cher.",
+      "fa": "به نظرم این کاپشن خیلی گران است."
+    }
+  ],
+  "pitfalls_fa": [
+    "قبل از اسم مذکر با حرف صدادار cet (نه ce): cet homme، cet hôtel.",
+    "nous choisissons با دو s (نه «nous choisons»).",
+    "j'achète با è، ولی nous achetons بدون accent.",
+    "شماره و سایز با faire du: Je fais du 42 (نه «Je suis 42»).",
+    "ces (این‌ها) و ses (مال او) یک تلفظ دارند؛ از معنی تشخیص دهید."
+  ],
+  "culture_fa": "سایزهای لباس زنانه در فرانسه با عددهای ۳۴، ۳۶، ۳۸، ۴۰… گفته می‌شوند و با سایزهای آمریکا و انگلیس فرق دارند؛ شماره‌ی کفش همان سیستم اروپایی است که در ایران هم رایج است (۳۸، ۴۲…). پس دادن کالا در مغازه قانوناً اجباری نیست و به سیاست مغازه بستگی دارد؛ بیشتر فروشگاه‌ها با رسید (le ticket de caisse) تا ۱۴ یا ۳۰ روز تعویض یا پس گرفتن را قبول می‌کنند. برای خرید اینترنتی قانوناً ۱۴ روز حق انصراف (droit de rétractation) دارید.",
+  "conversation_fr": [
+    "Qu'est-ce que vous portez quand il fait froid ?",
+    "Vous préférez acheter vos vêtements en magasin ou sur Internet ?",
+    "Regardez ces deux vestes : qu'est-ce que vous en pensez ?"
+  ],
+  "speaking_practice": [
+    "Je fais du quarante-deux.",
+    "Cette robe est jolie.",
+    "J'ai choisi cet anorak.",
+    "Je pense que c'est trop cher."
+  ],
+  "vocabulary": [
+    {
+      "french": "les vêtements",
+      "persian": "لباس‌ها",
+      "ipa": "/vɛt.mɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le pull",
+      "persian": "پلیور",
+      "ipa": "/pyl/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la chemise",
+      "persian": "پیراهن (مردانه)",
+      "ipa": "/ʃə.miz/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le tee-shirt",
+      "persian": "تی‌شرت",
+      "ipa": "/ti.ʃœʁt/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le pantalon",
+      "persian": "شلوار",
+      "ipa": "/pɑ̃.ta.lɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la jupe",
+      "persian": "دامن",
+      "ipa": "/ʒyp/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la robe",
+      "persian": "پیراهن زنانه",
+      "ipa": "/ʁɔb/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la veste",
+      "persian": "کت، کاپشن سبک",
+      "ipa": "/vɛst/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le manteau",
+      "persian": "پالتو",
+      "ipa": "/mɑ̃.to/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "les chaussures",
+      "persian": "کفش",
+      "ipa": "/ʃo.syʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la taille",
+      "persian": "سایز (لباس)",
+      "ipa": "/taj/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la pointure",
+      "persian": "شماره‌ی کفش",
+      "ipa": "/pwɛ̃.tyʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "choisir",
+      "persian": "انتخاب کردن",
+      "ipa": "/ʃwa.ziʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "finir",
+      "persian": "تمام کردن",
+      "ipa": "/fi.niʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "acheter",
+      "persian": "خریدن",
+      "ipa": "/aʃ.te/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "payer",
+      "persian": "پرداختن",
+      "ipa": "/pe.je/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "cher / chère",
+      "persian": "گران",
+      "ipa": "/ʃɛʁ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "joli(e)",
+      "persian": "قشنگ",
+      "ipa": "/ʒɔ.li/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "penser que",
+      "persian": "فکر کردن که",
+      "ipa": "/pɑ̃.se kə/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "porter",
+      "persian": "پوشیدن، حمل کردن",
+      "ipa": "/pɔʁ.te/",
+      "part_of_speech": "verbe"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با ce، cet، cette یا ces کامل کنید.",
+      "prompt": "___ homme porte ___ chemise bleue.",
+      "answers": [
+        "Cet, cette",
+        "Cet / cette",
+        "Cet cette"
+      ],
+      "explanation_fa": "homme با h بی‌صدا → cet ؛ chemise مؤنث → cette.",
+      "open_ended": true
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با ce، cet، cette یا ces کامل کنید.",
+      "prompt": "J'adore ___ chaussures !",
+      "answers": [
+        "ces"
+      ],
+      "explanation_fa": "جمع → ces."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با ce، cet، cette یا ces کامل کنید.",
+      "prompt": "Combien coûte ___ pull ?",
+      "answers": [
+        "ce"
+      ],
+      "explanation_fa": "مذکر → ce."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل choisir را صرف کنید.",
+      "prompt": "Nous ___ un cadeau pour maman.",
+      "answers": [
+        "choisissons"
+      ],
+      "explanation_fa": "nous choisissons."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل finir را در passé composé صرف کنید.",
+      "prompt": "Tu ___ (finir) tes courses ?",
+      "answers": [
+        "as fini"
+      ],
+      "explanation_fa": "tu as + fini."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل acheter را صرف کنید.",
+      "prompt": "J'___ une robe pour la fête.",
+      "answers": [
+        "achète"
+      ],
+      "explanation_fa": "j'achète با è."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "شماره‌ی کفش را چه می‌گویند؟",
+      "prompt": "Quelle est votre ___ ?",
+      "answers": [
+        "pointure"
+      ],
+      "explanation_fa": "pointure برای کفش، taille برای لباس.",
+      "options": [
+        "taille",
+        "pointure",
+        "couleur"
+      ]
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "فکر می‌کنم این پالتو خیلی گران است.",
+      "answers": [
+        "Je pense que ce manteau est trop cher",
+        "Je pense que ce manteau est très cher",
+        "Je trouve que ce manteau est trop cher"
+      ],
+      "explanation_fa": "je pense que + جمله ؛ ce manteau."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "J'ai choisi cette veste et j'ai payé par carte."
+      ],
+      "explanation_fa": "choisi ؛ cette ؛ payé.",
+      "audio_text": "J'ai choisi cette veste et j'ai payé par carte."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "آخرین خریدتان را تعریف کنید: چه خریدید، چه رنگی، چه سایزی، چقدر پرداختید و نظرتان چیست.",
+      "prompt": "Racontez votre dernier achat.",
+      "answers": [],
+      "explanation_fa": "La semaine dernière, j'ai acheté un pull gris. Je fais du M. J'ai payé 30 euros. Je pense que…",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/grammar/ce-cet-cette-ces/",
+    "https://laits.utexas.edu/tex/gr/det7.html"
+  ]
+}

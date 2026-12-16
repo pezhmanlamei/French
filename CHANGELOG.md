@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.0
+- Self-contained A1 course: the lesson library now has an original plan for every one of the 24
+  sessions of a typical A1 term (Café Crème 1 units 0–8 order): families and possessives, dates,
+  phone calls and the time, aller/prendre and the imperative, addresses, the restaurant, partitive,
+  health, passé composé with avoir and être, the pronoun en, colours and clothes, demonstratives,
+  other negations, the train station, leisure and frequency, and an end-of-term review. Each plan
+  has a Persian explanation, vocabulary with IPA, exercises with answer keys, a dictation and an
+  open writing or speaking task, plus web sources.
+- The teacher no longer needs any file from the learner. The Telegram export reader is now
+  documented as an optional extra.
+- New exercise type `transformation`; a test checks every plan against the tool models.
+
 ## 0.4.0
 - Bring your own class: `import_class_export` indexes a Telegram Desktop HTML export (class group or
   exercises channel) locally by session, textbook page, exercise and workbook unit;
