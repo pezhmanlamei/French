@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "french-teacher-fa"
-version = "0.7.0"
+version = "0.8.0"
 description = "MCP server: a French teacher who teaches in Persian (Farsi). Daily lessons from your class material, exercises, feedback and spaced repetition."
 readme = "README.md"
 license = "MIT"

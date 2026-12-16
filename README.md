@@ -123,8 +123,8 @@ calls `import_class_export` once; from then on it knows what your class did in e
 1. **Start**: the teacher calls `start_session` and greets you with your streak, reviews due and weak points.
 2. **Agenda**: with no material from you, `next_lesson` picks today's lesson (next plan in the library for your unit/stage, or one built from the roadmap) plus a warm-up review and a drill on your weakest point. If you paste the day's Telegram posts, those become the lesson.
 3. **Research**: every session the teacher searches the web (Le Robert, Larousse, Wiktionnaire, TV5Monde, RFI…) for the rule, usage and an authentic example or cultural note, with sources.
-4. **Interactive page**: for a library lesson the teacher opens it as a page inside the chat (`show_lesson`), with play, slow and say-it buttons and exercises checked on the page; nothing to download.
-5. **Teach and talk**: explanation in Persian (text), new words and the dialogue as a listen-and-repeat drill (normal, slow, pause to repeat), then a few questions in French; you answer by typing or by speaking (`listen`).
+4. **A live lesson, turn by turn**: the teacher teaches one small thing at a time and always hands the turn back to you: say it, answer, translate one sentence, play a short role. You answer by typing or speaking; it reacts, fixes one thing, and moves on. In a voice mode it simply talks with you.
+5. **Review page (optional)**: at the end, `show_lesson` opens the lesson as an interactive page inside the chat for review and homework.
 6. **Exercises**: 6–10 mixed items (fill-in, conjugation, translation fa→fr, word order, multiple choice, dictation, a short writing task).
 7. **Feedback**: answers are checked (accent mistakes are spotted separately), explained in Persian, and every mistake is logged by category.
 8. **Review**: due flashcards (Persian → French). Correct answers come back later and later; wrong ones come back tomorrow.

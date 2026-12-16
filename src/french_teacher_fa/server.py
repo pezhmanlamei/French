@@ -323,7 +323,7 @@ def create_server(store: Store | None = None) -> MCPServer:
         )
         if pending:
             plan = pending[0]
-            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan and show_lesson (interactive page), teach it in Persian in writing; new words and the dialogue as a speak(repeat_after_me=True) drill, then have the learner repeat.")
+            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan and teach it as a live dialogue, one item per turn, each turn ending with a task for the learner; new words and the dialogue as a speak(repeat_after_me=True) drill, then have the learner repeat.")
             recommendation = {"type": "library_plan", "plan": summary(plan)}
         else:
             later = [p for p in plans if p["id"] not in done and _after(p["unit"], unit)]
@@ -553,7 +553,8 @@ def create_server(store: Store | None = None) -> MCPServer:
         """Show the learner the lesson as an interactive page: the Persian explanation, a play / slow /
         say-it button beside every French word and sentence (pronunciation checked through the
         microphone), and the exercises answered and checked in place. In Claude Desktop and claude.ai it
-        appears inside the chat; elsewhere set open_in_browser. Keep teaching in the chat alongside it."""
+        appears inside the chat; elsewhere set open_in_browser. Use it for review or homework at the end
+        of a session, never instead of teaching live in the conversation."""
         plan = get_plan(plan_id)
         if not plan:
             return CallToolResult(content=[TextContent(type="text", text=f"No lesson plan '{plan_id}'. Call list_lesson_plans.")], is_error=True)

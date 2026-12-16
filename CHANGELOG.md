@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0
+- The teacher is an active, live teacher rather than a book: one small step per message (2–6 lines,
+  1–3 sentences in voice mode), every turn ends with something the learner does right away (say
+  it, answer, translate one sentence, choose), then a specific reaction and one correction at a
+  time, with questions about the learner's life and short role-plays. Lesson plans are the
+  teacher's script, revealed through the dialogue; exercises are asked one at a time.
+- `show_lesson` becomes an optional review / homework page at the end of a session.
+
 ## 0.7.0
 - Interactive lesson page (`show_lesson`): each lesson appears inside the chat as an MCP App
   (Claude Desktop, claude.ai), or in the browser with `open_in_browser`. Every French word and
