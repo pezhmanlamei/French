@@ -8,9 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_skill_zip_matches_source():
-    src = (ROOT / "skills/french-teacher-fa/SKILL.md").read_bytes()
+    # Git on Windows may check the source out with CRLF line endings; compare the text.
+    src = (ROOT / "skills/french-teacher-fa/SKILL.md").read_bytes().replace(b"\r\n", b"\n")
     with zipfile.ZipFile(ROOT / "skills/french-teacher-fa-skill.zip") as z:
-        assert z.read("french-teacher-fa/SKILL.md") == src, "Rebuild the zip: cd skills && zip -r french-teacher-fa-skill.zip french-teacher-fa"
+        assert z.read("french-teacher-fa/SKILL.md").replace(b"\r\n", b"\n") == src, "Rebuild the zip: cd skills && zip -r french-teacher-fa-skill.zip french-teacher-fa"
 
 
 def test_skill_text_is_clean():
