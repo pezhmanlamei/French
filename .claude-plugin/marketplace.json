@@ -1,0 +1,11 @@
+{
+  "name": "french-teacher-fa",
+  "owner": { "name": "french-teacher-fa contributors" },
+  "plugins": [
+    {
+      "name": "french-teacher-fa",
+      "source": "./",
+      "description": "French teacher for Persian speakers: MCP server + teaching skill."
+    }
+  ]
+}

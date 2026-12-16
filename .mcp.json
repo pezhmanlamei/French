@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "french-teacher-fa": {
+      "command": "uvx",
+      "args": ["--from", "${CLAUDE_PLUGIN_ROOT}", "french-teacher-fa"]
+    }
+  }
+}
