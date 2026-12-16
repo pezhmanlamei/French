@@ -9,7 +9,8 @@ material written for this project. Open a chat and it greets you, sets today's a
 level, your weak points and its lesson library, and teaches, **in Persian**, by text and by voice.
 You need no class, no book and no files. If you do have a class, paste the day's material and that
 becomes the lesson instead. Every session it **researches on the web** (rules, usage, authentic examples,
-culture, with sources), talks with you in simple French, **speaks** new words and sentences aloud,
+culture, with sources), talks with you in simple French, uses voice where it helps (new words and
+dialogues as listen-and-repeat drills, pronunciation points, dictations),
 **listens** to you speak and points out pronunciation problems, gives exercises, corrects them, and
 keeps your vocabulary in a spaced-repetition deck. Everything is saved locally, so every lesson
 builds on your history and your recurring mistakes.

@@ -310,7 +310,7 @@ def create_server(store: Store | None = None) -> MCPServer:
 
         agenda: list[str] = []
         if due:
-            agenda.append(f"Warm-up: {min(due, 10)} flashcards (get_due_reviews / record_review), say each French answer aloud with speak().")
+            agenda.append(f"Warm-up: {min(due, 10)} flashcards (get_due_reviews / record_review), play the French of any card the learner misses with speak().")
         if weak:
             agenda.append("Mini-drill (3–4 items) on the weakest point: " + weak[0]["category"] + ".")
         cur = load_curriculum()
@@ -323,7 +323,7 @@ def create_server(store: Store | None = None) -> MCPServer:
         )
         if pending:
             plan = pending[0]
-            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan, teach it in Persian, play key words with speak().")
+            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan, teach it in Persian in writing; new words and the dialogue as a speak(repeat_after_me=True) drill, then have the learner repeat.")
             recommendation = {"type": "library_plan", "plan": summary(plan)}
         else:
             later = [p for p in plans if p["id"] not in done and _after(p["unit"], unit)]
@@ -478,21 +478,39 @@ def create_server(store: Store | None = None) -> MCPServer:
     # ------------------------------------------------------------------ voice
     @mcp.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, openWorldHint=True))
     async def speak(
-        text: Annotated[str, Field(description="What to say. Keep it short: a word, a sentence, a short dialogue line.")],
+        text: Annotated[
+            str,
+            Field(description="What to say. Keep it short: a word, a sentence, a short dialogue. With repeat_after_me, one phrase per line."),
+        ],
         lang: Annotated[Literal["fr", "fa"], Field(description="fr = French voice, fa = Persian voice")] = "fr",
         slow: Annotated[bool, Field(description="Slower speech for new words and dictation")] = False,
+        repeat_after_me: Annotated[
+            bool,
+            Field(
+                description="Listen-and-repeat drill: each line is said at normal speed, then slowly, then a pause "
+                "for the learner to say it aloud. Use it for new words, a dialogue, a pronunciation point."
+            ),
+        ] = False,
         male_voice: bool = False,
     ) -> dict[str, Any]:
         """Say something aloud on the learner's computer with a natural neural voice (French or Persian).
-        Use it for every new word, model sentences, dictations (listening exercises) and dialogues.
-        Returns the path of the mp3 too (the learner can replay it)."""
+        Use voice where it helps pronunciation and listening, not for whole explanations: new words and
+        model sentences (repeat_after_me=True, then ask the learner to repeat), a dialogue, a tricky sound
+        (liaison, nasal vowels, u/ou, silent letters), dictations. Returns the mp3 path (replayable)."""
         voice = speech.ALT_VOICES[lang] if male_voice else None
         try:
-            path = await speech.synthesize(text, lang=lang, slow=slow, voice=voice)
+            if repeat_after_me:
+                path, lines = await speech.repeat_after_me(text, lang=lang, voice=voice)
+            else:
+                path, lines = await speech.synthesize(text, lang=lang, slow=slow, voice=voice), None
         except Exception as exc:  # network problems, voice service changes…
             return {"spoken": False, "error": f"Text-to-speech failed: {exc}. Give the IPA and a Persian-script reading instead."}
         played = speech.play_file(path) if speech.autoplay_enabled() else False
-        return {"spoken": played, "audio_file": str(path), "text": text, "lang": lang}
+        result: dict[str, Any] = {"spoken": played, "audio_file": str(path), "text": text, "lang": lang}
+        if lines:
+            result["drill_lines"] = lines
+            result["next"] = "Ask the learner to repeat each line aloud during the pauses, then check one or two with listen(expected_text=…)."
+        return result
 
     @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False))
     def listen(

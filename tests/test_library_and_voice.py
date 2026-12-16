@@ -170,3 +170,32 @@ def test_every_plan_matches_the_tool_models():
         for e in p["exercises"]:
             Exercise.model_validate(e)
         assert any(e["type"] == "dictation" and e.get("audio_text") for e in p["exercises"]), p["id"]
+
+
+async def _drill(monkeypatch, tmp_path):
+    calls = []
+
+    async def fake_synth(text, lang="fr", slow=False, voice=None):
+        calls.append((text, slow))
+        p = tmp_path / f"{len(calls)}.mp3"
+        p.write_bytes(b"\xff\xf3AUDIO")
+        return p
+
+    monkeypatch.setattr(speech, "synthesize", fake_synth)
+    monkeypatch.setattr(speech, "audio_dir", lambda: tmp_path)
+    monkeypatch.setattr(speech, "play_file", lambda p: True)
+    async with Client(create_server(Store(":memory:"))) as c:
+        r = (await c.call_tool("speak", {"text": "Bonjour.\nVous êtes Madame Martin ?", "repeat_after_me": True})).structured_content
+    assert r["drill_lines"] == ["Bonjour.", "Vous êtes Madame Martin ?"]
+    assert calls == [("Bonjour.", False), ("Bonjour.", True), ("Vous êtes Madame Martin ?", False), ("Vous êtes Madame Martin ?", True)]
+    audio = Path(r["audio_file"]).read_bytes()
+    assert audio.count(b"AUDIO") == 4 and len(audio) > 4 * 3000  # phrases plus silent pauses
+
+
+def test_repeat_after_me_drill(monkeypatch, tmp_path):
+    anyio.run(_drill, monkeypatch, tmp_path)
+
+
+def test_drill_lines_split_sentences():
+    assert speech.drill_lines("Bonjour ! Ça va ? Très bien.") == ["Bonjour !", "Ça va ?", "Très bien."]
+    assert speech.drill_lines("- je suis\n- tu es\n\n- vous êtes") == ["je suis", "tu es", "vous êtes"]

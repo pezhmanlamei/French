@@ -72,6 +72,42 @@ async def synthesize(text: str, lang: str = "fr", slow: bool = False, voice: str
     return path
 
 
+def _silence(seconds: float) -> bytes:
+    """Silent MP3 frames in the same format as the neural voices (24 kHz mono), 0.5 s per chunk."""
+    from importlib import resources
+
+    chunk = resources.files("french_teacher_fa").joinpath("silence_500ms.mp3").read_bytes()
+    return chunk * max(1, round(seconds / 0.5))
+
+
+def drill_lines(text: str) -> list[str]:
+    """One phrase per line (or per sentence when the text is a single line)."""
+    lines = [ln.strip(" -•\t") for ln in text.splitlines() if ln.strip(" -•\t")]
+    if len(lines) == 1:
+        lines = [p.strip() for p in re.split(r"(?<=[.!?])\s+", lines[0]) if p.strip()]
+    return lines
+
+
+async def repeat_after_me(text: str, lang: str = "fr", voice: str | None = None) -> tuple[Path, list[str]]:
+    """The class's listen-and-repeat drill: each phrase at normal speed, then slowly, then a pause
+    long enough for the learner to say it aloud. Returns one MP3 for the whole drill."""
+    lines = drill_lines(text)
+    key = hashlib.sha1(f"drill|{voice or VOICES[lang]}|{'|'.join(lines)}".encode()).hexdigest()[:16]
+    path = audio_dir() / f"{lang}-drill-{key}.mp3"
+    if path.exists() and path.stat().st_size > 0:
+        return path, lines
+    out = bytearray()
+    for line in lines:
+        normal = await synthesize(line, lang=lang, voice=voice)
+        slow = await synthesize(line, lang=lang, slow=True, voice=voice)
+        out += normal.read_bytes() + _silence(0.5) + slow.read_bytes()
+        out += _silence(2.0 + 0.3 * len(line.split()))  # time to repeat
+    tmp = path.with_suffix(".part")
+    tmp.write_bytes(bytes(out))
+    tmp.replace(path)
+    return path, lines
+
+
 # ------------------------------------------------------------------ listening
 _WORD = re.compile(r"[a-zàâäçéèêëîïôöùûüÿœæ]+(?:['’-][a-zàâäçéèêëîïôöùûüÿœæ]+)*", re.I)
 
