@@ -1,0 +1,273 @@
+{
+  "id": "a2-1_u06_03_pronom_en_il_faut",
+  "stage": "A2.1",
+  "unit": "6",
+  "order": 3,
+  "class_session": 18,
+  "level": "A1",
+  "title": "Le pronom en, il faut, et révision des unités 5 et 6",
+  "objectives_fa": [
+    "ضمیر en برای جایگزینی مقدار",
+    "توصیه کردن با il faut + مصدر و امر",
+    "مرور partitif، avoir mal، passé composé"
+  ],
+  "grammar_points": [
+    "en = de + nom (quantité)",
+    "en + nombre : J'en ai deux.",
+    "il faut / il ne faut pas + infinitif",
+    "conseils : impératif",
+    "révision unités 5–6"
+  ],
+  "explanation_fa": "### ضمیر en\n**en** جای اسمی را می‌گیرد که با **du / de la / des / de** یا یک **عدد / مقدار** آمده است. قبل از فعل قرار می‌گیرد:\n- **Tu bois du café ? — Oui, j'en bois.** (بله، می‌نوشم [از آن])\n- **Vous avez des enfants ? — Oui, j'en ai deux.** (دو تا دارم) — عدد یا مقدار در آخر می‌ماند.\n- **Il y a du pain ? — Non, il n'y en a pas.**\n- **Tu veux un peu de gâteau ? — Oui, j'en veux un peu.**\n\nمنفی: **Je n'en mange pas.** (ne + en + فعل + pas)\nدر فارسی ما اغلب اسم را حذف می‌کنیم («دو تا دارم»)، ولی فرانسه جای خالی را با en پر می‌کند. بدون en جمله ناقص است.\n\n### il faut: باید\n**il faut** + مصدر = «باید» (کلی، برای همه): **Il faut boire beaucoup d'eau.** — باید زیاد آب نوشید.\n**Il ne faut pas fumer.** — نباید سیگار کشید.\nفعل falloir فقط با il صرف می‌شود.\n\n### توصیه با امر\n**Reposez-vous ! Mangez des fruits ! Ne travaillez pas trop !**\n\n### مرور سریع\n- partitif: du / de la / des → منفی pas de\n- avoir mal au / à la / aux\n- passé composé: j'ai mangé، j'ai bu، j'ai pris، j'ai fait",
+  "examples": [
+    {
+      "fr": "— Tu manges de la viande ? — Non, je n'en mange pas.",
+      "fa": "— گوشت می‌خوری؟ — نه، نمی‌خورم."
+    },
+    {
+      "fr": "— Combien de frères as-tu ? — J'en ai trois.",
+      "fa": "— چند برادر داری؟ — سه تا."
+    },
+    {
+      "fr": "Pour être en forme, il faut dormir huit heures.",
+      "fa": "برای سرحال بودن باید هشت ساعت خوابید."
+    },
+    {
+      "fr": "Il ne faut pas manger trop de sucre.",
+      "fa": "نباید زیادی شکر خورد."
+    }
+  ],
+  "pitfalls_fa": [
+    "«J'ai deux» به تنهایی ناقص است؛ J'en ai deux.",
+    "en قبل از فعل می‌آید: J'en bois (نه «Je bois en»).",
+    "در passé composé، en قبل از avoir: J'en ai mangé.",
+    "il faut همیشه با il؛ «je faut» وجود ندارد.",
+    "il ne faut pas یعنی «نباید» (ممنوع)، نه «لازم نیست»."
+  ],
+  "culture_fa": "فرانسوی‌ها برای سلامت معمولاً از عبارت‌هایی مثل «Il faut bouger !» (باید تحرک داشت) و «Il faut manger équilibré» (باید متعادل خورد) استفاده می‌کنند؛ این شعارها در تبلیغات تلویزیونی غذا هم زیر تصویر نوشته می‌شوند (mangerbouger.fr).",
+  "conversation_fr": [
+    "Vous avez des frères et sœurs ? Combien ?",
+    "Qu'est-ce qu'il faut faire pour apprendre une langue ?",
+    "Donnez trois conseils pour être en forme."
+  ],
+  "speaking_practice": [
+    "Oui, j'en ai deux.",
+    "Non, je n'en bois pas.",
+    "Il faut boire beaucoup d'eau.",
+    "Il ne faut pas fumer."
+  ],
+  "vocabulary": [
+    {
+      "french": "en",
+      "persian": "از آن (ضمیر مقدار)",
+      "ipa": "/ɑ̃/",
+      "part_of_speech": "pronom"
+    },
+    {
+      "french": "il faut",
+      "persian": "باید (کلی)",
+      "ipa": "/il fo/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "il ne faut pas",
+      "persian": "نباید",
+      "ipa": "/il nə fo pa/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "combien de",
+      "persian": "چند، چقدر",
+      "ipa": "/kɔ̃.bjɛ̃ də/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "le conseil",
+      "persian": "توصیه",
+      "ipa": "/kɔ̃.sɛj/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "se reposer",
+      "persian": "استراحت کردن",
+      "ipa": "/sə ʁə.po.ze/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "dormir",
+      "persian": "خوابیدن",
+      "ipa": "/dɔʁ.miʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "fumer",
+      "persian": "سیگار کشیدن",
+      "ipa": "/fy.me/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "être en forme",
+      "persian": "سرحال بودن",
+      "ipa": "/ɛtʁ ɑ̃ fɔʁm/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "bouger",
+      "persian": "تحرک داشتن، تکان خوردن",
+      "ipa": "/bu.ʒe/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "équilibré(e)",
+      "persian": "متعادل",
+      "ipa": "/e.ki.li.bʁe/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "le gâteau",
+      "persian": "کیک",
+      "ipa": "/ɡɑ.to/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la santé",
+      "persian": "سلامتی",
+      "ipa": "/sɑ̃.te/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "با en جواب دهید.",
+      "prompt": "Tu bois du thé ? — Oui, ___",
+      "answers": [
+        "j'en bois",
+        "j'en bois."
+      ],
+      "explanation_fa": "du thé → en، قبل از فعل."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "با en جواب دهید.",
+      "prompt": "Vous avez des enfants ? — Oui, ___ (2)",
+      "answers": [
+        "j'en ai deux",
+        "nous en avons deux",
+        "j'en ai deux."
+      ],
+      "explanation_fa": "عدد در آخر جمله می‌ماند.",
+      "open_ended": true
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "با en جواب منفی دهید.",
+      "prompt": "Il y a du lait ? — Non, ___",
+      "answers": [
+        "il n'y en a pas",
+        "il n'y en a pas."
+      ],
+      "explanation_fa": "ne + y + en + a + pas."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "جای درست en؟",
+      "prompt": "Des pommes ? J'___ ai acheté un kilo.",
+      "answers": [
+        "en"
+      ],
+      "explanation_fa": "در passé composé en قبل از avoir.",
+      "options": [
+        "en",
+        "y",
+        "le"
+      ]
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "باید ورزش کرد.",
+      "answers": [
+        "Il faut faire du sport"
+      ],
+      "explanation_fa": "il faut + مصدر."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "نباید زیادی قهوه نوشید.",
+      "answers": [
+        "Il ne faut pas boire trop de café"
+      ],
+      "explanation_fa": "il ne faut pas + مصدر ؛ trop de."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "مرور: کامل کنید.",
+      "prompt": "Hier, j'___ (avoir) mal ___ tête.",
+      "answers": [
+        "ai eu, à la",
+        "ai eu / à la",
+        "ai eu à la"
+      ],
+      "explanation_fa": "passé composé avoir → ai eu ؛ à la tête.",
+      "open_ended": true
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "مرور: کامل کنید.",
+      "prompt": "Je ne mange pas ___ fromage.",
+      "answers": [
+        "de"
+      ],
+      "explanation_fa": "منفی → de."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Des enfants ? Oui, j'en ai deux.",
+        "Des enfants ? Oui, j'en ai 2."
+      ],
+      "explanation_fa": "j'en ai.",
+      "audio_text": "Des enfants ? Oui, j'en ai deux."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "به دوستی که خسته و مریض است ۵ توصیه بدهید (با il faut، il ne faut pas و امر).",
+      "prompt": "Donnez cinq conseils.",
+      "answers": [],
+      "explanation_fa": "Il faut dormir beaucoup. Bois du thé avec du miel ! Il ne faut pas travailler trop…",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "به این سؤال‌ها با en بلند جواب دهید: Tu as des frères ? Tu bois du café ? Tu manges des fruits ?",
+      "prompt": "Répondez avec en.",
+      "answers": [],
+      "explanation_fa": "Oui, j'en ai un. / Non, je n'en bois pas. / Oui, j'en mange beaucoup.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/grammar/en-adverbial-pronoun/",
+    "https://progress.lawlessfrench.com/my-languages/french/view/3183",
+    "https://laits.utexas.edu/tex/gr/pro7.html",
+    "https://www.mangerbouger.fr/"
+  ]
+}

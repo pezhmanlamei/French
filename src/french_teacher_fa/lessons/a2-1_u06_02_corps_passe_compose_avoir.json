@@ -1,0 +1,313 @@
+{
+  "id": "a2-1_u06_02_corps_passe_compose_avoir",
+  "stage": "A2.1",
+  "unit": "6",
+  "order": 2,
+  "class_session": 17,
+  "level": "A1",
+  "title": "Le corps, les quantités, faire et dire, et le passé composé avec avoir",
+  "objectives_fa": [
+    "نام اعضای بدن",
+    "بیان مقدار: beaucoup de، un peu de، un kilo de…",
+    "صرف faire و dire",
+    "ساختن اسم مفعول (participe passé)",
+    "زمان گذشته‌ی passé composé با avoir"
+  ],
+  "grammar_points": [
+    "expressions de quantité + de",
+    "faire, dire au présent",
+    "participe passé : -er → -é, -ir → -i, irréguliers",
+    "passé composé avec avoir",
+    "négation au passé composé"
+  ],
+  "explanation_fa": "### مقدار\nبعد از کلمه‌های مقدار فقط **de (d')** می‌آید، بدون حرف تعریف:\n**beaucoup de** (زیاد)، **un peu de** (کمی)، **assez de** (کافی)، **trop de** (زیادی)، **un kilo de**، **un litre de**، **une bouteille de**، **un verre de**، **une tranche de** (یک برش).\n**Je bois beaucoup d'eau. Un kilo de pommes, s'il vous plaît.**\n\n### faire و dire\n| faire (انجام دادن، ساختن) | dire (گفتن) |\n|---|---|\n| je fais | je dis |\n| tu fais | tu dis |\n| il fait | il dit |\n| nous faisons («فُزُن») | nous disons |\n| vous **faites** | vous **dites** |\n| ils **font** | ils disent |\n\n### passé composé: گذشته‌ی تمام‌شده\nساختار: **avoir (حال) + participe passé** — مثل «خورده‌ام / خوردم».\n**J'ai mangé. Tu as parlé. Il a fini. Nous avons pris le train.**\n\nساختن participe passé:\n| مصدر | اسم مفعول |\n|---|---|\n| -er: parler، manger | **-é**: parlé، mangé |\n| -ir: finir، choisir | **-i**: fini، choisi |\n| بی‌قاعده | avoir → **eu**، être → **été**، faire → **fait**، dire → **dit**، prendre → **pris**، boire → **bu**، voir → **vu**، lire → **lu**، écrire → **écrit**، mettre → **mis** |\n\nمنفی: **ne + avoir + pas + participe**: **Je n'ai pas mangé.**\nنشانه‌های زمان گذشته: **hier** (دیروز)، **hier soir**، **la semaine dernière** (هفته‌ی پیش)، **il y a deux jours** (دو روز پیش).\n\n### بدن\nla tête، les yeux (un œil)، le nez، la bouche، l'oreille، le cou، le bras، la main، la jambe، le pied، le genou.",
+  "examples": [
+    {
+      "fr": "Hier, j'ai mangé trop de chocolat et j'ai eu mal au ventre.",
+      "fa": "دیروز زیادی شکلات خوردم و دلم درد گرفت."
+    },
+    {
+      "fr": "Qu'est-ce que tu as fait le week-end dernier ?",
+      "fa": "آخر هفته‌ی گذشته چه کار کردی؟"
+    },
+    {
+      "fr": "Le médecin a dit : « Buvez beaucoup d'eau. »",
+      "fa": "دکتر گفت: «زیاد آب بنوشید.»"
+    },
+    {
+      "fr": "Je n'ai pas fini mes exercices.",
+      "fa": "تمرین‌هایم را تمام نکرده‌ام."
+    }
+  ],
+  "pitfalls_fa": [
+    "«beaucoup du pain» غلط است؛ beaucoup de pain.",
+    "vous faites و vous dites (نه «vous faisez» یا «vous disez»).",
+    "در منفی passé composé، ne…pas دور avoir می‌آید: Je n'ai pas vu (نه «Je n'ai vu pas»).",
+    "participe passé فعل‌های -er با é تمام می‌شود و مثل مصدر خوانده می‌شود (parler / parlé)؛ در نوشتن دقت کنید.",
+    "les yeux (چشم‌ها) جمع بی‌قاعده‌ی un œil است."
+  ],
+  "culture_fa": "در بازارهای فرانسه (le marché) میوه و سبزی را با کیلو یا «la pièce» (دانه‌ای) می‌خرند و معمولاً می‌گویند: «Un kilo de tomates, s'il vous plaît» یا «Une barquette de fraises». شعار رسمی سلامت در فرانسه «Mangez au moins cinq fruits et légumes par jour» است.",
+  "conversation_fr": [
+    "Qu'est-ce que vous avez fait hier soir ?",
+    "Qu'est-ce que vous avez mangé ce matin ?",
+    "Vous buvez assez d'eau ?"
+  ],
+  "speaking_practice": [
+    "Hier, j'ai mangé au restaurant.",
+    "Je n'ai pas fini.",
+    "Vous faites du sport ?",
+    "Un kilo de pommes, s'il vous plaît."
+  ],
+  "vocabulary": [
+    {
+      "french": "le corps",
+      "persian": "بدن",
+      "ipa": "/kɔʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "les yeux / un œil",
+      "persian": "چشم‌ها / یک چشم",
+      "ipa": "/jø/ /œj/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le nez",
+      "persian": "بینی",
+      "ipa": "/ne/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la bouche",
+      "persian": "دهان",
+      "ipa": "/buʃ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "l'oreille",
+      "persian": "گوش",
+      "ipa": "/ɔ.ʁɛj/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le bras",
+      "persian": "بازو",
+      "ipa": "/bʁa/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la main",
+      "persian": "دست",
+      "ipa": "/mɛ̃/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la jambe",
+      "persian": "پا (ساق)",
+      "ipa": "/ʒɑ̃b/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le pied",
+      "persian": "پا (کف پا)",
+      "ipa": "/pje/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "beaucoup de",
+      "persian": "مقدار زیادی",
+      "ipa": "/bo.ku də/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "un peu de",
+      "persian": "کمی",
+      "ipa": "/œ̃ pø də/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "trop de",
+      "persian": "بیش از حد",
+      "ipa": "/tʁo də/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "un kilo de",
+      "persian": "یک کیلو",
+      "ipa": "/ki.lo/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "une bouteille de",
+      "persian": "یک بطری",
+      "ipa": "/bu.tɛj/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "faire",
+      "persian": "انجام دادن، ساختن",
+      "ipa": "/fɛʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "dire",
+      "persian": "گفتن",
+      "ipa": "/diʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "hier",
+      "persian": "دیروز",
+      "ipa": "/jɛʁ/",
+      "part_of_speech": "adverbe"
+    },
+    {
+      "french": "dernier / dernière",
+      "persian": "گذشته، آخر",
+      "ipa": "/dɛʁ.nje/ /dɛʁ.njɛʁ/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "il y a + durée",
+      "persian": "… پیش",
+      "ipa": "/il ja/",
+      "part_of_speech": "expression",
+      "example_fr": "Il y a deux jours.",
+      "example_fa": "دو روز پیش."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "کامل کنید.",
+      "prompt": "Je voudrais un kilo ___ tomates et une bouteille ___ eau.",
+      "answers": [
+        "de, d'",
+        "de / d'",
+        "de d'"
+      ],
+      "explanation_fa": "بعد از مقدار فقط de / d'.",
+      "open_ended": true
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل faire را صرف کنید.",
+      "prompt": "Qu'est-ce que vous ___ ce soir ?",
+      "answers": [
+        "faites"
+      ],
+      "explanation_fa": "vous faites."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل dire را صرف کنید.",
+      "prompt": "Qu'est-ce qu'ils ___ ?",
+      "answers": [
+        "disent"
+      ],
+      "explanation_fa": "ils disent."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "اسم مفعول را بنویسید.",
+      "prompt": "prendre → ___",
+      "answers": [
+        "pris"
+      ],
+      "explanation_fa": "prendre → pris."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "اسم مفعول را بنویسید.",
+      "prompt": "boire → ___",
+      "answers": [
+        "bu"
+      ],
+      "explanation_fa": "boire → bu."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "به passé composé ببرید.",
+      "prompt": "Hier, nous ___ (regarder) un film.",
+      "answers": [
+        "avons regardé"
+      ],
+      "explanation_fa": "nous avons + regardé."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "به passé composé ببرید.",
+      "prompt": "Tu ___ (faire) tes devoirs ?",
+      "answers": [
+        "as fait"
+      ],
+      "explanation_fa": "tu as + fait."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "منفی کنید.",
+      "prompt": "J'ai mangé de la viande. → ___",
+      "answers": [
+        "Je n'ai pas mangé de viande.",
+        "Je n'ai pas mangé de viande"
+      ],
+      "explanation_fa": "ne…pas دور avoir ؛ de la → de."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "دیروز دستم درد گرفت.",
+      "answers": [
+        "Hier, j'ai eu mal à la main",
+        "Hier j'ai eu mal à la main",
+        "J'ai eu mal à la main hier"
+      ],
+      "explanation_fa": "avoir → eu ؛ à la main."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Hier soir, j'ai mangé une pizza et j'ai bu beaucoup d'eau."
+      ],
+      "explanation_fa": "mangé با é ؛ bu ؛ beaucoup d'eau.",
+      "audio_text": "Hier soir, j'ai mangé une pizza et j'ai bu beaucoup d'eau."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "روز گذشته‌تان را در ۵ جمله با passé composé بنویسید.",
+      "prompt": "Racontez votre journée d'hier.",
+      "answers": [],
+      "explanation_fa": "Hier, j'ai travaillé jusqu'à 17 heures. Après, j'ai fait du sport…",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://laits.utexas.edu/tex/gr/tap2.html",
+    "https://pressbooks.pub/introductiontofrench1/chapter/past-tense-with-avoir",
+    "https://www.busuu.com/en/french/passe-compose",
+    "https://human.libretexts.org/Bookshelves/Languages/French/French_OER_1_(Carrasco_Zahedi_and_Parrish)/03%3A_Unite_3_-_La_famille/3.03%3A_Le_corps_humain"
+  ]
+}

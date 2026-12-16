@@ -1,0 +1,320 @@
+{
+  "id": "a1-2_u05_01_restaurant_repas",
+  "stage": "A1.2",
+  "unit": "5",
+  "order": 1,
+  "class_session": 14,
+  "level": "A1",
+  "title": "Au restaurant : les repas, commander et inviter",
+  "objectives_fa": [
+    "نام وعده‌ها و غذاهای رایج",
+    "سفارش دادن در رستوران و کافه",
+    "خواستن صورت‌حساب",
+    "دعوت کردن کسی به غذا و قبول یا رد آن"
+  ],
+  "grammar_points": [
+    "je voudrais + nom",
+    "je vais prendre… / pour moi, …",
+    "l'addition, s'il vous plaît",
+    "inviter : Je t'invite / Tu es libre ?"
+  ],
+  "explanation_fa": "### وعده‌ها\n**le petit-déjeuner** (صبحانه) — **le déjeuner** (ناهار، حدود ۱۲ تا ۱۴) — **le goûter** (عصرانه‌ی بچه‌ها) — **le dîner** (شام، معمولاً ۱۹ تا ۲۰:۳۰). فعل‌ها: **déjeuner**، **dîner**: **On dîne à vingt heures.**\n\n### ترتیب غذا در رستوران\n**l'entrée** (پیش‌غذا) → **le plat (principal)** (غذای اصلی) → **le fromage** (پنیر) → **le dessert** → **le café**.\nدام: در فرانسه **entrée** یعنی پیش‌غذا، نه غذای اصلی (در آمریکا برعکس است).\n**le menu** = منوی ثابت با قیمت مشخص (مثلاً entrée + plat)، **la carte** = فهرست کامل غذاها. **le plat du jour** = غذای روز.\n\n### سفارش دادن\n| گارسون | شما |\n|---|---|\n| **Bonjour, vous êtes combien ?** | **Nous sommes deux.** |\n| **Vous avez choisi ?** | **Oui, je voudrais / je vais prendre le poulet.** |\n| **Et comme boisson ?** | **Une carafe d'eau, s'il vous plaît.** |\n| **La cuisson ?** (برای استیک) | **À point.** (متوسط) / **Saignant.** (کم‌پخته) / **Bien cuit.** |\n| **Vous désirez un dessert ?** | **Non merci, l'addition, s'il vous plaît.** |\n\n«**Je veux**» برای سفارش کمی بی‌ادبانه است؛ **je voudrais** یا **je vais prendre** بگویید.\n\n### دعوت\n- **Tu es libre samedi soir ? Je t'invite au restaurant.** — شنبه شب آزادی؟ به رستوران دعوتت می‌کنم.\n- **Vous voulez dîner chez nous ?**\n- قبول: **Avec plaisir ! C'est gentil !** — رد: **C'est dommage, je ne suis pas libre.**",
+  "examples": [
+    {
+      "fr": "Pour moi, une salade en entrée et le poisson en plat.",
+      "fa": "برای من، یک سالاد به عنوان پیش‌غذا و ماهی به عنوان غذای اصلی."
+    },
+    {
+      "fr": "Je voudrais une carafe d'eau, s'il vous plaît.",
+      "fa": "یک پارچ آب می‌خواستم، لطفاً."
+    },
+    {
+      "fr": "L'addition, s'il vous plaît !",
+      "fa": "صورت‌حساب، لطفاً!"
+    },
+    {
+      "fr": "Je t'invite à dîner samedi. Tu es libre ?",
+      "fa": "شنبه برای شام دعوتت می‌کنم. وقت داری؟"
+    }
+  ],
+  "pitfalls_fa": [
+    "entrée = پیش‌غذا، نه غذای اصلی.",
+    "برای سفارش «Je veux» نگویید؛ Je voudrais مؤدبانه است.",
+    "گارسون را با «Garçon !» صدا نکنید؛ بگویید «S'il vous plaît !» یا «Monsieur / Madame !».",
+    "petit-déjeuner با خط تیره نوشته می‌شود.",
+    "déjeuner در فرانسه ناهار است (در کبک و بلژیک صبحانه!)."
+  ],
+  "culture_fa": "در فرانسه آب لوله‌کشی رستوران‌ها رایگان است: «une carafe d'eau» بخواهید. انعام (le pourboire) در قیمت حساب شده (service compris) و دادن کمی پول اضافه اختیاری است. گارسون صورت‌حساب را تا خودتان نخواهید نمی‌آورد؛ عجله کردن بی‌ادبی است. «Bon appétit !» قبل از غذا گفته می‌شود. غذای فرانسوی در سال ۲۰۱۰ در فهرست میراث ناملموس یونسکو ثبت شد.",
+  "conversation_fr": [
+    "Qu'est-ce que vous prenez au petit-déjeuner ?",
+    "Quel est votre plat préféré ?",
+    "Jouons : je suis le serveur. Vous avez choisi ?",
+    "Invitez-moi à dîner !"
+  ],
+  "speaking_practice": [
+    "Je voudrais le plat du jour, s'il vous plaît.",
+    "Pour moi, une salade.",
+    "L'addition, s'il vous plaît.",
+    "Avec plaisir, c'est gentil !"
+  ],
+  "vocabulary": [
+    {
+      "french": "le petit-déjeuner",
+      "persian": "صبحانه",
+      "ipa": "/pə.ti de.ʒœ.ne/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le déjeuner",
+      "persian": "ناهار",
+      "ipa": "/de.ʒœ.ne/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le dîner",
+      "persian": "شام",
+      "ipa": "/di.ne/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'entrée",
+      "persian": "پیش‌غذا",
+      "ipa": "/ɑ̃.tʁe/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le plat",
+      "persian": "غذای اصلی؛ بشقاب",
+      "ipa": "/pla/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le dessert",
+      "persian": "دسر",
+      "ipa": "/de.sɛʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la carte",
+      "persian": "منو (فهرست کامل)",
+      "ipa": "/kaʁt/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le menu",
+      "persian": "منوی ثابت با قیمت مشخص",
+      "ipa": "/mə.ny/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'addition",
+      "persian": "صورت‌حساب",
+      "ipa": "/a.di.sjɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le serveur / la serveuse",
+      "persian": "گارسون",
+      "ipa": "/sɛʁ.vœʁ/",
+      "part_of_speech": "nom",
+      "gender": "m/f"
+    },
+    {
+      "french": "la boisson",
+      "persian": "نوشیدنی",
+      "ipa": "/bwa.sɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "une carafe d'eau",
+      "persian": "پارچ آب",
+      "ipa": "/ka.ʁaf do/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le poulet",
+      "persian": "مرغ",
+      "ipa": "/pu.lɛ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le poisson",
+      "persian": "ماهی",
+      "ipa": "/pwa.sɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "m",
+      "notes": "با poison (سم) /pwa.zɔ̃/ اشتباه نشود"
+    },
+    {
+      "french": "la viande",
+      "persian": "گوشت",
+      "ipa": "/vjɑ̃d/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "les frites",
+      "persian": "سیب‌زمینی سرخ‌کرده",
+      "ipa": "/fʁit/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "inviter",
+      "persian": "دعوت کردن",
+      "ipa": "/ɛ̃.vi.te/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "Bon appétit !",
+      "persian": "نوش جان!",
+      "ipa": "/bɔ̃.n‿a.pe.ti/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "C'est gentil.",
+      "persian": "لطف داری.",
+      "ipa": "/sɛ ʒɑ̃.ti/",
+      "part_of_speech": "expression"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "instructions_fa": "در فرانسه entrée چیست؟",
+      "prompt": "l'entrée = ?",
+      "answers": [
+        "پیش‌غذا"
+      ],
+      "explanation_fa": "entrée در فرانسه پیش‌غذاست.",
+      "options": [
+        "پیش‌غذا",
+        "غذای اصلی",
+        "دسر"
+      ]
+    },
+    {
+      "type": "word_order",
+      "skill": "vocabulary",
+      "instructions_fa": "ترتیب درست غذا در رستوران فرانسوی را بنویسید.",
+      "prompt": "dessert / plat / entrée",
+      "answers": [
+        "entrée, plat, dessert",
+        "entrée plat dessert",
+        "l'entrée, le plat, le dessert"
+      ],
+      "explanation_fa": "entrée → plat → dessert."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "speaking",
+      "instructions_fa": "مؤدبانه‌ترین سفارش کدام است؟",
+      "prompt": "…",
+      "answers": [
+        "Je voudrais un café, s'il vous plaît."
+      ],
+      "explanation_fa": "je voudrais مؤدبانه است.",
+      "options": [
+        "Je veux un café.",
+        "Un café !",
+        "Je voudrais un café, s'il vous plaît."
+      ]
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "speaking",
+      "instructions_fa": "به فرانسه بگویید.",
+      "prompt": "صورت‌حساب، لطفاً.",
+      "answers": [
+        "L'addition, s'il vous plaît",
+        "L'addition s'il vous plaît"
+      ],
+      "explanation_fa": "l'addition."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "کامل کنید.",
+      "prompt": "Le matin, je prends le ___-___ à sept heures.",
+      "answers": [
+        "petit-déjeuner",
+        "petit, déjeuner"
+      ],
+      "explanation_fa": "petit-déjeuner با خط تیره.",
+      "open_ended": true
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "شنبه برای شام دعوتت می‌کنم.",
+      "answers": [
+        "Je t'invite à dîner samedi",
+        "Samedi, je t'invite à dîner",
+        "Je t'invite au dîner samedi"
+      ],
+      "explanation_fa": "inviter quelqu'un à + فعل یا اسم."
+    },
+    {
+      "type": "true_false",
+      "skill": "culture",
+      "instructions_fa": "درست یا غلط؟",
+      "prompt": "En France, l'eau du robinet (carafe d'eau) au restaurant est gratuite.",
+      "answers": [
+        "vrai"
+      ],
+      "explanation_fa": "درست است: carafe d'eau رایگان است.",
+      "options": [
+        "vrai",
+        "faux"
+      ]
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Pour moi, le poisson et une carafe d'eau, s'il vous plaît."
+      ],
+      "explanation_fa": "poisson با دو s ؛ d'eau.",
+      "audio_text": "Pour moi, le poisson et une carafe d'eau, s'il vous plaît."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "گفتگوی شما و گارسون را بنویسید (حداقل ۶ خط): ورود، سفارش پیش‌غذا و غذای اصلی، نوشیدنی، صورت‌حساب.",
+      "prompt": "Écrivez le dialogue au restaurant.",
+      "answers": [],
+      "explanation_fa": "— Bonjour, vous êtes combien ? — Nous sommes deux… — Vous avez choisi ? — Oui, pour moi…",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "بلند بگویید: صبحانه، ناهار و شام چه می‌خورید و ساعت چند.",
+      "prompt": "Parlez de vos repas.",
+      "answers": [],
+      "explanation_fa": "Au petit-déjeuner, je prends du pain et du thé à sept heures…",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lingoda.com/blog/en/how-to-order-food-in-a-french-restaurant/",
+    "https://www.berlitz.com/blog/how-to-order-food-restaurant-french",
+    "https://human.libretexts.org/Bookshelves/Languages/French/French_OER_2_(Carrasco_Zahedi_and_Parrish)/07%3A_Unite_7_-_A_table/7.05%3A_Au_restaurant"
+  ]
+}

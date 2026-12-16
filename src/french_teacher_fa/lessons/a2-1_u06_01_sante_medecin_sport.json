@@ -1,0 +1,322 @@
+{
+  "id": "a2-1_u06_01_sante_medecin_sport",
+  "stage": "A2.1",
+  "unit": "6",
+  "order": 1,
+  "class_session": 16,
+  "level": "A1",
+  "title": "La santé : chez le médecin, le sport et l'âge",
+  "objectives_fa": [
+    "گفتن حال بد و درد: j'ai mal à…",
+    "گفتگو در مطب دکتر",
+    "صحبت درباره‌ی ورزش: faire du / jouer au",
+    "مرور گفتن سن"
+  ],
+  "grammar_points": [
+    "avoir mal à la / au / à l' / aux",
+    "Qu'est-ce qui ne va pas ?",
+    "faire du sport / de la natation",
+    "jouer au football / au tennis",
+    "avoir + âge, avoir faim / soif / froid / chaud / sommeil"
+  ],
+  "explanation_fa": "### حالم خوب نیست\n- **Je suis malade.** — مریضم. **Je suis fatigué(e).** — خسته‌ام.\n- **J'ai mal à la tête.** — سرم درد می‌کند. ساختار: **avoir mal + à + حرف تعریف + عضو بدن** (با au / aux، مثل درس ۱۲):\n  - **au** dos / **au** ventre / **à la** gorge / **à l'**oreille / **aux** dents / **aux** pieds\n- **J'ai de la fièvre.** — تب دارم. **Je tousse.** — سرفه می‌کنم. **J'ai un rhume.** — سرما خورده‌ام. **J'ai la grippe.** — آنفولانزا دارم.\n\n### در مطب\nدکتر: **Qu'est-ce qui ne va pas ?** (چه مشکلی دارید؟) / **Où avez-vous mal ?** / **Depuis quand ?** (از کی؟)\nبیمار: **J'ai mal à la gorge depuis trois jours.**\nدکتر: **Je vais vous prescrire des médicaments. Prenez ce sirop trois fois par jour.** — **une ordonnance** (نسخه)، **la pharmacie**.\n\n### حالت‌های بدن با avoir\nفارسی «گرسنه‌ام» با «بودن» است ولی فرانسه با avoir: **J'ai faim** (گرسنه‌ام)، **J'ai soif** (تشنه‌ام)، **J'ai froid / chaud** (سردم / گرمم)، **J'ai sommeil** (خوابم می‌آید)، **J'ai 30 ans**.\n\n### ورزش\n- **faire de** + ورزش: **faire du** vélo / **du** ski / **de la** natation / **de l'**athlétisme / **du** yoga\n- **jouer à** + بازی‌ها و ورزش‌های توپی: **jouer au** football / **au** tennis / **aux** cartes\n- منفی: **Je ne fais pas de sport.**",
+  "examples": [
+    {
+      "fr": "— Qu'est-ce qui ne va pas ? — J'ai mal à la gorge et j'ai de la fièvre.",
+      "fa": "— چه مشکلی دارید؟ — گلویم درد می‌کند و تب دارم."
+    },
+    {
+      "fr": "J'ai mal au dos depuis une semaine.",
+      "fa": "یک هفته است کمرم درد می‌کند."
+    },
+    {
+      "fr": "Je fais du vélo le week-end et je joue au tennis le mercredi.",
+      "fa": "آخر هفته‌ها دوچرخه‌سواری می‌کنم و چهارشنبه‌ها تنیس بازی می‌کنم."
+    },
+    {
+      "fr": "J'ai faim ! On mange ?",
+      "fa": "گرسنه‌ام! غذا بخوریم؟"
+    }
+  ],
+  "pitfalls_fa": [
+    "«Je suis faim» غلط است؛ J'ai faim. همین‌طور J'ai froid (نه Je suis froid که معنی دیگری دارد).",
+    "«J'ai mal à le dos» غلط است؛ au dos.",
+    "برای ورزش‌های توپی jouer au، برای بقیه faire du: faire du football هم در گفتار شنیده می‌شود، ولی jouer au football رایج‌تر است.",
+    "malade صفت است (مریض)؛ la maladie اسم است (بیماری).",
+    "depuis + مدت با زمان حال: J'ai mal depuis deux jours (نه «J'ai eu mal»)."
+  ],
+  "culture_fa": "در فرانسه هر کس یک «médecin traitant» (پزشک خانواده) انتخاب می‌کند و بیمه (la Sécurité sociale) با کارت Vitale هزینه‌ها را برمی‌گرداند. داروخانه‌ها با صلیب سبز نورانی مشخص‌اند و داروساز (le pharmacien) برای مشکلات ساده راهنمایی می‌کند. شماره‌ی اورژانس پزشکی ۱۵ (le SAMU) و شماره‌ی اروپایی ۱۱۲ است.",
+  "conversation_fr": [
+    "Vous faites du sport ? Lequel ? Combien de fois par semaine ?",
+    "Qu'est-ce que vous faites quand vous avez un rhume ?",
+    "Jouons : je suis le médecin. Qu'est-ce qui ne va pas ?"
+  ],
+  "speaking_practice": [
+    "J'ai mal à la tête.",
+    "J'ai de la fièvre depuis hier.",
+    "Je fais de la natation.",
+    "Je joue au football."
+  ],
+  "vocabulary": [
+    {
+      "french": "malade",
+      "persian": "مریض",
+      "ipa": "/ma.lad/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "fatigué(e)",
+      "persian": "خسته",
+      "ipa": "/fa.ti.ɡe/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "avoir mal à",
+      "persian": "درد داشتن در",
+      "ipa": "/a.vwaʁ mal a/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "la tête",
+      "persian": "سر",
+      "ipa": "/tɛt/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la gorge",
+      "persian": "گلو",
+      "ipa": "/ɡɔʁʒ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le ventre",
+      "persian": "شکم",
+      "ipa": "/vɑ̃tʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le dos",
+      "persian": "پشت، کمر",
+      "ipa": "/do/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "les dents",
+      "persian": "دندان‌ها",
+      "ipa": "/dɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la fièvre",
+      "persian": "تب",
+      "ipa": "/fjɛvʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le rhume",
+      "persian": "سرماخوردگی",
+      "ipa": "/ʁym/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la grippe",
+      "persian": "آنفولانزا",
+      "ipa": "/ɡʁip/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "tousser",
+      "persian": "سرفه کردن",
+      "ipa": "/tu.se/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "le médicament",
+      "persian": "دارو",
+      "ipa": "/me.di.ka.mɑ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'ordonnance",
+      "persian": "نسخه",
+      "ipa": "/ɔʁ.dɔ.nɑ̃s/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la pharmacie",
+      "persian": "داروخانه",
+      "ipa": "/faʁ.ma.si/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "depuis",
+      "persian": "از (زمانی)؛ به مدت",
+      "ipa": "/də.pɥi/",
+      "part_of_speech": "préposition"
+    },
+    {
+      "french": "avoir faim / soif",
+      "persian": "گرسنه / تشنه بودن",
+      "ipa": "/fɛ̃/ /swaf/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "la natation",
+      "persian": "شنا (ورزش)",
+      "ipa": "/na.ta.sjɔ̃/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le vélo",
+      "persian": "دوچرخه",
+      "ipa": "/ve.lo/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "jouer",
+      "persian": "بازی کردن",
+      "ipa": "/ʒwe/",
+      "part_of_speech": "verbe"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با au، à la، à l' یا aux کامل کنید.",
+      "prompt": "J'ai mal ___ ventre.",
+      "answers": [
+        "au"
+      ],
+      "explanation_fa": "ventre مذکر → au."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با au، à la، à l' یا aux کامل کنید.",
+      "prompt": "Elle a mal ___ dents.",
+      "answers": [
+        "aux"
+      ],
+      "explanation_fa": "dents جمع → aux."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با au، à la، à l' یا aux کامل کنید.",
+      "prompt": "Tu as mal ___ oreille ?",
+      "answers": [
+        "à l'"
+      ],
+      "explanation_fa": "oreille با حرف صدادار → à l'."
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "grammar",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "تشنه‌ام و سردم است.",
+      "answers": [
+        "J'ai soif et j'ai froid",
+        "J'ai soif et froid"
+      ],
+      "explanation_fa": "با avoir: avoir soif، avoir froid."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "گزینه‌ی درست؟",
+      "prompt": "Le samedi, je ___ tennis.",
+      "answers": [
+        "joue au"
+      ],
+      "explanation_fa": "ورزش توپی: jouer au.",
+      "options": [
+        "fais du",
+        "joue au",
+        "joue le"
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با du، de la یا de l' کامل کنید.",
+      "prompt": "Ma sœur fait ___ natation.",
+      "answers": [
+        "de la"
+      ],
+      "explanation_fa": "natation مؤنث → de la."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "speaking",
+      "instructions_fa": "دکتر می‌پرسد چه مشکلی دارید. کدام جمله‌ی دکتر است؟",
+      "prompt": "…",
+      "answers": [
+        "Qu'est-ce qui ne va pas ?"
+      ],
+      "explanation_fa": "سؤال استاندارد پزشک.",
+      "options": [
+        "Qu'est-ce qui ne va pas ?",
+        "Vous avez choisi ?",
+        "Ne quittez pas."
+      ]
+    },
+    {
+      "type": "translation_fa_to_fr",
+      "skill": "writing",
+      "instructions_fa": "به فرانسه ترجمه کنید.",
+      "prompt": "سه روز است که گلویم درد می‌کند.",
+      "answers": [
+        "J'ai mal à la gorge depuis trois jours"
+      ],
+      "explanation_fa": "depuis + مدت با زمان حال."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "J'ai mal à la tête et j'ai de la fièvre."
+      ],
+      "explanation_fa": "tête با ê ؛ fièvre با è.",
+      "audio_text": "J'ai mal à la tête et j'ai de la fièvre."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "گفتگوی شما با دکتر را بنویسید: کجایتان درد می‌کند، از کی، و دکتر چه توصیه‌ای می‌کند.",
+      "prompt": "Écrivez le dialogue chez le médecin.",
+      "answers": [],
+      "explanation_fa": "— Bonjour docteur. — Bonjour, qu'est-ce qui ne va pas ? — J'ai mal…",
+      "open_ended": true
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "بلند بگویید چه ورزشی می‌کنید یا نمی‌کنید و چند بار در هفته.",
+      "prompt": "Parlez de vos sports.",
+      "answers": [],
+      "explanation_fa": "Je fais du yoga deux fois par semaine. Je ne joue pas au football.",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://www.lawlessfrench.com/vocabulary/doctors-office/",
+    "https://www.lingoda.com/blog/en/going-to-the-doctor-in-france-with-useful-vocabulary/",
+    "https://en.wikibooks.org/wiki/French/Lessons/Health"
+  ]
+}

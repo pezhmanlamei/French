@@ -1,0 +1,330 @@
+{
+  "id": "a1-2_u05_02_partitif_manger_boire",
+  "stage": "A1.2",
+  "unit": "5",
+  "order": 2,
+  "class_session": 15,
+  "level": "A1",
+  "title": "Du, de la, pas de… : partitif, quel, lui/elle, manger, boire, venir",
+  "objectives_fa": [
+    "حرف تعریف بخشی (partitif): du، de la، de l'، des",
+    "منفی مقدار: pas de / pas d'",
+    "صفت پرسشی quel، quelle، quels، quelles",
+    "ضمیرهای تأکیدی lui، elle، nous، eux",
+    "صرف manger، boire، venir",
+    "on به معنای «ما»"
+  ],
+  "grammar_points": [
+    "articles partitifs",
+    "négation : pas de",
+    "quel / quelle / quels / quelles",
+    "pronoms toniques : moi, toi, lui, elle, nous, vous, eux, elles",
+    "manger, boire, venir",
+    "on = nous"
+  ],
+  "explanation_fa": "### partitif: مقداری از چیزی\nبرای چیزهایی که شمردنی نیستند یا «مقداری» از آن را می‌گوییم:\n- **du** + مذکر: **du pain** (مقداری نان)\n- **de la** + مؤنث: **de la viande**\n- **de l'** + حرف صدادار: **de l'eau**\n- **des** + جمع: **des pâtes**\nفارسی این را ترجمه نمی‌کند («نان می‌خورم»)، ولی فرانسه **حتماً** حرف تعریف می‌خواهد: **Je mange du pain.**\n\nمقایسه: **J'aime le fromage** (کلاً پنیر را دوست دارم: le) / **Je mange du fromage** (مقداری پنیر می‌خورم: du).\n\n### منفی: pas de\nدر جمله‌ی منفی، du / de la / de l' / des / un / une همه **de (d')** می‌شوند:\n**Je bois du café → Je ne bois pas de café.** / **Il y a des œufs → Il n'y a pas d'œufs.**\n(ولی بعد از aimer / préférer حرف تعریف معین می‌ماند: Je n'aime pas **le** café.)\n\n### quel\n«کدام / چه» با اسم هماهنگ می‌شود: **quel** plat ? **quelle** boisson ? **quels** desserts ? **quelles** salades ? — همه یک تلفظ دارند: «کِل».\n\n### ضمیرهای تأکیدی کامل\nmoi، toi، **lui** (او مرد)، **elle**، **nous**، **vous**، **eux** (آن‌ها، مذکر)، **elles**. بعد از حرف اضافه: **avec lui، chez elle، pour eux**. و برای تأکید: **Lui, il adore le thé.**\n\n### فعل‌ها\n| manger | boire | venir |\n|---|---|---|\n| je mange | je bois | je viens |\n| tu manges | tu bois | tu viens |\n| il mange | il boit | il vient |\n| nous mang**e**ons | nous buvons | nous venons |\n| vous mangez | vous buvez | vous venez |\n| ils mangent | ils boivent | ils viennent |\n\nnous mang**e**ons: e برای اینکه g «ژ» بماند. venir de = اهل جایی بودن: **Je viens d'Iran.**\n\n### on = nous\nدر گفتار روزمره **on** به جای nous می‌آید و فعلش مثل il صرف می‌شود: **On mange à midi.** = Nous mangeons à midi.",
+  "examples": [
+    {
+      "fr": "Le matin, je bois du thé et je mange du pain avec de la confiture.",
+      "fa": "صبح‌ها چای می‌نوشم و نان با مربا می‌خورم."
+    },
+    {
+      "fr": "Je ne mange pas de viande, je suis végétarienne.",
+      "fa": "گوشت نمی‌خورم، گیاه‌خوارم."
+    },
+    {
+      "fr": "Quelle boisson est-ce que tu préfères ?",
+      "fa": "کدام نوشیدنی را ترجیح می‌دهی؟"
+    },
+    {
+      "fr": "Tu viens avec nous ? — Non, je dîne chez elle.",
+      "fa": "با ما می‌آیی؟ — نه، خانه‌ی او شام می‌خورم."
+    },
+    {
+      "fr": "On boit un café ?",
+      "fa": "یک قهوه بخوریم؟"
+    }
+  ],
+  "pitfalls_fa": [
+    "«Je mange pain» غلط است؛ Je mange du pain.",
+    "در منفی: «pas du café» غلط است؛ pas de café.",
+    "J'aime le café (نه du café) — بعد از فعل‌های سلیقه حرف تعریف معین.",
+    "nous mangeons با e.",
+    "ils boivent / ils viennent را با پایانه‌ی -ent بی‌صدا بخوانید: «بواو»، «وی‌ین».",
+    "eux (آن‌ها) را با œufs (تخم‌مرغ‌ها) اشتباه نکنید؛ تلفظ هر دو «اُ» است!"
+  ],
+  "culture_fa": "صبحانه‌ی فرانسوی معمولاً شیرین و سبک است: une tartine (نان باگت با کره و مربا)، un croissant، un café ou un chocolat chaud. فرانسوی‌ها اغلب نان را با دست کنار بشقاب می‌گذارند و با آن سس بشقاب را پاک می‌کنند (saucer). پنیر بعد از غذای اصلی و قبل از دسر خورده می‌شود.",
+  "conversation_fr": [
+    "Qu'est-ce que vous mangez le matin ? Et vous buvez quoi ?",
+    "Il y a quels plats typiques dans votre région ?",
+    "Votre meilleur ami, il aime cuisiner ? Et lui, il mange de la viande ?"
+  ],
+  "speaking_practice": [
+    "Je mange du pain et de la confiture.",
+    "Je ne bois pas de café.",
+    "Quelle boisson ?",
+    "Je viens d'Iran."
+  ],
+  "vocabulary": [
+    {
+      "french": "le pain",
+      "persian": "نان",
+      "ipa": "/pɛ̃/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le fromage",
+      "persian": "پنیر",
+      "ipa": "/fʁɔ.maʒ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "la confiture",
+      "persian": "مربا",
+      "ipa": "/kɔ̃.fi.tyʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le beurre",
+      "persian": "کره",
+      "ipa": "/bœʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "l'eau",
+      "persian": "آب",
+      "ipa": "/o/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "le lait",
+      "persian": "شیر",
+      "ipa": "/lɛ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le riz",
+      "persian": "برنج",
+      "ipa": "/ʁi/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "les pâtes",
+      "persian": "ماکارونی، پاستا",
+      "ipa": "/pɑt/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "un œuf / des œufs",
+      "persian": "تخم‌مرغ",
+      "ipa": "/œf/ /ø/",
+      "part_of_speech": "nom",
+      "gender": "m",
+      "notes": "جمع: f خوانده نمی‌شود"
+    },
+    {
+      "french": "les légumes",
+      "persian": "سبزیجات",
+      "ipa": "/le.ɡym/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "les fruits",
+      "persian": "میوه‌ها",
+      "ipa": "/fʁɥi/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "le sucre",
+      "persian": "شکر",
+      "ipa": "/sykʁ/",
+      "part_of_speech": "nom",
+      "gender": "m"
+    },
+    {
+      "french": "manger",
+      "persian": "خوردن",
+      "ipa": "/mɑ̃.ʒe/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "boire",
+      "persian": "نوشیدن",
+      "ipa": "/bwaʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "venir",
+      "persian": "آمدن",
+      "ipa": "/və.niʁ/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "végétarien(ne)",
+      "persian": "گیاه‌خوار",
+      "ipa": "/ve.ʒe.ta.ʁjɛ̃/",
+      "part_of_speech": "adjectif"
+    },
+    {
+      "french": "lui",
+      "persian": "او (مرد، تأکیدی)",
+      "ipa": "/lɥi/",
+      "part_of_speech": "pronom"
+    },
+    {
+      "french": "eux",
+      "persian": "آن‌ها (تأکیدی، مذکر)",
+      "ipa": "/ø/",
+      "part_of_speech": "pronom"
+    },
+    {
+      "french": "quel / quelle",
+      "persian": "کدام، چه",
+      "ipa": "/kɛl/",
+      "part_of_speech": "adjectif"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با du، de la، de l' یا des کامل کنید.",
+      "prompt": "Je bois ___ eau et je mange ___ riz.",
+      "answers": [
+        "de l', du",
+        "de l' / du",
+        "de l' du"
+      ],
+      "explanation_fa": "eau با حرف صدادار → de l' ؛ riz مذکر → du.",
+      "open_ended": true
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با du، de la، de l' یا des کامل کنید.",
+      "prompt": "Elle achète ___ viande et ___ légumes.",
+      "answers": [
+        "de la, des",
+        "de la / des",
+        "de la des"
+      ],
+      "explanation_fa": "viande مؤنث → de la ؛ légumes جمع → des.",
+      "open_ended": true
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "منفی کنید.",
+      "prompt": "Je mange de la viande. → ___",
+      "answers": [
+        "Je ne mange pas de viande.",
+        "Je ne mange pas de viande"
+      ],
+      "explanation_fa": "در منفی: pas de."
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "منفی کنید.",
+      "prompt": "Il y a des œufs. → ___",
+      "answers": [
+        "Il n'y a pas d'œufs.",
+        "Il n'y a pas d'œufs",
+        "Il n'y a pas d'oeufs."
+      ],
+      "explanation_fa": "pas d' قبل از حرف صدادار."
+    },
+    {
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instructions_fa": "گزینه‌ی درست؟",
+      "prompt": "J'adore ___ chocolat !",
+      "answers": [
+        "le"
+      ],
+      "explanation_fa": "بعد از adorer/aimer حرف تعریف معین.",
+      "options": [
+        "le",
+        "du",
+        "de"
+      ]
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با quel، quelle، quels یا quelles کامل کنید.",
+      "prompt": "___ desserts est-ce que vous avez ?",
+      "answers": [
+        "Quels"
+      ],
+      "explanation_fa": "desserts مذکر جمع → quels."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل boire را صرف کنید.",
+      "prompt": "Vous ___ du thé ou du café ?",
+      "answers": [
+        "buvez"
+      ],
+      "explanation_fa": "vous buvez."
+    },
+    {
+      "type": "conjugation",
+      "skill": "grammar",
+      "instructions_fa": "فعل venir را صرف کنید.",
+      "prompt": "Mes amis ___ du Canada.",
+      "answers": [
+        "viennent"
+      ],
+      "explanation_fa": "ils viennent ؛ venir de + le = du Canada."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "grammar",
+      "instructions_fa": "با ضمیر تأکیدی کامل کنید.",
+      "prompt": "Paul est là ? Je déjeune avec ___ .",
+      "answers": [
+        "lui"
+      ],
+      "explanation_fa": "او (مرد) بعد از حرف اضافه → lui."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "instructions_fa": "گوش کنید و بنویسید.",
+      "prompt": "🔊 Écoutez et écrivez.",
+      "answers": [
+        "Je ne bois pas de café, je bois du thé.",
+        "Je ne bois pas de café. Je bois du thé."
+      ],
+      "explanation_fa": "pas de / du.",
+      "audio_text": "Je ne bois pas de café, je bois du thé."
+    },
+    {
+      "type": "free_writing",
+      "skill": "writing",
+      "instructions_fa": "بنویسید که در یک روز معمولی چه می‌خورید و چه نمی‌خورید (حداقل ۵ جمله با du/de la/des و pas de).",
+      "prompt": "Écrivez votre journée alimentaire.",
+      "answers": [],
+      "explanation_fa": "Le matin, je mange du pain et du fromage. Je ne bois pas de café…",
+      "open_ended": true
+    }
+  ],
+  "references": [
+    "https://laits.utexas.edu/tex/gr/det5.html",
+    "https://progress.lawlessfrench.com/my-languages/French/view/23",
+    "https://ecampusontario.pressbooks.pub/introductiontofrench2nded/chapter/7-3-partitive-articles/",
+    "https://www.lawlessfrench.com/grammar/stressed-pronouns/"
+  ]
+}
