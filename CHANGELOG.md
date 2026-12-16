@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.9.0
+- Online connector for the Claude phone app and claude.ai: `french-teacher-fa --remote` serves the
+  teacher over Streamable HTTP behind an OAuth sign-in (Dynamic Client Registration, PKCE, a
+  password page in Persian, rotating refresh tokens stored only as hashes, redirects limited to
+  Claude, lock-out after repeated wrong passwords).
+- Free hosting recipe for Hugging Face Spaces (`deploy/huggingface-space/`, `docs/remote.md`), with
+  the learner's database copied every minute to a private Hugging Face dataset and restored when
+  the Space restarts (`pip install "french-teacher-fa[remote]"`).
+- In online mode the tools that need the learner's own computer (`speak`, `listen`, Telegram
+  export) are left out, and the teacher is told to use the app's voice mode or ask the learner to
+  say things aloud.
+
 ## 0.8.0
 - The teacher is an active, live teacher rather than a book: one small step per message (2–6 lines,
   1–3 sentences in voice mode), every turn ends with something the learner does right away (say

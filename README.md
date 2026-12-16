@@ -101,13 +101,14 @@ then in the config use the full path of the Python that has it installed, for ex
 
 or only the server: `claude mcp add french-teacher-fa -- uvx --from git+https://github.com/pezhmanlamei/French french-teacher-fa`
 
-### Claude on the web / mobile (custom connector)
+### Claude on your phone and on claude.ai (online, with a password)
 
-Custom connectors on claude.ai need a public **HTTPS** URL. Run the server in HTTP mode
-(`french-teacher-fa --http --port 8000`, endpoint `/mcp`) behind a tunnel or host of your choice and
-add that URL under Settings → Connectors → Add custom connector. The server has no login of its
-own, so anyone with the URL could read your lessons: only do this behind an authenticating proxy
-or for short sessions.
+`french-teacher-fa --remote` runs the teacher online behind an OAuth sign-in with a password you
+choose, so you can add it to your Claude account as a custom connector and use it in the **Claude
+phone app** (text and voice mode) and on claude.ai. A free, step-by-step setup on Hugging Face
+Spaces (no credit card; progress backed up to a private dataset) is in
+[docs/remote.md](docs/remote.md); the two files the Space needs are in
+[deploy/huggingface-space/](deploy/huggingface-space/).
 
 ## Optional: bring your own class
 

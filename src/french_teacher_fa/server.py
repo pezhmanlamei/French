@@ -1,7 +1,8 @@
 """MCP server: a French teacher for Persian speakers.
 
 Run with ``french-teacher-fa`` (stdio, for Claude Desktop / Claude Code) or
-``french-teacher-fa --http`` (Streamable HTTP on 127.0.0.1:8000/mcp).
+``french-teacher-fa --http`` (Streamable HTTP on 127.0.0.1:8000/mcp), or
+``french-teacher-fa --remote`` (online, with a password sign-in, for the Claude phone app: docs/remote.md).
 """
 
 from __future__ import annotations
@@ -30,6 +31,7 @@ from .teacher import (
     GUIDE_FA,
     INSTRUCTIONS,
     MISTAKE_CATEGORIES,
+    REMOTE_NOTE,
     REVIEW_SESSION,
     START_CLASS,
 )
@@ -97,12 +99,26 @@ READ = ToolAnnotations(readOnlyHint=True, openWorldHint=False)
 WRITE = ToolAnnotations(readOnlyHint=False, destructiveHint=False, idempotentHint=False, openWorldHint=False)
 
 
-def create_server(store: Store | None = None) -> MCPServer:
+# Tools that only make sense on the learner's own computer (local folders, its speakers and microphone).
+LOCAL_ONLY_TOOLS = ("import_class_export", "get_class_material", "speak", "listen")
+
+
+def create_server(
+    store: Store | None = None,
+    *,
+    remote: bool = False,
+    auth_server_provider: Any = None,
+    auth: Any = None,
+) -> MCPServer:
+    """Build the MCP server. ``remote=True`` is the online connector (phone, claude.ai): tools that
+    need the learner's own computer are left out and the teacher is told how to cope without them."""
     mcp = MCPServer(
         name="french-teacher-fa",
         title="معلم فرانسه — French teacher for Persian speakers",
-        instructions=INSTRUCTIONS,
+        instructions=INSTRUCTIONS + (REMOTE_NOTE if remote else ""),
         version=__version__,
+        auth_server_provider=auth_server_provider,
+        auth=auth,
     )
     state: dict[str, Store] = {}
 
@@ -677,6 +693,9 @@ def create_server(store: Store | None = None) -> MCPServer:
         """The textbook's unit map (default: Café Crème 1)."""
         return json.dumps(load_curriculum(), ensure_ascii=False, indent=2)
 
+    if remote:
+        for name in LOCAL_ONLY_TOOLS:
+            mcp.remove_tool(name)
     return mcp
 
 
@@ -690,14 +709,24 @@ def _after(unit: str, current: str) -> bool:
 def main() -> None:
     parser = argparse.ArgumentParser(description="French teacher for Persian speakers (MCP server).")
     parser.add_argument("--http", action="store_true", help="Serve Streamable HTTP instead of stdio.")
-    parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument(
+        "--remote",
+        action="store_true",
+        help="Serve online for the Claude apps (phone too): HTTP with a password sign-in. See docs/remote.md.",
+    )
+    parser.add_argument("--host", default=None)
+    parser.add_argument("--port", type=int, default=None)
     args = parser.parse_args()
+    if args.remote or os.environ.get("FRENCH_TEACHER_REMOTE") == "1":
+        from .remote import run_remote
+
+        run_remote(host=args.host or "0.0.0.0", port=args.port)
+        return
     server = create_server()
     if args.http:
         # Audio would play on the server, not the learner's device.
         os.environ.setdefault("FRENCH_TEACHER_AUTOPLAY", "0")
-        server.run("streamable-http", host=args.host, port=args.port)
+        server.run("streamable-http", host=args.host or "127.0.0.1", port=args.port or 8000)
     else:
         server.run()
 
