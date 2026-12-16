@@ -32,12 +32,13 @@ Teacher: نمره: ۷۵ از ۱۰۰ — آفرین! سؤال ۳: **pas de café*
 ## Quickest start: in the Claude app, phone included (no install)
 
 The teacher also comes as a **Claude skill**: the live, turn-by-turn method and the 24 A1 sessions
-in one file. It works in any chat on claude.ai and in the Claude phone app, in text and voice mode.
+plus the full plan of every session (explanation, all the words with IPA, examples, pitfalls, culture, exercises with answers). It works in any chat on claude.ai and in the Claude phone app, in text and voice mode.
 
 1. Download [french-teacher-fa-skill.zip](https://github.com/pezhmanlamei/French/raw/main/skills/french-teacher-fa-skill.zip).
 2. On claude.ai in a computer browser: **Settings → Capabilities**, turn on code execution
    ("Create and edit files") if it is off.
 3. Open **Plugins** in the sidebar (or **Customize → Skills**), **Add / +**, **Upload**, and choose the zip.
+   If you already have an older `french-teacher-fa` skill, delete it first.
 4. In the Claude app on your phone (same account), start a new chat and write or say:
    «کلاس فرانسه، جلسه ۱».
 

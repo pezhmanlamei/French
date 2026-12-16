@@ -10,15 +10,17 @@
     "انتخاب درست tu یا vous در موقعیت‌های مختلف",
     "موافقت و مخالفت با سلیقه‌ی دیگران: moi aussi / moi non plus / moi si / pas moi",
     "ضمیرهای تأکیدی moi، toi، vous",
-    "گفتگو درباره‌ی سرگرمی‌ها"
+    "گفتگو درباره‌ی سرگرمی‌ها",
+    "گفتن اندازه‌ی علاقه: beaucoup، un peu، pas du tout"
   ],
   "grammar_points": [
     "tu / vous",
     "pronoms toniques : moi, toi, vous",
     "moi aussi, moi non plus, moi si, pas moi",
-    "verbes en -er : je, tu, vous"
+    "verbes en -er : je, tu, vous",
+    "aimer beaucoup / un peu / pas du tout"
   ],
-  "explanation_fa": "### tu یا vous؟\n**tu** برای یک نفر آشنا: دوست، خانواده، هم‌کلاسی، بچه. **vous** برای یک نفر غریبه یا محترم (استاد، فروشنده، همکار تازه)، و همچنین برای **چند نفر** (چه آشنا چه غریبه). اگر مطمئن نیستید vous بگویید؛ اگر طرف بگوید **On peut se tutoyer ?** یعنی «می‌توانیم با هم تو صحبت کنیم؟».\n\n### moi، toi، vous\nاین‌ها ضمیرهای «تأکیدی»اند و تنها یا برای تأکید می‌آیند: **Moi, j'adore le jazz. Et toi ?** — «من؟ من عاشق جازم. تو چی؟». در فارسی هم می‌گوییم «من که…». je و tu همیشه کنار فعل‌اند، ولی moi و toi می‌توانند تنها بیایند.\n\n### موافقت و مخالفت\n| جمله‌ی طرف | موافقم | مخالفم |\n|---|---|---|\n| **J'aime le rock.** (مثبت) | **Moi aussi.** (من هم) | **Pas moi.** / **Moi, non.** (من نه) |\n| **Je n'aime pas le rock.** (منفی) | **Moi non plus.** (من هم نه) | **Moi si !** (ولی من دوست دارم!) |\n\nدام اصلی: بعد از جمله‌ی منفی نمی‌گوییم «moi aussi»؛ می‌گوییم **moi non plus**. و برای جواب مثبت به جمله‌ی منفی از **si** استفاده می‌کنیم، نه oui.\n\n### صرف یادآوری\n**danser**: je danse، tu danses، vous dansez — پایانه‌های e و es خوانده نمی‌شوند؛ فقط ez شنیده می‌شود.",
+  "explanation_fa": "### tu یا vous؟\n**tu** برای یک نفر آشنا: دوست، خانواده، هم‌کلاسی، بچه. **vous** برای یک نفر غریبه یا محترم (استاد، فروشنده، همکار تازه)، و همچنین برای **چند نفر** (چه آشنا چه غریبه). اگر مطمئن نیستید vous بگویید؛ اگر طرف بگوید **On peut se tutoyer ?** یعنی «می‌توانیم با هم تو صحبت کنیم؟».\n\n### moi، toi، vous\nاین‌ها ضمیرهای «تأکیدی»اند و تنها یا برای تأکید می‌آیند: **Moi, j'adore le jazz. Et toi ?** — «من؟ من عاشق جازم. تو چی؟». در فارسی هم می‌گوییم «من که…». je و tu همیشه کنار فعل‌اند، ولی moi و toi می‌توانند تنها بیایند.\n\n### موافقت و مخالفت\n| جمله‌ی طرف | موافقم | مخالفم |\n|---|---|---|\n| **J'aime le rock.** (مثبت) | **Moi aussi.** (من هم) | **Pas moi.** / **Moi, non.** (من نه) |\n| **Je n'aime pas le rock.** (منفی) | **Moi non plus.** (من هم نه) | **Moi si !** (ولی من دوست دارم!) |\n\nدام اصلی: بعد از جمله‌ی منفی نمی‌گوییم «moi aussi»؛ می‌گوییم **moi non plus**. و برای جواب مثبت به جمله‌ی منفی از **si** استفاده می‌کنیم، نه oui.\n\n### صرف یادآوری\n**danser**: je danse، tu danses، vous dansez — پایانه‌های e و es خوانده نمی‌شوند؛ فقط ez شنیده می‌شود.\n\n### چقدر دوست دارید؟\n**J'aime beaucoup le jazz.** (خیلی) — **J'aime un peu le rock.** (کمی) — **Je n'aime pas du tout le rap.** (اصلاً). beaucoup و un peu بعد از فعل می‌آیند؛ pas du tout جای pas را در جمله‌ی منفی می‌گیرد: ne + فعل + pas du tout.\nترتیب از زیاد به کم: **adorer** › **aimer beaucoup** › **aimer** › **aimer un peu** › **ne pas aimer** › **ne pas aimer du tout** › **détester**.",
   "examples": [
     {
       "fr": "— Tu aimes danser ? — Oui, j'adore ! Et toi ?",
@@ -35,6 +37,10 @@
     {
       "fr": "Madame, vous aimez la peinture ?",
       "fa": "خانم، شما نقاشی دوست دارید؟"
+    },
+    {
+      "fr": "— Vous aimez cuisiner ? — Un peu. Et vous ? — Moi, pas du tout !",
+      "fa": "— آشپزی دوست دارید؟ — کمی. شما چطور؟ — من اصلاً!"
     }
   ],
   "pitfalls_fa": [
@@ -42,20 +48,25 @@
     "در جواب مثبت به سؤال یا جمله‌ی منفی si می‌گوییم: — Tu n'aimes pas le thé ? — Si !",
     "Moi j'aime… درست است، ولی «Moi aime» غلط است: moi جای je را نمی‌گیرد.",
     "با استاد و آدم‌های تازه tu نگویید؛ بی‌ادبی حساب می‌شود.",
-    "vous جمع هم هست: با دو دوست صمیمی هم vous می‌گویید."
+    "vous جمع هم هست: با دو دوست صمیمی هم vous می‌گویید.",
+    "«Je n'aime pas du tout» درست است؛ «Je n'aime du tout pas» غلط است: du tout همیشه بعد از pas می‌آید."
   ],
   "culture_fa": "در فرانسه رفتن از vous به tu یک لحظه‌ی مهم اجتماعی است و معمولاً فرد بزرگ‌تر یا مقام بالاتر پیشنهادش را می‌دهد. بین جوان‌ها و دانشجوها از همان اول tu رایج است. در شرکت‌های جدید و استارتاپ‌ها هم tu زیاد شنیده می‌شود.",
   "conversation_fr": [
     "Vous aimez voyager ?",
     "Moi, j'adore la musique. Et vous ?",
     "Je n'aime pas le métro. Et vous ?",
-    "Vous préférez le cinéma ou le théâtre ?"
+    "Vous préférez le cinéma ou le théâtre ?",
+    "Vous aimez cuisiner ?",
+    "Qu'est-ce que vous n'aimez pas du tout ?"
   ],
   "speaking_practice": [
     "Moi aussi !",
     "Moi non plus.",
     "Moi, j'adore voyager. Et toi ?",
-    "Vous aimez la peinture ?"
+    "Vous aimez la peinture ?",
+    "Je n'aime pas du tout le rap.",
+    "On peut se tutoyer ?"
   ],
   "vocabulary": [
     {
@@ -155,6 +166,62 @@
       "persian": "عجیب",
       "ipa": "/bi.zaʁ/",
       "part_of_speech": "adjectif"
+    },
+    {
+      "french": "un peu",
+      "persian": "کمی",
+      "ipa": "/œ̃ pø/",
+      "part_of_speech": "adverbe",
+      "example_fr": "J'aime un peu le rock.",
+      "example_fa": "راک را کمی دوست دارم."
+    },
+    {
+      "french": "pas du tout",
+      "persian": "اصلاً",
+      "ipa": "/pa dy tu/",
+      "part_of_speech": "expression",
+      "example_fr": "Je n'aime pas du tout le rap.",
+      "example_fa": "رپ را اصلاً دوست ندارم."
+    },
+    {
+      "french": "cuisiner",
+      "persian": "آشپزی کردن",
+      "ipa": "/kɥi.zi.ne/",
+      "part_of_speech": "verbe"
+    },
+    {
+      "french": "la cuisine",
+      "persian": "آشپزی؛ آشپزخانه",
+      "ipa": "/kɥi.zin/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la lecture",
+      "persian": "کتاب خواندن، مطالعه",
+      "ipa": "/lɛk.tyʁ/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "la danse",
+      "persian": "رقص",
+      "ipa": "/dɑ̃s/",
+      "part_of_speech": "nom",
+      "gender": "f"
+    },
+    {
+      "french": "Et vous ?",
+      "persian": "شما چطور؟",
+      "ipa": "/e vu/",
+      "part_of_speech": "expression"
+    },
+    {
+      "french": "On peut se tutoyer ?",
+      "persian": "می‌توانیم با هم «تو» صحبت کنیم؟",
+      "ipa": "/ɔ̃ pø sə ty.twa.je/",
+      "part_of_speech": "expression",
+      "notes": "tutoyer = با tu صحبت کردن؛ vouvoyer = با vous"
     }
   ],
   "exercises": [
@@ -267,6 +334,46 @@
       "answers": [],
       "explanation_fa": "نمونه: — J'aime voyager. — Moi aussi ! — Je n'aime pas le métro. — Moi si !",
       "open_ended": true
+    },
+    {
+      "type": "transformation",
+      "skill": "grammar",
+      "instructions_fa": "جمله را برای صحبت با استادتان (vous) بازنویسی کنید.",
+      "prompt": "Tu aimes la musique ?",
+      "answers": [
+        "Vous aimez la musique ?"
+      ],
+      "explanation_fa": "vous → -ez: vous aimez."
+    },
+    {
+      "type": "word_order",
+      "skill": "grammar",
+      "instructions_fa": "کلمه‌ها را مرتب کنید.",
+      "prompt": "pas / le rap / n' / du tout / aime / je",
+      "answers": [
+        "Je n'aime pas du tout le rap.",
+        "Je n'aime pas du tout le rap"
+      ],
+      "explanation_fa": "ne + فعل + pas du tout + اسم."
+    },
+    {
+      "type": "fill_in_blank",
+      "skill": "vocabulary",
+      "instructions_fa": "با beaucoup، un peu یا pas du tout کامل کنید (طبق علامت).",
+      "prompt": "J'aime ___ le jazz. (+++)",
+      "answers": [
+        "beaucoup"
+      ],
+      "explanation_fa": "+++ = خیلی = beaucoup."
+    },
+    {
+      "type": "speaking",
+      "skill": "speaking",
+      "instructions_fa": "نقش بازی: با یک هم‌کلاسی (tu) درباره‌ی سلیقه‌ها صحبت کنید: دو چیز که دوست دارید، یک چیز که اصلاً دوست ندارید، و نظر او را بپرسید.",
+      "prompt": "Moi, j'adore… Et toi ?",
+      "answers": [],
+      "open_ended": true,
+      "explanation_fa": "از moi / toi، moi aussi / moi non plus و pas du tout استفاده کنید."
     }
   ],
   "references": [

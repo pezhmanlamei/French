@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.2
+- The skill now carries the full plan of every session (`skills/french-teacher-fa/sessions/01.md` …
+  `24.md`: Persian explanation, examples, every pitfall, culture note, the whole vocabulary with IPA,
+  conversation questions, pronunciation lines and all exercises with answers), and the teacher must
+  read it and teach all of it. Before, the skill had only a one-paragraph index per session, so
+  classes felt thin. Generated from the lesson library by `scripts/build_skill.py`; a test keeps
+  the files and the zip in sync.
+- Session 4 (tu / vous, moi aussi / moi non plus) is longer: how much you like something
+  (beaucoup, un peu, pas du tout), 8 more words (cuisiner, la lecture, On peut se tutoyer ?…),
+  4 more exercises including a role-play.
+
 ## 0.9.1
 - The skill (`skills/french-teacher-fa`) is now a complete teacher on its own: the live, turn-by-turn
   method, voice-mode guidance and a compact plan of all 24 A1 sessions, so it works in any Claude
