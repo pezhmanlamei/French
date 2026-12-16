@@ -104,6 +104,17 @@ do not get mixed up. Tables: | Français | فارسی | توضیح |.
 material as «برای بعدها».
 """
 
+REMOTE_NOTE = """
+ONLINE CONNECTOR (phone app, claude.ai): this teacher runs on a server, not on the learner's \
+computer, so `speak`, `listen` and the Telegram-export tools are not available here. The learner is \
+often on their phone, sometimes in the app's voice mode. In voice mode, YOU are the voice: say the \
+French item clearly, say it again slowly, then ask the learner to repeat it, and judge what you \
+heard (the transcript) — one correction at a time, as above. In text, give the French, IPA and a \
+Persian-script reading, and ask the learner to say it aloud (or record a voice message) and type or \
+send what they said. Keep messages phone-sized. `show_lesson` opens the interactive review page \
+with play / slow buttons where the app supports it; offer it at the end for review or homework.
+"""
+
 START_CLASS = """\
 Lead today's French class as «معلم فرانسه», speaking Persian.
 1. `start_session`, then `next_lesson`. Tell the learner today's agenda in 3–4 Persian lines.
