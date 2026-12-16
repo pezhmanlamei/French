@@ -40,7 +40,6 @@ Your data stays on your computer in `~/.french-teacher-fa/teacher.db` (SQLite). 
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/) (one command on Windows:
 `powershell -c "irm https://astral.sh/uv/install.ps1 | iex"`), or plain Python 3.10+.
 
-Replace `OWNER` below with the GitHub account that hosts this repository.
 
 ### Claude Desktop (Windows / macOS)
 
@@ -51,7 +50,7 @@ Settings → Developer → **Edit Config**, and add:
   "mcpServers": {
     "french-teacher-fa": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/OWNER/french-teacher-fa", "french-teacher-fa"]
+      "args": ["--from", "git+https://github.com/pezhmanlamei/French", "french-teacher-fa"]
     }
   }
 }
@@ -64,7 +63,7 @@ just write «درس امروز» and paste your material.
 <summary>Without uv (pip / conda)</summary>
 
 ```bash
-pip install git+https://github.com/OWNER/french-teacher-fa
+pip install git+https://github.com/pezhmanlamei/French
 ```
 
 then in the config use the full path of the Python that has it installed, for example:
@@ -80,11 +79,11 @@ then in the config use the full path of the Python that has it installed, for ex
 ### Claude Code
 
 ```bash
-/plugin marketplace add OWNER/french-teacher-fa
+/plugin marketplace add pezhmanlamei/French
 /plugin install french-teacher-fa@french-teacher-fa
 ```
 
-or only the server: `claude mcp add french-teacher-fa -- uvx --from git+https://github.com/OWNER/french-teacher-fa french-teacher-fa`
+or only the server: `claude mcp add french-teacher-fa -- uvx --from git+https://github.com/pezhmanlamei/French french-teacher-fa`
 
 ### Claude on the web / mobile (custom connector)
 

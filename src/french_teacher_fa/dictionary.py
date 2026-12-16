@@ -14,7 +14,7 @@ import urllib.request
 from typing import Any
 
 API = "https://fr.wiktionary.org/w/api.php"
-USER_AGENT = "french-teacher-fa/0.1 (MCP server; https://github.com/)"
+USER_AGENT = "french-teacher-fa/0.1 (MCP server; https://github.com/pezhmanlamei/French)"
 
 _FR_SECTION = re.compile(r"^==\s*\{\{langue\|fr\}\}\s*==\s*$", re.M)
 _NEXT_LANG = re.compile(r"^==\s*\{\{langue\|", re.M)

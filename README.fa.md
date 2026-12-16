@@ -30,7 +30,7 @@ powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 
 <div dir="rtl">
 
-۲. در Claude Desktop به Settings ← Developer ← **Edit Config** بروید و این را اضافه کنید (به جای `OWNER` نام حساب گیت‌هاب را بنویسید):
+۲. در Claude Desktop به Settings ← Developer ← **Edit Config** بروید و این را اضافه کنید:
 
 </div>
 
@@ -39,7 +39,7 @@ powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
   "mcpServers": {
     "french-teacher-fa": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/OWNER/french-teacher-fa", "french-teacher-fa"]
+      "args": ["--from", "git+https://github.com/pezhmanlamei/French", "french-teacher-fa"]
     }
   }
 }
