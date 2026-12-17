@@ -6,6 +6,74 @@
   "class_session": 18,
   "level": "A1",
   "title": "Le pronom en, il faut, et révision des unités 5 et 6",
+  "class_flow": [
+    {
+      "title": "ضمیر en",
+      "how": "grammar",
+      "teach_fa": "en جای اسمی را می گیرد که بعد از یک کلمهٔ مقدار می آید (du / de la / des، pas de، beaucoup de، un peu de، trop de، یک ظرف مثل un verre، un kilo، یا یک عدد) و قبل از فعل می نشیند. با عدد و مقدار، خود عدد یا کلمهٔ مقدار آخر جمله می ماند. اول تو جملهٔ کامل بگو، شاگرد با en کوتاهش کند.",
+      "fr": [
+        "Tu bois du thé ? — Oui, j'en bois.",
+        "Elle mange des fruits ? — Non, elle n'en mange pas.",
+        "Nous n'avons pas de vin. → Nous n'en avons pas.",
+        "Je fais beaucoup de ski. → J'en fais beaucoup.",
+        "Vous faites un peu de sport ? → Vous en faites un peu ?",
+        "Je prends un kilo de pommes. → J'en prends un kilo.",
+        "J'ai une voiture. → J'en ai une. / J'ai trois sœurs. → J'en ai trois.",
+        "Tu as combien de frères ? → Tu en as combien ?"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۶۱ تمرین های ۴ و ۵",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "دیالوگ A: در باشگاه ورزشی (ص ۶۲)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: کلاس ژیمناستیک با موسیقی دیسکو. مربی با انرژی دستور می دهد: دیروز روی پاها کار کردیم، امروز کمر را می کشیم؛ دست ها پایین، سر بالا، لبخند! شاگردها خسته اند؛ مربی می گوید «برای زیبا بودن باید رنج کشید». تو مربی باش و با فعل امری به شاگرد دستور بده.",
+      "fr": [
+        "On entend de la musique disco.",
+        "Hier, on a travaillé les jambes. Aujourd'hui, on étire le dos.",
+        "Baissez les bras ! Levez la tête ! Souriez !",
+        "Courage ! = قوی باش! ادامه بده!",
+        "Il faut souffrir pour être belle. = برای زیبا بودن باید رنج کشید."
+      ]
+    },
+    {
+      "title": "واژه های دیالوگ A",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "une salle de gymnastique = باشگاه ورزشی",
+        "entendre = شنیدن",
+        "étirer = کشش دادن",
+        "baisser / lever = پایین آوردن / بالا بردن",
+        "sourire = لبخند زدن",
+        "partout = همه جا",
+        "souffrir = رنج کشیدن"
+      ]
+    },
+    {
+      "title": "دیالوگ B: در کافهٔ مارتین (ص ۶۲)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: کمی بعد، دخترها از ورزش برگشته اند و از درد نمی توانند تکان بخورند. خانم مسن تر می گوید ورزش برای سلامتی خوب است ولی باید مواظب بود؛ و او هنوز ورزش می کند: جودو! بعد تلفنی عجیب از طرف «یک دوست» می رسد.",
+      "fr": [
+        "Ça ne va pas ? — Oh là là ! On a fait beaucoup d'exercices.",
+        "Je ne peux pas bouger ! = نمی توانم تکان بخورم!",
+        "Il faut faire attention, mais le sport, c'est bon pour la santé.",
+        "Vous avez fait du sport, madame ? — Du sport ? Mais j'en fais toujours !",
+        "Ah bon ? Quel sport ? — Du judo !",
+        "Chapeau ! = آفرین! (کلاه از سر برمی دارم!)"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۶۲ و ۶۳ تمرین های ۱ تا ۹",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "ضمیر en برای جایگزینی مقدار",
     "توصیه کردن با il faut + مصدر و امر",

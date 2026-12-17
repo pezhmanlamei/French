@@ -6,6 +6,93 @@
   "class_session": 12,
   "level": "A1",
   "title": "Aller, prendre, l'impératif et à + article",
+  "class_flow": [
+    {
+      "title": "اوقات روز",
+      "how": "vocab",
+      "teach_fa": "ساعت ها را به بخش های روز وصل کن.",
+      "fr": [
+        "le matin (از ۱ تا ۱۲) = صبح",
+        "midi (ساعت ۱۲) = ظهر",
+        "l'après-midi (از ۱۲ تا ۱۸) = بعدازظهر",
+        "le soir (از ۱۸ تا ۲۴) = عصر و شب",
+        "minuit (ساعت ۲۴) = نیمه شب"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۳۹ تمرین های ۱ تا ۳",
+      "how": "book",
+      "teach_fa": "برای تمرین بیشتر ساعت، چند ساعت تصادفی بگو تا شاگرد بنویسد.",
+      "fr": []
+    },
+    {
+      "title": "à + حرف تعریف",
+      "how": "grammar",
+      "teach_fa": "à + le می شود au و à + les می شود aux. à la و à l' تغییر نمی کنند.",
+      "fr": [
+        "Je suis au festival.",
+        "J'arrive à la gare du Nord.",
+        "Tu ne vas pas à l'hôtel / à l'université.",
+        "Rendez-vous aux arrivées de la gare."
+      ]
+    },
+    {
+      "title": "امری فعل های -er",
+      "how": "grammar",
+      "teach_fa": "سه صیغه: tu، nous، vous بدون ضمیر. در صیغهٔ tu فعل های -er حرف s نمی گیرند. منفی: ne … pas دور فعل.",
+      "fr": [
+        "Téléphone ! Téléphonons ! Téléphonez !",
+        "Ne téléphone pas ! Ne téléphonez pas !",
+        "Écoute ! Écoutons ! Écoutez ! / N'écoute pas !"
+      ]
+    },
+    {
+      "title": "صرف aller و prendre",
+      "how": "grammar",
+      "teach_fa": "هر دو بی قاعده اند و معنی های زیادی دارند.",
+      "fr": [
+        "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont; امری: Va ! Allons ! Allez !",
+        "prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent; امری: Prends ! Prenons ! Prenez !",
+        "Je vais à Paris. / Je vais bien. / Je vais au café.",
+        "Je prends le train. / Je prends la rue de Brest. / Je prends à droite. / Je prends un café crème."
+      ]
+    },
+    {
+      "title": "سؤال با où و quand",
+      "how": "grammar",
+      "teach_fa": "سه شکل برای هر سؤال.",
+      "fr": [
+        "Tu es où ? / Où est-ce que tu es ? / Où es-tu ?",
+        "Vous allez où ? / Où est-ce que vous allez ? / Où allez-vous ?",
+        "Tu arrives quand ? / Quand est-ce que tu arrives ? / Quand arrives-tu ?"
+      ]
+    },
+    {
+      "title": "فعل être: دو کاربرد",
+      "how": "grammar",
+      "teach_fa": "être + شغل یا صفت؛ être + حرف اضافه برای جا.",
+      "fr": [
+        "Je suis infirmier. Alain est seul.",
+        "Je suis à l'hôpital. Vous êtes à Paris."
+      ]
+    },
+    {
+      "title": "صفت ملکی notre, votre, leur",
+      "how": "grammar",
+      "teach_fa": "برای «ما، شما، آنها»: مفرد notre، votre، leur برای هر دو جنس؛ جمع nos، vos، leurs.",
+      "fr": [
+        "notre frère, notre sœur / nos parents",
+        "votre frère, votre sœur / vos voisines",
+        "leur frère, leur sœur / leurs parents"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۴۰ و ۴۱ تمرین های ۱ تا ۶؛ کتاب کار یونیت ۴ تمرین های ۱ تا ۱۸",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "صرف فعل‌های بی‌قاعده‌ی aller و prendre",
     "ترکیب à با حرف تعریف: au، à la، à l'، aux",

@@ -6,6 +6,78 @@
   "class_session": 6,
   "level": "A1",
   "title": "Le verbe être, les articles indéfinis et les questions d'identité",
+  "class_flow": [
+    {
+      "title": "سؤال پرسیدن دربارهٔ هویت (L'interrogation)",
+      "how": "grammar",
+      "teach_fa": "سه سؤال اصلی در دو حالت رسمی و خودمانی. تو بپرس، شاگرد جواب بدهد؛ بعد جا عوض کنید.",
+      "fr": [
+        "Vous vous appelez comment ? / Tu t'appelles comment ? — Je m'appelle …",
+        "Vous habitez où ? / Tu habites où ? — J'habite à …",
+        "Qu'est-ce que vous faites dans la vie ? / Qu'est-ce que tu fais dans la vie ? — Je suis …"
+      ]
+    },
+    {
+      "title": "صرف فعل être",
+      "how": "grammar",
+      "teach_fa": "هر شش صیغه. بعد از être یک اسم (شغل) یا یک صفت (ملیت) می آید. در شغل، حرف تعریف نمی آید: Tu es professeur.",
+      "fr": [
+        "je suis, tu es, il / elle est",
+        "nous sommes, vous êtes, ils / elles sont",
+        "Tu es professeur. / Tu es français.",
+        "Elle est étudiante. / Elle est grecque.",
+        "Ils sont cuisiniers. / Elles sont suisses."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۲۰ تمرین های ۷ تا ۹ و ص ۲۱ تمرین های ۱ تا ۶",
+      "how": "book",
+      "teach_fa": "ص ۲۱ تلفظ نام کشورها و ملیت ها هم دارد. شاگرد بفرستد؛ تصحیح کن.",
+      "fr": []
+    },
+    {
+      "title": "صرف کامل فعل های گروه اول (-er)",
+      "how": "grammar",
+      "teach_fa": "پایانه ها: -e, -es, -e, -ons, -ez, -ent. سه صیغهٔ je، tu، il و ils یکسان خوانده می شوند. در préférer، é قبل از پایانهٔ بی صدا è می شود.",
+      "fr": [
+        "habiter: j'habite, tu habites, il habite, nous habitons, vous habitez, ils habitent",
+        "préférer: je préfère, tu préfères, il préfère, nous préférons, vous préférez, ils préfèrent",
+        "aimer: j'aime … nous aimons, vous aimez, ils aiment",
+        "travailler: je travaille … nous travaillons, vous travaillez, ils travaillent"
+      ]
+    },
+    {
+      "title": "منبع صرف فعل",
+      "how": "note",
+      "teach_fa": "برای دیدن صرف هر فعل، در سایت conjugaison.com یا یک اپ صرف فعل، بخش Indicatif زمان présent را نگاه کن و همهٔ فعل های گروه اول را که تا حالا دیده ای صرف کن.",
+      "fr": []
+    },
+    {
+      "title": "تکلیف: کتاب ص ۲۲ تمرین های ۱ و ۲",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "حرف تعریف نامعین un, une, des",
+      "how": "grammar",
+      "teach_fa": "un مفرد مذکر، une مفرد مؤنث، des جمع. نامعین برای چیزی که اولین بار اسمش می آید یا مشخص نیست؛ معین (le, la, les) برای چیز مشخص یا قبلاً گفته شده، چیزهای یکتا (le soleil) و مفهوم کلی (le chien est l'ami de l'homme).",
+      "fr": [
+        "un homme, un infirmier / des hommes, des ouvriers",
+        "une femme, une infirmière / des femmes, des ouvrières",
+        "C'est un garçon. = این یک پسر است.",
+        "Il travaille dans une banque. = در یک بانک کار می کند.",
+        "C'est le livre de Nicolas. = این کتابِ نیکلا است.",
+        "Le soleil brille. = خورشید می درخشد."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۲۳ تمرین های ۳ تا ۷",
+      "how": "book",
+      "teach_fa": "ت ۵: مثل مثال با عبارت ها جمله بساز. ت ۶: برای هر تصویر بین کلمه ها ارتباط بساز. ت ۷: بین شخصیت های تمرین ۶ یک دیالوگ بنویس و بفرست.",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "صرف کامل فعل être",
     "حرف تعریف نامعین un، une، des",

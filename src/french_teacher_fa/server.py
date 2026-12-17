@@ -339,7 +339,7 @@ def create_server(
         )
         if pending:
             plan = pending[0]
-            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan and teach it as a live dialogue, one item per turn, each turn ending with a task for the learner; new words and the dialogue as a speak(repeat_after_me=True) drill, then have the learner repeat.")
+            agenda.append(f"Main lesson: plan '{plan['id']}' — call begin_lesson_plan and teach its class_flow steps in order (the real class's order: text → listen, slow, repeat after me → words → teacher's notes → the book exercises it names), as a live dialogue, one item per turn, each turn ending with a task for the learner; new words and the dialogue as a speak(repeat_after_me=True) drill, then have the learner repeat.")
             recommendation = {"type": "library_plan", "plan": summary(plan)}
         else:
             later = [p for p in plans if p["id"] not in done and _after(p["unit"], unit)]
@@ -385,9 +385,10 @@ def create_server(
 
     @mcp.tool(annotations=WRITE)
     def begin_lesson_plan(plan_id: str) -> dict[str, Any]:
-        """Start teaching a library lesson plan: returns the full plan (explanation, examples, pitfalls,
-        conversation questions) for you to teach in Persian, adds its words to the flashcard deck, and
-        creates its exercise set (learner version returned under 'exercises'; keep it until after teaching)."""
+        """Start teaching a library lesson plan: returns the full plan for you to teach in Persian. Its
+        'class_flow' is the session's real class order (texts, words, notes, book exercises): follow it
+        step by step; the explanation, examples, pitfalls and questions support those steps. It also
+        adds its words to the flashcard deck and creates its exercise set (learner version returned under 'exercises'; keep it until after teaching)."""
         plan = get_plan(plan_id)
         if plan is None:
             return {"error": f"No lesson plan '{plan_id}'. Use list_lesson_plans."}

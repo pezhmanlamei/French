@@ -6,6 +6,73 @@
   "class_session": 5,
   "level": "A1",
   "title": "Portraits : qui est-ce ? Les métiers et les lieux de travail",
+  "class_flow": [
+    {
+      "title": "متن ۱: Le champion est infirmier (ص ۱۸)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: آخر یک مسابقهٔ دو در پاریس. خبرنگار با قهرمان مرد و قهرمان زن مصاحبه می کند: اسم، علاقه به ورزش، شغل و شهر. خبرنگار باش و از شاگرد همین سؤال ها را بپرس.",
+      "fr": [
+        "Bravo, monsieur ! = آفرین آقا!",
+        "Vous vous appelez comment ? — Je m'appelle Jean Lapierre.",
+        "Vous aimez le sport ? — Oui, j'adore le sport.",
+        "Qu'est-ce que vous faites dans la vie ? — Je suis infirmier dans un hôpital à Paris.",
+        "Et vous habitez où ? — À Paris.",
+        "Vous vous appelez Dumas ? — Oui, je suis Florence Dumas. Je suis pilote."
+      ]
+    },
+    {
+      "title": "واژه های متن ۱",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "le champion = قهرمان",
+        "infirmier = پرستار (مرد)",
+        "Attention ! = مواظب باش! / توجه!",
+        "Ils arrivent. = دارند می رسند.",
+        "formidable = عالی، فوق العاده",
+        "le numéro = شماره",
+        "alors = خب، پس",
+        "Qu'est-ce que vous faites ? = چه کار می کنید؟",
+        "dans la vie = در زندگی",
+        "Qu'est-ce que vous faites dans la vie ? = شغلتان چیست؟",
+        "un hôpital = بیمارستان",
+        "Vous habitez où ? = کجا زندگی می کنید؟",
+        "pilote = خلبان"
+      ]
+    },
+    {
+      "title": "تکلیف بخش ۱: کتاب ص ۱۸ و ۱۹ تمرین های ۱ تا ۶",
+      "how": "book",
+      "teach_fa": "ص ۱۹ «اعداد و ارقام» است: گوش دادن و خواندن اعداد (ت ۳)، تکرار (ت ۴)، شنیدن و نوشتن با رقم (ت ۵) و پیدا کردن عدد جاافتاده (ت ۶). خودت عدد بگو تا شاگرد با رقم بنویسد و برعکس (فعلاً ۰ تا ۲۰ و دهگان ها).",
+      "fr": [
+        "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix",
+        "onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt"
+      ]
+    },
+    {
+      "title": "متن ۲: Deux champions، خبر روزنامهٔ ورزشی (ص ۱۹)",
+      "how": "listen_repeat",
+      "teach_fa": "خبر کوتاه یک روزنامه: سه هزار دونده از شهرهای مختلف؛ کار می کنند و دانشجو، استاد، مهندس کامپیوتر، پرستار یا تکنسین هستند. جدول نفرات اول تا سوم مرد و زن با شهر و کشور. از شاگرد بخواه در خبر خودت شهرها، کشورها و شغل ها را پیدا کند.",
+      "fr": [
+        "Ils habitent à Paris, à Rome, à Tokyo, à Londres.",
+        "Ils travaillent. Ils sont étudiants, professeurs, informaticiens.",
+        "Jean Lapierre est infirmier dans un hôpital. Il habite à Paris.",
+        "Florence Dumas travaille à Genève. Elle est pilote. Elle aime la danse."
+      ]
+    },
+    {
+      "title": "واژه های متن ۲",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "un coureur = دونده",
+        "Londres = لندن",
+        "un informaticien = کارشناس یا مهندس کامپیوتر",
+        "un technicien = تکنسین، متخصص فنی",
+        "travailler = کار کردن"
+      ]
+    }
+  ],
   "objectives_fa": [
     "معرفی دیگران: اسم، شغل، محل کار",
     "شکل مذکر و مؤنث شغل‌ها",

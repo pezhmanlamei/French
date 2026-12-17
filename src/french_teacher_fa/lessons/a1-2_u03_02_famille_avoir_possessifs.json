@@ -6,6 +6,103 @@
   "class_session": 9,
   "level": "A1",
   "title": "La famille : avoir et les adjectifs possessifs",
+  "class_flow": [
+    {
+      "title": "متن ۱: خانوادهٔ دووال (ص ۳۱ تمرین ۱)",
+      "how": "listen_repeat",
+      "teach_fa": "یک شجره نامهٔ ساده: پدربزرگ و مادربزرگ ها، زن و شوهر، پسر و دختر، یک دوست و همسایه ها که در یک خیابان زندگی می کنند. اول شاگرد کلمه هایی را که نمی شناسد پیدا کند. بعد یک شجره نامهٔ کوچک خودت بساز و بپرس «پدرِ … کیست؟».",
+      "fr": [
+        "Marcel est le mari de Sandrine. = مارسل شوهر ساندرین است.",
+        "Antonin est le fils, Mathilde est la fille.",
+        "Antonin est le frère de Mathilde. Mathilde est la sœur d'Antonin.",
+        "Robert est un ami de Marcel.",
+        "La famille Duval habite rue Victor-Hugo."
+      ]
+    },
+    {
+      "title": "واژه های خانواده",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "une famille = خانواده",
+        "les grands-parents = پدربزرگ و مادربزرگ",
+        "le couple = زوج",
+        "le mari = شوهر",
+        "la femme = زن؛ همسر",
+        "les parents = پدر و مادر",
+        "le père / la mère = پدر / مادر",
+        "les enfants = بچه ها",
+        "le fils / la fille = پسر / دختر (فرزند)",
+        "le frère / la sœur = برادر / خواهر",
+        "les relations = روابط",
+        "un ami / une amie = دوست (مرد / زن)",
+        "le / la collègue = همکار",
+        "le voisin / les voisins = همسایه / همسایه ها"
+      ]
+    },
+    {
+      "title": "نکته های واژه",
+      "how": "note",
+      "teach_fa": "la femme هم «زن» است هم «همسر»؛ l'homme «مرد» است و le mari «شوهر». la fille هم «دختر» به معنی عام است هم «دخترِ کسی»؛ le garçon «پسر» به معنی عام و le fils «پسرِ کسی». آدرس: habiter + rue + نام خیابان، بدون à.",
+      "fr": [
+        "J'habite rue Victor-Hugo."
+      ]
+    },
+    {
+      "title": "متن ۲: خانوادهٔ فرانسوی در عدد و رقم",
+      "how": "listen_repeat",
+      "teach_fa": "چند آمار دربارهٔ خانواده در فرانسه: زوج متأهل یا غیرمتأهل با بچه یا بی بچه؛ یکی از هر هشت زوج ازدواج نکرده؛ میانگین سن ازدواج حدود ۲۷ و ۲۸ سال؛ به طور متوسط دو بچه. از شاگرد بپرس در ایران چطور است.",
+      "fr": [
+        "un couple marié = زوج متأهل",
+        "avec ou sans enfants = با بچه یا بی بچه",
+        "un couple sur huit = یکی از هر هشت زوج",
+        "l'âge moyen du mariage = میانگین سن ازدواج",
+        "en moyenne = به طور متوسط",
+        "rare = کمیاب"
+      ]
+    },
+    {
+      "title": "متن ۳: Les présentations (معرفی کردن دیگران)",
+      "how": "listen_repeat",
+      "teach_fa": "معرفی کسی به یک دوست (te) یا به یک فرد رسمی (vous). جای ضمیر قبل از فعل بعداً توضیح داده می شود.",
+      "fr": [
+        "Je te présente Daniel. = دنیل را به تو معرفی می کنم.",
+        "Madame, je vous présente Céline. = سلین را به شما معرفی می کنم.",
+        "Voilà mon frère Henri. = این برادرم آنری است.",
+        "Bonjour, je m'appelle Gérard Martin.",
+        "Excusez-moi, Françoise Latour, c'est vous ? = شمایید؟"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۳۱ تمرین های ۲ و ۳",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "صرف فعل avoir",
+      "how": "grammar",
+      "teach_fa": "سه کاربرد: مالکیت، سن، حالت بدن.",
+      "fr": [
+        "j'ai, tu as, il / elle a, nous avons, vous avez, ils / elles ont",
+        "J'ai un enfant. J'ai une voiture. (مالکیت)",
+        "J'ai 20 ans. (سن)",
+        "J'ai soif. J'ai froid. (حالت بدن)"
+      ]
+    },
+    {
+      "title": "صفت ملکی mon, ton, son …",
+      "how": "grammar",
+      "teach_fa": "صفت ملکی با جنس چیزِ داشته شده جور می شود، نه با صاحبش. قبل از اسم مؤنثی که با حرف صدادار شروع می شود ma, ta, sa می شوند mon, ton, son.",
+      "fr": [
+        "mon frère, ma sœur, mes parents",
+        "ton frère, ta sœur, tes voisines",
+        "son frère, sa sœur, ses parents",
+        "mon amie (نه ma amie)",
+        "J'ai un frère. → C'est mon frère. / J'ai des parents. → Ce sont mes parents."
+      ]
+    }
+  ],
   "objectives_fa": [
     "معرفی اعضای خانواده",
     "صرف فعل avoir (داشتن) و گفتن سن",

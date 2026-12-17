@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.0
+- Every session now follows the real class order. Each lesson plan has a `class_flow`: the
+  session's texts and dialogues (scene in Persian plus a few key lines), the words, the teacher's
+  notes and the exact book and workbook exercises, step by step, in the order a real online A1
+  class taught them, summarised in our own words. It is the first part of
+  `skills/french-teacher-fa/sessions/NN.md`, and `begin_lesson_plan` / `next_lesson` tell the
+  teacher to follow it; the older material stays as supporting explanation and exercises.
+- New "class routine" in the skill: each text is set as a scene, said, said slowly and repeated
+  line by line, then its words, then the notes, then the book exercises (made up of the same type
+  if the learner has no book).
+- `A1_TERM_SESSIONS` (book pages and topics per session) and the skill's syllabus index match the
+  real class; sessions 7 and 13 have new titles. A test checks that every plan has a class flow
+  that names its book exercises.
+
 ## 0.9.2
 - The skill now carries the full plan of every session (`skills/french-teacher-fa/sessions/01.md` …
   `24.md`: Persian explanation, examples, every pitfall, culture note, the whole vocabulary with IPA,

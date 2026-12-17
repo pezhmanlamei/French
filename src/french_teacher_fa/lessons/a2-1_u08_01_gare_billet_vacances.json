@@ -6,6 +6,97 @@
   "class_session": 22,
   "level": "A1",
   "title": "À la gare : acheter un billet et parler des vacances",
+  "class_flow": [
+    {
+      "title": "تکلیف: کتاب ص ۷۲ و ۷۳ تمرین های ۱ تا ۷",
+      "how": "book",
+      "teach_fa": "دربارهٔ دیالوگ های یونیت ۷ (بوتیک و کافهٔ مارتین).",
+      "fr": []
+    },
+    {
+      "title": "معرفی یونیت ۸: Un aller-retour",
+      "how": "note",
+      "teach_fa": "در یونیت ۸ یاد می گیریم: قطار گرفتن، از تعطیلات حرف زدن و سلیقه ها؛ روزها و هفته، از قبل (en avance)؛ فعل های partir و descendre.",
+      "fr": []
+    },
+    {
+      "title": "متن ۱: À la gare de Toulouse (ص ۷۴)",
+      "how": "listen_repeat",
+      "teach_fa": "اعلان های بلندگوی ایستگاه: تولوز ایستگاه آخر است، همهٔ مسافران پیاده می شوند؛ قطار رابط برای دو شهر دیگر از سکوی مشخص حرکت می کند. یک اعلان بساز و بپرس: قطار رابط از کدام سکو و چه ساعتی حرکت می کند؟",
+      "fr": [
+        "Toulouse, ici Toulouse. Terminus. = تولوز، ایستگاه آخر.",
+        "Tous les voyageurs descendent du train. = همهٔ مسافران پیاده می شوند.",
+        "Correspondance pour Montauban, départ 10 h 15, voie C. = قطار رابط به مونتوبان، حرکت ۱۰:۱۵، سکوی C."
+      ]
+    },
+    {
+      "title": "واژه های ایستگاه",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "la gare = ایستگاه قطار",
+        "le voyageur = مسافر",
+        "descendre du train = از قطار پیاده شدن",
+        "la correspondance = قطار رابط، تعویض قطار",
+        "le départ / l'arrivée = حرکت / رسیدن",
+        "la voie = سکو، خط",
+        "le terminus = ایستگاه آخر"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۷۴ تمرین های ۱ و ۲",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "متن ۲: Avant le départ (ص ۷۵)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: مسافری در بخش اطلاعات ایستگاه ساعت قطارهای لاروشل را می پرسد؛ کارمند می پرسد کی می خواهد برود، TGV را پیشنهاد می کند ولی باید در بوردو قطار عوض کند؛ برای برگشت قطار مستقیم هست. تو کارمند باش.",
+      "fr": [
+        "Je voudrais les heures de train pour La Rochelle.",
+        "Vous voulez partir quand ? = کی می خواهید حرکت کنید؟",
+        "Vous pouvez prendre le TGV de 8 h 10.",
+        "Mais vous devez changer à Bordeaux. = ولی باید در بوردو عوض کنید.",
+        "Pour le retour, il y a un train direct."
+      ]
+    },
+    {
+      "title": "متن ۳: Au guichet (ص ۷۵)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: پشت باجه، مسافر بلیت رفت و برگشت می خرد. کارمند می پرسد درجه یک یا دو. شاگرد بلیت بخرد.",
+      "fr": [
+        "Je voudrais un billet aller-retour pour La Rochelle, s'il vous plaît.",
+        "Vous devez changer à Bordeaux. — C'est ça.",
+        "Première ou seconde classe ? — Seconde.",
+        "un aller simple / un aller-retour = بلیت یک طرفه / رفت و برگشت"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۷۶ تمرین های ۶ و ۷",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "متن ۴: Enquête: vos vacances (ص ۷۶)",
+      "how": "listen_repeat",
+      "teach_fa": "یک مجله از چند نفر پرسیده در تعطیلات چه دوست دارند بکنند: یکی همه چیز برایش جالب است و سفر و موزه دوست دارد؛ یکی آدم ها را ببیند، زمستان اسکی و تابستان ساحل؛ یکی رستوران رفتن و خوب خوردن؛ یکی خوابیدن و بیرون رفتن با دوستان. از شاگرد بپرس: Qu'est-ce que vous aimez faire en vacances ?",
+      "fr": [
+        "Qu'est-ce que vous aimez faire en vacances ?",
+        "J'aime voyager, visiter des musées.",
+        "J'aime rencontrer des gens, faire du ski en hiver, aller à la plage en été.",
+        "Pour moi, les vacances, c'est dormir et sortir avec des amis.",
+        "faire une enquête sur … = نظرسنجی کردن دربارهٔ …"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۷۶ تمرین های ۸ و ۹",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "واژه‌های ایستگاه قطار",
     "خریدن بلیت یک‌طرفه و رفت‌وبرگشت",

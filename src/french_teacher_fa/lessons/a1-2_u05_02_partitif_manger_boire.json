@@ -6,6 +6,122 @@
   "class_session": 15,
   "level": "A1",
   "title": "Du, de la, pas de… : partitif, quel, lui/elle, manger, boire, venir",
+  "class_flow": [
+    {
+      "title": "مقدار نامعین: حرف تعریف بخشی",
+      "how": "grammar",
+      "teach_fa": "برای مقداری از چیزی که شمرده نمی شود: du (مذکر)، de la (مؤنث)، de l' (قبل از حرف صدادار)، des (جمع). اگر مقدار مشخص باشد، فقط de می آید: un litre de bière (نه de la bière).",
+      "fr": [
+        "Je mange du pain. → Je mange un morceau de pain.",
+        "Je mange de la viande. → Je mange une tranche de viande.",
+        "Je bois de l'eau. / Je bois des jus de fruits.",
+        "un litre de bière ✓ / un litre de la bière ✗"
+      ]
+    },
+    {
+      "title": "فعل هایی که معمولاً با حرف تعریف بخشی می آیند",
+      "how": "note",
+      "teach_fa": "",
+      "fr": [
+        "prendre = گرفتن، خوردن",
+        "manger = خوردن",
+        "boire = نوشیدن",
+        "vouloir = خواستن",
+        "acheter = خریدن",
+        "vendre = فروختن",
+        "avoir = داشتن"
+      ]
+    },
+    {
+      "title": "مقدار صفر: pas de",
+      "how": "grammar",
+      "teach_fa": "بعد از فعل منفی، du / de la / des می شوند de یا d'.",
+      "fr": [
+        "Il mange du pain. → Il ne mange pas de pain.",
+        "Il mange de la viande. → Il ne mange pas de viande.",
+        "Il boit de l'eau. → Il ne boit pas d'eau.",
+        "Il boit des jus de fruits. → Il ne boit pas de jus de fruits."
+      ]
+    },
+    {
+      "title": "سؤال با quel",
+      "how": "grammar",
+      "teach_fa": "quel با اسم جور می شود: quel، quelle، quels، quelles (تلفظ هر چهار یکی است).",
+      "fr": [
+        "Quel est le plat du jour ?",
+        "Quelle est ta boisson préférée ?",
+        "Quels fruits sont sucrés ?",
+        "Quelles activités est-ce que tu aimes ?"
+      ]
+    },
+    {
+      "title": "ضمیرهای تأکیدی",
+      "how": "grammar",
+      "teach_fa": "بعد از حرف اضافه (chez، avec، sans) و برای تأکید یا مقایسه.",
+      "fr": [
+        "chez moi, chez toi, chez lui, chez elle, chez nous, chez vous, chez eux, chez elles",
+        "Elle vient sans elle mais avec lui.",
+        "Moi, je travaille. Et lui, il va au cinéma.",
+        "sans = بدون / avec = با"
+      ]
+    },
+    {
+      "title": "صرف manger، boire، venir",
+      "how": "grammar",
+      "teach_fa": "در manger و voyager، صیغهٔ nous یک e اضافه دارد: nous mangeons، nous voyageons.",
+      "fr": [
+        "manger: je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent",
+        "boire: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent",
+        "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent"
+      ]
+    },
+    {
+      "title": "ضمیر on",
+      "how": "grammar",
+      "teach_fa": "on همیشه با فعل سوم شخص مفرد می آید. در محاوره به معنی nous است؛ معنی «مردم به طور کلی» هم دارد.",
+      "fr": [
+        "On va boire un café ? — Non. Nous, on va au cinéma.",
+        "En Iran, on mange beaucoup de riz. = در ایران برنج زیاد می خورند.",
+        "Ici, on parle japonais.",
+        "On est d'accord. = موافقیم."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۵۲ و ۵۳ تمرین های ۱ تا ۷",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "دیالوگ A: کافه رستوران «Chez Martine» در تولوز (ص ۵۴)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: کافه رستورانی کوچک در مرکز شهر. مشتری ها صدا می کنند، صاحب کافه غذای روز را می گوید (گوشت گوساله با اسفناج و سیب زمینی، یا کاسوله) و یک قهوه و صورت حساب برای میز شمارهٔ ۵ می خواهند. تو صاحب کافه باش.",
+      "fr": [
+        "dans un petit café-restaurant du centre-ville",
+        "S'il te plaît ! / S'il vous plaît !",
+        "Un café et l'addition pour la cinq ! = (میز شمارهٔ ۵)",
+        "J'ai aussi du cassoulet."
+      ]
+    },
+    {
+      "title": "دیالوگ B: در خانه (ص ۵۴)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: میزبان به مهمانش آب پرتقال و کیک تعارف می کند؛ مهمان نگران رژیمش است. دختر نوجوان می خواهد پیش دوستش برود ولی مادر می پرسد تکالیفت چه می شود. تلفن زنگ می زند ولی کسی پشت خط نیست: عجیب است!",
+      "fr": [
+        "Vous prenez du gâteau ? — Mmm, le gâteau est délicieux !",
+        "Et ma ligne ! = و رژیمم! (تناسب اندامم)",
+        "Je vais chez Virginie. — Encore ? Et tes devoirs ?",
+        "Je n'ai pas le temps ! = وقت ندارم!",
+        "Personne ! C'est bizarre. = هیچ کس! عجیب است."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۵۴ و ۵۵ تمرین های ۱ تا ۷؛ کتاب کار یونیت ۵ تمرین های ۱ تا ۱۸",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "حرف تعریف بخشی (partitif): du، de la، de l'، des",
     "منفی مقدار: pas de / pas d'",

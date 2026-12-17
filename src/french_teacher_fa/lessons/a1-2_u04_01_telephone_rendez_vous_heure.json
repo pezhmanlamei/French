@@ -6,6 +6,128 @@
   "class_session": 11,
   "level": "A1",
   "title": "Au téléphone : prendre rendez-vous et dire l'heure",
+  "class_flow": [
+    {
+      "title": "متن ۱: Un coup de téléphone (ص ۳۶)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: دختری از لیون به دوستش زنگ می زند؛ برای جشنوارهٔ رقص آنجاست، تنهاست و دنبال هتل می گردد. دوستش می گوید به هتل نرو، آپارتمان بزرگ است و خواهرم پاریس است. نقش دوست را بازی کن.",
+      "fr": [
+        "Luc ? C'est Marine. = لوک؟ مرین هستم.",
+        "Où est-ce que tu es ? — Je suis à Lyon, au Festival de danse.",
+        "Tu es seule ? — Oui… et je cherche un hôtel.",
+        "Tu ne vas pas à l'hôtel ! L'appartement est grand.",
+        "Merci. C'est gentil. = ممنون، لطف داری."
+      ]
+    },
+    {
+      "title": "واژه های متن ۱",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "un carnet d'adresses = دفترچهٔ تلفن و نشانی",
+        "une adresse = نشانی",
+        "un festival = جشنواره",
+        "chercher = دنبال … گشتن",
+        "un appartement = آپارتمان",
+        "grand(e) = بزرگ",
+        "C'est gentil. = لطف داری / لطف دارید."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۳۶ تمرین های ۱ و ۲",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "متن ۲: Rendez-vous à la maison (ص ۳۷)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: دوست مسیر خانه اش را تلفنی توضیح می دهد: کارش ساعت پنج و نیم تمام می شود؛ اسکله را به راست بگیر، مستقیم برو، به میدان می رسی، از میدان رد نشو، به راست بپیچ، بعد سمت چپ خیابان ماست، پلاک ۸۰. یک نقشهٔ ساده (خانه، میدان، خیابان) توصیف کن و بخواه شاگرد مسیر را بگوید.",
+      "fr": [
+        "Je termine mon travail à cinq heures et demie.",
+        "Ce n'est pas loin. = دور نیست.",
+        "Tu prends la rue à droite et tu continues tout droit.",
+        "Tu arrives place … Ne traverse pas la place.",
+        "Tourne à droite. … à gauche, tu as la rue de Brest.",
+        "J'habite au numéro 80. — C'est facile ! J'arrive à six heures. — À tout de suite."
+      ]
+    },
+    {
+      "title": "واژه های مسیر",
+      "how": "vocab",
+      "teach_fa": "prendre یعنی گرفتن (Prendre le chemin = مسیر را گرفتن).",
+      "fr": [
+        "un rendez-vous = قرار ملاقات",
+        "à la maison = در خانه",
+        "loin = دور",
+        "le quai = اسکله، ساحل رودخانه",
+        "à droite / à gauche = به راست / به چپ",
+        "tout droit = مستقیم",
+        "continuer = ادامه دادن",
+        "arriver = رسیدن",
+        "une place = میدان",
+        "traverser = رد شدن، عبور کردن",
+        "tourner = پیچیدن",
+        "facile = آسان",
+        "et demie = و نیم",
+        "À tout de suite. = تا چند دقیقهٔ دیگر می بینمت."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۳۷ تمرین های ۳ و ۴",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "متن ۳: Un message (ص ۳۸)",
+      "how": "listen_repeat",
+      "teach_fa": "یک یادداشت کوتاه به دوست: ساعت رسیدن به ایستگاه یا فرودگاه و محل قرار. از شاگرد بخواه یک پیام مشابه بنویسد.",
+      "fr": [
+        "Cher Paul, = پل عزیز،",
+        "J'arrive à la gare à … heures.",
+        "Rendez-vous aux arrivées, au point rencontre.",
+        "à la sortie numéro 1 = در خروجی شمارهٔ ۱",
+        "Bises. / Amitiés. = می بوسمت. / با مهر (پایان نامه)"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۳۸ تمرین های ۵ و ۶",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "متن ۴: Je voudrais un rendez-vous (ص ۳۸)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: مردی به مطب پزشک زنگ می زند تا وقت بگیرد. منشی می پرسد کی آزاد است، پنجشنبه ساعت ده را پیشنهاد می کند و شماره تلفن می پرسد. نقش منشی را بازی کن؛ شاگرد وقت بگیرد و شماره اش را دو رقم دو رقم بگوید.",
+      "fr": [
+        "Cabinet du docteur …, bonjour ! = مطب دکتر …",
+        "Je voudrais un rendez-vous. = یک وقت ملاقات می خواستم.",
+        "Quand est-ce que vous êtes libre ? — Jeudi ou vendredi.",
+        "Jeudi, à dix heures, ça va ? — Oui, très bien.",
+        "Votre numéro de téléphone, s'il vous plaît ? — C'est le 01 42 63 39 11."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۳۸ تمرین های ۷ و ۸",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "Quelle heure est-il ? (ساعت چند است؟)",
+      "how": "grammar",
+      "teach_fa": "دو روش: روزمره (et quart، et demie، moins le quart) و رسمی ۲۴ ساعته (برای قطار و برنامه). چند ساعت بگو تا شاگرد به هر دو شکل بگوید.",
+      "fr": [
+        "Il est une heure. = ساعت یک است.",
+        "Il est six heures et demie. = Il est dix-huit heures trente.",
+        "Il est sept heures et quart. = Il est sept heures quinze.",
+        "Il est dix heures moins le quart. = Il est neuf heures quarante-cinq.",
+        "Il est onze heures du soir. = Il est vingt-trois heures."
+      ]
+    }
+  ],
   "objectives_fa": [
     "جمله‌های پایه‌ی تماس تلفنی",
     "گرفتن وقت (rendez-vous) و پیشنهاد یک زمان",

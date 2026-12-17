@@ -38,6 +38,22 @@ TYPE_FA = {
 }
 
 
+HOW_FA = {
+    "listen_repeat": "بشنو، آهسته، تکرار کن",
+    "vocab": "واژه ها یکی یکی",
+    "grammar": "نکتهٔ دستوری",
+    "note": "نکتهٔ معلم",
+    "book": "تمرین کتاب",
+    "practice": "تمرین گفتگو",
+}
+
+
+HOW_DEFAULT_FA = {
+    "book": "اگر شاگرد کتاب را دارد، این تمرین ها را حل کند و جواب ها را یکی یکی بفرستد تا تصحیح کنی؛ "
+    "اگر ندارد، از هر تمرین ۳ تا ۵ مورد هم نوعش بساز و یکی یکی بپرس.",
+}
+
+
 def clean(text: str) -> str:
     # The ezafe "ه‌ی" is written "هٔ" (no invisible character); other half-spaces become spaces.
     text = text.replace("\u0647\u200c\u06cc ", "\u0647\u0654 ")
@@ -57,7 +73,21 @@ def render(plan: dict, term: dict | None) -> str:
     meta = f"Unit {plan['unit']} · {plan['stage']}"
     if term:
         meta += f" · Café Crème 1 pages {term['pages']} · class topics: {'; '.join(term['topics'])}"
-    out += [meta, "", "This is the teacher's full script for the session. Reveal it step by step in the dialogue; cover all of it.", ""]
+    out += [meta, "", "This is the teacher's full script for the session. Reveal it step by step in the dialogue; cover all of it, following the class order below.", ""]
+    if plan.get("class_flow"):
+        out += [
+            "## روند کلاس (اصل جلسه؛ به همین ترتیب، قدم به قدم درس بده)",
+            "",
+            "This is the order of the real class session. Teach these steps in this order, one small turn at a time.",
+            "",
+        ]
+        for i, step in enumerate(plan["class_flow"], 1):
+            label = HOW_FA.get(step.get("how", ""), "")
+            out.append(f"### قدم {i}: {step['title']}" + (f" ({label})" if label else ""))
+            out.append(step["teach_fa"].strip() or HOW_DEFAULT_FA.get(step.get("how", ""), ""))
+            out += [f"- {line}" for line in step.get("fr", [])]
+            out.append("")
+        out += ["---", "", "Supplementary material for this session: use what fits the steps above, never instead of them.", ""]
     out += ["## اهداف", *[f"- {o}" for o in plan["objectives_fa"]], ""]
     out += ["## دستور زبان", *[f"- {g}" for g in plan["grammar_points"]], ""]
     out += ["## توضیح (برای تدریس قدم به قدم)", plan["explanation_fa"].strip(), ""]
