@@ -6,6 +6,110 @@
   "class_session": 23,
   "level": "A1",
   "title": "Loisirs et fréquence : tout, pouvoir/vouloir/devoir et le passé composé avec être",
+  "class_flow": [
+    {
+      "title": "متن: Les loisirs (ص ۷۷)",
+      "how": "listen_repeat",
+      "teach_fa": "یک پرسشنامهٔ سرگرمی: در تعطیلات چه می کنید؟ ورزش، شنا، دیدن کلیساها و نمایشگاه ها، کتاب، سینما … از شاگرد همین سؤال ها را بپرس و جواب کامل بگیر.",
+      "fr": [
+        "Qu'est-ce que vous faites pendant vos vacances ? = در تعطیلات چه کار می کنید؟",
+        "Vous nagez ? Vous faites du vélo ?",
+        "Je visite des églises et des expositions.",
+        "Je lis, je vais au cinéma."
+      ]
+    },
+    {
+      "title": "صفت tout",
+      "how": "grammar",
+      "teach_fa": "با اسم جور می شود: tout (مفرد مذکر)، toute (مفرد مؤنث)، tous (جمع مذکر، s خوانده نمی شود)، toutes (جمع مؤنث).",
+      "fr": [
+        "tout le livre = همهٔ کتاب",
+        "toute la classe = همهٔ کلاس",
+        "tous les garçons = همهٔ پسرها",
+        "toutes les femmes = همهٔ زن ها"
+      ]
+    },
+    {
+      "title": "تکرار و دفعات",
+      "how": "grammar",
+      "teach_fa": "بپرس چند وقت یک بار کاری را انجام می دهد.",
+      "fr": [
+        "tous les jours / toutes les semaines / tous les mois = هر روز / هر هفته / هر ماه",
+        "souvent = اغلب",
+        "quelquefois = گاهی",
+        "rarement = به ندرت",
+        "ne … jamais = هرگز"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۷۷ تمرین های ۱ تا ۴",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "صرف partir، descendre، sortir",
+      "how": "grammar",
+      "teach_fa": "",
+      "fr": [
+        "partir: je pars, tu pars, il part, nous partons, vous partez, ils partent",
+        "descendre: je descends, tu descends, il descend, nous descendons, vous descendez, ils descendent",
+        "sortir: je sors, tu sors, il sort, nous sortons, vous sortez, ils sortent"
+      ]
+    },
+    {
+      "title": "صرف pouvoir، vouloir، devoir",
+      "how": "grammar",
+      "teach_fa": "معمولاً با مصدر می آیند. برای درخواست مؤدبانه je voudrais (نه je veux).",
+      "fr": [
+        "vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent (voulu)",
+        "pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent (pu)",
+        "devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent (dû)",
+        "Je veux aller au cinéma. / Je ne peux pas sortir. / Je dois travailler.",
+        "Mademoiselle, je voudrais un café, s'il vous plaît."
+      ]
+    },
+    {
+      "title": "passé composé با être",
+      "how": "grammar",
+      "teach_fa": "۱۴ فعل (بیشترشان فعل های حرکت) با être صرف می شوند و اسم مفعول با فاعل جور می شود (e برای مؤنث، s برای جمع). این ۱۴ فعل را حفظ کن: aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, passer (و مشتق ها مثل rentrer، devenir).",
+      "fr": [
+        "je suis allé(e), tu es allé(e), il est allé, elle est allée",
+        "nous sommes allé(e)s, vous êtes allé(e)(s), ils sont allés, elles sont allées",
+        "منفی: je ne suis pas allé(e)",
+        "Elle est partie. Ils sont sortis. Nous sommes descendus."
+      ]
+    },
+    {
+      "title": "قیدهای زمان",
+      "how": "vocab",
+      "teach_fa": "برای گذشته و حال.",
+      "fr": [
+        "hier / aujourd'hui = دیروز / امروز",
+        "le week-end dernier / ce week-end = آخر هفتهٔ گذشته / این آخر هفته",
+        "la semaine dernière / cette semaine = هفتهٔ گذشته / این هفته",
+        "le mois dernier / ce mois-ci = ماه گذشته / این ماه",
+        "l'année dernière / cette année = سال گذشته / امسال"
+      ]
+    },
+    {
+      "title": "صفت ها: جور شدن و رنگ ها",
+      "how": "grammar",
+      "teach_fa": "سه حالت: صفت هایی که مؤنث و مذکرشان یکی نوشته می شود (magnifique)؛ آنهایی که در نوشتن فرق دارند ولی تلفظشان یکی است (joli / jolie)؛ و آنهایی که تلفظشان هم فرق می کند (petit / petite، direct / directe). صفت رنگ با اسم جور می شود ولی رنگ هایی که اسم چیزی هستند (orange، marron) تغییر نمی کنند. برای مطالعهٔ بیشتر، قواعد مؤنث کردن صفت ها را مرور کن.",
+      "fr": [
+        "blanc / blanche, vert / verte, noir / noire, bleu / bleue",
+        "jaune, rouge (یکسان)",
+        "orange, marron (بدون تغییر)",
+        "un homme bizarre, une femme bizarre"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۷۸ و ۷۹ تمرین های ۱ تا ۴",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "صحبت درباره‌ی سرگرمی‌ها و تعداد دفعات",
     "tout، toute، tous، toutes",

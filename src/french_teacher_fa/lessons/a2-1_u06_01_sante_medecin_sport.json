@@ -6,6 +6,100 @@
   "class_session": 16,
   "level": "A1",
   "title": "La santé : chez le médecin, le sport et l'âge",
+  "class_flow": [
+    {
+      "title": "معرفی یونیت ۶",
+      "how": "note",
+      "teach_fa": "در یونیت ۶ یاد می گیریم: بگوییم مریض هستیم، با پزشک حرف بزنیم، دستور و توصیه بدهیم؛ بدن، ورزش ها و مقدار؛ فعل faire، گذشتهٔ ساده (passé composé) با avoir، سؤال با combien de و ضمیر en.",
+      "fr": [
+        "malade = مریض",
+        "la santé = سلامتی",
+        "le corps humain = بدن انسان",
+        "conseiller = توصیه کردن"
+      ]
+    },
+    {
+      "title": "متن ۱: Ça ne va pas ? (ص ۵۶)",
+      "how": "listen_repeat",
+      "teach_fa": "سه احوالپرسی کوتاه: یکی دیروز پیاده روی کرده و پاهایش درد می کند؛ یکی دیروز زیادی کیک خورده و دلش درد می کند؛ یکی زیر باران از شهر گذشته و گلویش درد می کند و صدایش در نمی آید. فعلاً j'ai fait و j'ai mangé را فقط به عنوان عبارت یاد بگیر؛ گرامرش جلسهٔ بعد.",
+      "fr": [
+        "Comment ça va ? — Mal ! = حالت چطور است؟ — بد!",
+        "Hier, j'ai fait de la marche. = دیروز پیاده روی کردم.",
+        "J'ai mal aux jambes. = پاهایم درد می کند.",
+        "J'ai mal au cœur. J'ai mangé trop de gâteaux. = حالت تهوع دارم. زیادی کیک خوردم.",
+        "Qu'est-ce que vous dites ? Vous n'avez pas de voix ! = چه می گویید؟ صدایتان در نمی آید!",
+        "J'ai mal à la gorge. J'ai traversé la ville sous la pluie."
+      ]
+    },
+    {
+      "title": "الگو: avoir mal à + عضو بدن",
+      "how": "grammar",
+      "teach_fa": "à + le = au، à + les = aux. چند عضو بدن را نشان بده و شاگرد بگوید کجایش درد می کند.",
+      "fr": [
+        "J'ai mal à la gorge. = گلودرد دارم.",
+        "J'ai mal à la tête. = سردرد دارم.",
+        "J'ai mal au nez. / J'ai mal à l'estomac.",
+        "J'ai mal aux jambes.",
+        "J'ai mal au cœur. = حالت تهوع دارم."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۵۶ تمرین های ۱ تا ۳",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "متن ۲: Chez le médecin (ص ۵۷)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: بیمار پیش پزشک است: گلودرد، سردرد و تب دارد. پزشک دهانش را معاینه می کند: جدی نیست، آنفولانزاست؛ در خانه بماند و قبل از غذا دو قرص بخورد. تو پزشک باش و شاگرد بیمار.",
+      "fr": [
+        "Bonjour, docteur. — Asseyez-vous. = بنشینید.",
+        "Je ne me sens pas bien. = حالم خوب نیست.",
+        "J'ai mal à la gorge, j'ai mal à la tête et j'ai de la fièvre. = تب دارم.",
+        "Ouvrez la bouche. Faites « ah » !",
+        "Ce n'est pas grave. C'est la grippe. = جدی نیست. آنفولانزاست.",
+        "Restez chez vous. Prenez deux comprimés avant les repas.",
+        "Combien de comprimés ? — Vous en prenez deux à midi et deux le soir."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۵۷ تمرین های ۴ تا ۸",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "متن ۳: Quel sport pour quel âge ? (ص ۵۸)",
+      "how": "listen_repeat",
+      "teach_fa": "مقاله ای کوتاه: برای هر سنی چه ورزشی خوب است؛ فوتبال یا تنیس، پیاده روی یا شنا، دوچرخه؛ مواظب باشید؛ تکنیک خوب لازم است؛ ولی حتماً با پزشکتان مشورت کنید. برای ورزش کردن از faire du / de la استفاده می شود. از شاگرد بپرس چه ورزشی می کند.",
+      "fr": [
+        "Faites du sport ! = ورزش کنید!",
+        "Vous pouvez faire du football ou du tennis, de la marche ou de la natation.",
+        "faire du vélo / de la gymnastique",
+        "Faites attention ! = مواظب باشید!",
+        "Il faut avoir une bonne technique. = باید تکنیک خوبی داشت.",
+        "Mais il faut consulter votre médecin. = ولی باید با پزشکتان مشورت کنید.",
+        "moins de / plus de = کمتر از / بیشتر از"
+      ]
+    },
+    {
+      "title": "الگو: il faut + مصدر",
+      "how": "grammar",
+      "teach_fa": "il faut یعنی «باید» (برای همه، بدون فاعل مشخص). از شاگرد بخواه سه توصیه برای سلامتی با il faut بگوید.",
+      "fr": [
+        "Il faut faire du sport.",
+        "Il faut consulter un médecin.",
+        "Il faut boire de l'eau."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۵۸ تمرین های ۹ تا ۱۱",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "گفتن حال بد و درد: j'ai mal à…",
     "گفتگو در مطب دکتر",

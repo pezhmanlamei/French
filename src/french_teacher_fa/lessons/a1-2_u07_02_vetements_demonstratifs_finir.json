@@ -6,6 +6,109 @@
   "class_session": 20,
   "level": "A1",
   "title": "Vêtements et tailles : ce, cet, cette, ces ; choisir, finir, acheter, payer",
+  "class_flow": [
+    {
+      "title": "لباس ها",
+      "how": "vocab",
+      "teach_fa": "هر لباس را با حرف تعریف یاد بگیر. بپرس: امروز چه پوشیده ای؟",
+      "fr": [
+        "la veste = کت",
+        "le pantalon = شلوار",
+        "la cravate = کراوات",
+        "le manteau = پالتو",
+        "la chemise = پیراهن مردانه",
+        "les chaussures = کفش ها",
+        "l'imperméable = بارانی",
+        "le tee-shirt = تی شرت",
+        "le blouson = کاپشن",
+        "le pull = پلیور",
+        "le jean = شلوار جین",
+        "les chaussettes = جوراب ها",
+        "le collant = جوراب شلواری",
+        "la robe = پیراهن زنانه",
+        "le chemisier = بلوز زنانه",
+        "la jupe = دامن",
+        "le tailleur = کت و دامن زنانه"
+      ]
+    },
+    {
+      "title": "اندازه، قیمت و پرداخت",
+      "how": "vocab",
+      "teach_fa": "taille برای لباس، pointure برای کفش.",
+      "fr": [
+        "Quelle est votre taille ? = سایز لباستان چند است؟",
+        "Quelle est votre pointure ? = سایز کفشتان چند است؟",
+        "C'est combien ? / Ça fait combien ? = چقدر می شود؟",
+        "Je paie par carte / par chèque / en espèces. = با کارت / چک / نقد پرداخت می کنم."
+      ]
+    },
+    {
+      "title": "گفتن جا",
+      "how": "vocab",
+      "teach_fa": "یک اتاق را توصیف کن و بپرس هر چیز کجاست.",
+      "fr": [
+        "derrière = پشت",
+        "devant = جلوی",
+        "à côté de = کنار",
+        "sur / dessus = روی",
+        "sous / dessous = زیر",
+        "dans = داخل",
+        "en face de = روبه روی",
+        "entre = بین"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۶۹ تمرین های ۱ تا ۴",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "صفت اشاره ce, cet, cette, ces",
+      "how": "grammar",
+      "teach_fa": "ce + مفرد مذکر؛ cet + مفرد مذکری که با حرف صدادار یا h بی صدا شروع می شود؛ cette + مفرد مؤنث؛ ces + جمع.",
+      "fr": [
+        "ce pull / cet homme, cet hôpital / cette veste, cette orange",
+        "ces pulls / ces vestes"
+      ]
+    },
+    {
+      "title": "صرف choisir و finir (حال و گذشته)",
+      "how": "grammar",
+      "teach_fa": "فعل های گروه دوم (-ir): در جمع -iss- می گیرند. گذشته: j'ai choisi، j'ai fini.",
+      "fr": [
+        "choisir: je choisis, tu choisis, il choisit, nous choisissons, vous choisissez, ils choisissent; امری: Choisissez !",
+        "finir: je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
+        "passé composé: j'ai choisi, tu as choisi … / j'ai fini, tu as fini, il a fini, nous avons fini, vous avez fini, ils ont fini"
+      ]
+    },
+    {
+      "title": "صرف acheter و payer",
+      "how": "grammar",
+      "teach_fa": "در acheter وقتی پایانه شنیده نمی شود، e وسط è می شود. در payer، y در صیغه های بی صدا i می شود (je paie).",
+      "fr": [
+        "acheter: j'achète, tu achètes, il achète, nous achetons, vous achetez, ils achètent; اسم مفعول: acheté",
+        "payer: je paie, tu paies, il paie, nous payons, vous payez, ils paient; اسم مفعول: payé",
+        "امری: Achète ! Achetons ! Achetez ! / Paie ! Payons ! Payez !"
+      ]
+    },
+    {
+      "title": "جملهٔ پیرو با penser que",
+      "how": "grammar",
+      "teach_fa": "جمله ای دو بخشی: جملهٔ اصلی + جملهٔ پیرو. برای نظر دادن: je pense que + جمله. اگر بعد از que حرف صدادار بیاید، que می شود qu'.",
+      "fr": [
+        "Je pense que ce pantalon est trop cher. = فکر می کنم این شلوار خیلی گران است.",
+        "Ma femme pense que je mange trop.",
+        "Je pense qu'il fait froid."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۷۰ تمرین های ۱ تا ۴",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "نام لباس‌ها، سایز لباس و شماره‌ی کفش",
     "صفت اشاره: ce، cet، cette، ces",

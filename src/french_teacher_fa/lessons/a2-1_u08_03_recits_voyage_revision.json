@@ -6,6 +6,52 @@
   "class_session": 24,
   "level": "A1",
   "title": "Raconter un voyage, les couleurs de la France et révision finale A1",
+  "class_flow": [
+    {
+      "title": "دیالوگ A: Vive les vacances ! (ص ۸۰)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: در یک آژانس مسافرتی چند گزینهٔ تعطیلات بررسی می شود: سفر گروهی، کروز دریایی، کلوب تعطیلات؛ یکی همه را خسته کننده می داند («چه وحشتناک!»). با جمله های تعجبی quel / quelle با شاگرد بازی کن: تو یک خبر بگو، او با یک جملهٔ تعجبی واکنش نشان دهد.",
+      "fr": [
+        "faire un voyage organisé = سفر گروهی (تور) رفتن",
+        "une croisière = سفر دریایی",
+        "un club de vacances = کلوب تعطیلات",
+        "une agence de voyages = آژانس مسافرتی",
+        "le troisième âge = سالمندان",
+        "ennuyeux = خسته کننده",
+        "Quelle horreur ! = چه وحشتناک!",
+        "Quel dommage ! = چه حیف!",
+        "Quelle surprise ! = چه سورپرایزی!",
+        "Quelle chance ! = چه شانسی!",
+        "Quelle belle fille ! = چه دختر زیبایی!"
+      ]
+    },
+    {
+      "title": "دیالوگ B: در کافهٔ مارتین (ص ۸۰)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: معمار می گوید فردا به پاریس می رود چون یک دوست دوران کودکی، آدمی عجیب و غریب، در یک هتل مجلل با او قرار گذاشته. همه به سلامتی می نوشند و او برای همه نوشیدنی مهمان می کند. آخر، کسی می پرسد خانم مسن را دیده اند؟ «رفته آن سر دنیا!». passé composé با être را اینجا مرور کن.",
+      "fr": [
+        "Demain, je pars pour Paris. = فردا به پاریس می روم.",
+        "C'est un ami d'enfance, un original. = آدمی خاص و عجیب",
+        "Il m'a donné rendez-vous dans un palace. = در یک هتل مجلل با من قرار گذاشته.",
+        "J'offre la tournée ! = این دور مهمان من!",
+        "Santé ! = به سلامتی!",
+        "Vous avez vu madame Marceau ? — Elle est partie au bout du monde ! = رفته آن سر دنیا!",
+        "Ah bon ? = جدی؟"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۸۰ و ۸۱ تمرین های ۱ تا ۹؛ بخش Civilisation ص ۸۲ تا ۸۴؛ کتاب کار یونیت ۸ تمرین های ۱ تا ۱۹",
+      "how": "book",
+      "teach_fa": "در بخش فرهنگ، با شاگرد به فارسی دربارهٔ تعطیلات فرانسوی ها گپ بزن و یک نکتهٔ واقعی از وب بیاور.",
+      "fr": []
+    },
+    {
+      "title": "پایان ترم: آزمون خودسنجی",
+      "how": "practice",
+      "teach_fa": "ترم تمام شد. یک آزمون خودسنجی یک ساعته بگیر، یکی یکی سؤال بپرس و آخر نمره بده: از هر یونیت (۰ تا ۸) دو سؤال: سلام و معرفی، سلیقه ها و فعل های -er، être و avoir، حرف تعریف ها، اعداد و ساعت، خانواده و صفت ملکی، مسیر و امری، رستوران و حرف تعریف بخشی، بدن و passé composé با avoir و en، لباس و رنگ و ce / cette، قطار و تعطیلات و passé composé با être. معیار رفتن به ترم بعد این است که خود شاگرد احساس آمادگی کند.",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "تعریف کردن یک سفر با passé composé (avoir و être)",
     "ترتیب دادن روایت: d'abord، ensuite، après، enfin",

@@ -6,6 +6,106 @@
   "class_session": 17,
   "level": "A1",
   "title": "Le corps, les quantités, faire et dire, et le passé composé avec avoir",
+  "class_flow": [
+    {
+      "title": "متن: Je ne suis pas en forme (مقدار) (ص ۵۹)",
+      "how": "listen_repeat",
+      "teach_fa": "یک نفر توضیح می دهد چرا سرحال نیست: میوهٔ کافی نمی خورد، کمی شراب و زیاد ماکارونی می خورد و دارو زیاد مصرف می کند. بعد از شاگرد بپرس چه چیزهایی را کم، کافی، زیاد یا خیلی زیاد می خورد. بعد از قید مقدار همیشه de می آید (بدون حرف تعریف).",
+      "fr": [
+        "Je ne suis pas en forme. = سرحال نیستم.",
+        "Je ne mange pas assez de fruits. = میوهٔ کافی نمی خورم.",
+        "Je bois un peu de vin. = کمی شراب می نوشم.",
+        "Je ne bois pas beaucoup de lait.",
+        "Je mange assez de pain. / Je mange beaucoup de pâtes.",
+        "Je prends trop de médicaments. = خیلی زیاد دارو می خورم."
+      ]
+    },
+    {
+      "title": "واژه های مقدار",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "un peu de = کمی",
+        "assez de = به اندازهٔ کافی",
+        "beaucoup de = زیاد",
+        "trop de = بیش از حد",
+        "pas assez de = نه به اندازهٔ کافی",
+        "le médicament = دارو",
+        "les pâtes = ماکارونی",
+        "le lait = شیر"
+      ]
+    },
+    {
+      "title": "صرف faire و dire",
+      "how": "grammar",
+      "teach_fa": "هر دو بی قاعده اند؛ vous faites و vous dites بدون -ez. برای ورزش و فعالیت: faire du / de la.",
+      "fr": [
+        "faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font; امری: Fais ! Faisons ! Faites !",
+        "dire: je dis, tu dis, il dit, nous disons, vous dites, ils disent; امری: Dis ! Disons ! Dites !",
+        "Je fais de la marche, du judo, de la peinture."
+      ]
+    },
+    {
+      "title": "اسم مفعول (participe passé)",
+      "how": "grammar",
+      "teach_fa": "فعل های -er: آخرشان -é می شود. چند فعل بی قاعده را حفظ کن.",
+      "fr": [
+        "travailler → travaillé, regarder → regardé, manger → mangé",
+        "avoir → eu, être → été",
+        "dire → dit, faire → fait",
+        "boire → bu, prendre → pris",
+        "pleuvoir → plu, il faut → il a fallu"
+      ]
+    },
+    {
+      "title": "بدن انسان",
+      "how": "vocab",
+      "teach_fa": "عضوها را با حرف تعریف یاد بگیر. بازی: تو عضوی را به فارسی بگو، شاگرد به فرانسه با حرف تعریف.",
+      "fr": [
+        "la tête = سر",
+        "les cheveux = موها",
+        "les yeux = چشم ها",
+        "les oreilles = گوش ها",
+        "le nez = بینی",
+        "la bouche = دهان",
+        "le cou = گردن",
+        "la gorge = گلو",
+        "les épaules = شانه ها",
+        "le dos = کمر، پشت",
+        "la poitrine = سینه",
+        "le bras / les bras = بازو",
+        "les mains = دست ها",
+        "l'estomac = معده",
+        "le ventre = شکم",
+        "le foie = کبد",
+        "les jambes = پاها (ساق)",
+        "les pieds = پاها (کف پا)"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۵۹ تمرین های ۱ تا ۶",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "گذشتهٔ ساده (passé composé) با avoir",
+      "how": "grammar",
+      "teach_fa": "avoir در زمان حال + اسم مفعول. منفی: ne … pas دور avoir. سه فعل را کامل صرف کن: regarder، dire، avoir.",
+      "fr": [
+        "j'ai regardé, tu as regardé, il a regardé, nous avons regardé, vous avez regardé, ils ont regardé",
+        "je n'ai pas regardé, tu n'as pas regardé … ils n'ont pas regardé",
+        "j'ai dit, tu as dit … / j'ai eu, tu as eu …",
+        "Hier, j'ai fait de la marche. Hier, il a plu."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۶۰ تمرین های ۱ تا ۳",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "نام اعضای بدن",
     "بیان مقدار: beaucoup de، un peu de، un kilo de…",

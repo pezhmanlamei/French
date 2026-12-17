@@ -5,6 +5,182 @@
   "order": 1,
   "level": "A1",
   "title": "Bienvenue ! Se saluer et se présenter",
+  "class_flow": [
+    {
+      "title": "متن ۱: Bonjour (کتاب ص ۶)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: استاد کلاس فرانسه خودش را معرفی می کند و به شاگردها سلام می کند. جمله ها را یکی یکی بگو، آهسته تکرار کن و بخواه شاگرد تکرار کند. بعد معنی هر جمله را بپرس.",
+      "fr": [
+        "Bonjour, madame. = سلام خانم.",
+        "Bonjour, mademoiselle. = سلام دوشیزه.",
+        "Bonjour, monsieur. = سلام آقا.",
+        "Je m'appelle Éric Martin. = اسم من اریک مارتن است.",
+        "Je suis professeur de français. = من استاد فرانسه هستم.",
+        "Je suis étudiant. / Je suis étudiante. = من دانشجو هستم (مرد / زن)."
+      ]
+    },
+    {
+      "title": "واژه های متن ۱",
+      "how": "vocab",
+      "teach_fa": "de مثل کسرهٔ اضافه در فارسی است: professeur de français = استادِ فرانسه. در étudiante حرف t خوانده می شود، در étudiant نه (فرق مذکر و مؤنث در تلفظ).",
+      "fr": [
+        "madame = خانم",
+        "mademoiselle = دوشیزه",
+        "monsieur = آقا",
+        "je m'appelle … = اسم من … است",
+        "professeur de français = استاد فرانسه",
+        "de = (کسرهٔ اضافه)",
+        "étudiant / étudiante = دانشجو (مرد / زن)"
+      ]
+    },
+    {
+      "title": "متن ۲: Comment allez-vous ? (ص ۶)",
+      "how": "listen_repeat",
+      "teach_fa": "دو جور احوالپرسی: رسمی با vous و خودمانی با tu. چند احوالپرسی کوتاه بساز و شاگرد جواب بدهد.",
+      "fr": [
+        "Bonjour, monsieur. Comment allez-vous ? — Très bien, merci. Et vous ? = رسمی",
+        "Salut ! Ça va ? — Ça va bien. Et toi ? = خودمانی",
+        "Tu vas bien ? — Oui, très bien. = خوبی؟ — بله، خیلی خوب."
+      ]
+    },
+    {
+      "title": "واژه های متن ۲",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "Bonjour = سلام (رسمی)",
+        "Salut = سلام (خودمانی)",
+        "Ça va ? = خوبی؟ / اوضاع خوبه؟",
+        "Ça va bien. = خوبم.",
+        "Tu vas bien ? = خوبی؟",
+        "très = خیلی",
+        "Très bien. = خیلی خوب.",
+        "et = و",
+        "Et toi ? = و تو؟ (تو چطوری؟)",
+        "Comment allez-vous ? = حالتان چطور است؟ (رسمی)",
+        "Bien. = خوب.",
+        "Et vous ? = و شما؟"
+      ]
+    },
+    {
+      "title": "گرامر: je m'appelle / je suis (ص ۷)",
+      "how": "grammar",
+      "teach_fa": "با دو جمله خودت را معرفی کن: اسم با je m'appelle و شغل یا دانشجو بودن با je suis.",
+      "fr": [
+        "Je m'appelle Jean. Je suis étudiant.",
+        "Je m'appelle Corinne. Je suis étudiante."
+      ]
+    },
+    {
+      "title": "واژگان: در کلاس فرانسه (Boîte à outils، ص ۷)",
+      "how": "vocab",
+      "teach_fa": "«جعبه ابزار» یعنی جمله هایی که هر روز در کلاس لازم است. هر کدام را با یک موقعیت کلاس تمرین کن (مثلاً: «متوجه نشدی؛ چه می گویی؟»).",
+      "fr": [
+        "Écoutez. = گوش دهید.",
+        "Lisez. = بخوانید.",
+        "Parlez. = صحبت کنید.",
+        "Regardez. = نگاه کنید.",
+        "Écrivez. = بنویسید.",
+        "Répondez. = پاسخ دهید.",
+        "Vous pouvez répéter, s'il vous plaît ? = ممکن است تکرار کنید لطفاً؟",
+        "Excusez-moi ! = ببخشید!",
+        "Vous avez compris ? = متوجه شدید؟",
+        "Oui. / Non. = بله. / نه.",
+        "Je ne sais pas. = نمی دانم.",
+        "Je ne comprends pas. = متوجه نمی شوم."
+      ]
+    },
+    {
+      "title": "تمرین کتاب: ص ۷ تمرین ۱",
+      "how": "book",
+      "teach_fa": "از شاگرد بخواه تمرین ۱ ته صفحهٔ ۷ را با کمک متن Bonjour کامل کند و جواب بفرستد؛ تو تصحیح کن. اگر کتاب ندارد، خودت دو جملهٔ ناقص از همین نوع بده (Je ___ Corinne. Je ___ étudiante.).",
+      "fr": []
+    },
+    {
+      "title": "نکته: فعل s'appeler",
+      "how": "note",
+      "teach_fa": "s'appeler یعنی «نامیده شدن» و دو ضمیر دارد (ضمیر شخصی + ضمیر انعکاسی). فعلاً این چهار صیغه کافی است؛ صرف کامل بعداً می آید.",
+      "fr": [
+        "Je m'appelle = من نام دارم",
+        "Tu t'appelles = تو نام داری",
+        "Il / Elle s'appelle = او نام دارد",
+        "Vous vous appelez = شما نام دارید"
+      ]
+    },
+    {
+      "title": "نکته: tu و vous",
+      "how": "note",
+      "teach_fa": "مثل «تو» و «شما» در فارسی. vous هم برای احترام به یک نفر است و هم جمع.",
+      "fr": [
+        "Tu = تو",
+        "Vous = شما"
+      ]
+    },
+    {
+      "title": "متن ۳: Présentations، دیالوگ A (ص ۸)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: دو دانشجو، یک پسر فرانسوی و یک دختر ژاپنی، از دانشگاه بیرون می آیند و با هم آشنا می شوند. دیالوگ کوتاه خودت را با همین جمله ها بساز، خط به خط تکرار کن.",
+      "fr": [
+        "Salut ! Je m'appelle Thierry. — Et moi, Kyoko.",
+        "Tu es japonaise ? — Oui.",
+        "Tu es étudiante ? — Oui, j'apprends le français.",
+        "Mais à Tokyo, je suis journaliste. = اما در توکیو روزنامه نگارم."
+      ]
+    },
+    {
+      "title": "متن ۴: Présentations، دیالوگ B (ص ۸)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: در یک کافه، چند نفر خودشان را معرفی می کنند: اسم، شغل و شهری که در آن زندگی می کنند. بعد از تکرار، از شاگرد بپرس هر کس چه کاره است و کجا زندگی می کند.",
+      "fr": [
+        "Excusez-moi. Je m'appelle Kyoko. Je suis journaliste. — Enchanté !",
+        "Monsieur, s'il vous plaît ! Un café crème !",
+        "Vous êtes français ? — Oui, je suis architecte à Aix-en-Provence.",
+        "Et moi, j'habite à Toulouse.",
+        "Je suis chauffeur de taxi à Paris.",
+        "Et vous, madame, vous êtes française ? — Non, j'habite à Genève."
+      ]
+    },
+    {
+      "title": "واژه های دیالوگ ها",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "Tu es japonaise ? = تو ژاپنی هستی؟",
+        "J'apprends le français. = من فرانسه یاد می گیرم.",
+        "mais = اما",
+        "à Tokyo = در توکیو",
+        "journaliste = روزنامه نگار",
+        "enchanté(e) = خوشوقتم",
+        "s'il vous plaît = لطفاً",
+        "Vous êtes français ? = شما فرانسوی هستید؟",
+        "architecte = معمار",
+        "J'habite à … = من در … زندگی می کنم",
+        "chauffeur de taxi = رانندهٔ تاکسی"
+      ]
+    },
+    {
+      "title": "دو نکتهٔ کوتاه",
+      "how": "note",
+      "teach_fa": "۱) علامت های روی بعضی حروف (é, è, ê) آکسان هستند؛ در جلسهٔ ۳ کامل می آیند. ۲) کلمه های le، la، l'، les قبل از اسم حرف تعریف هستند و به جنس و تعداد اسم بستگی دارند؛ در جلسهٔ ۲ و ۳ می آیند.",
+      "fr": []
+    },
+    {
+      "title": "نکته: فعل être (بودن)",
+      "how": "grammar",
+      "teach_fa": "suis، es و êtes صیغه های فعل être (= to be) هستند. فعل های فرانسه هم مثل فارسی شش صیغه دارند؛ بقیه در جلسهٔ ۶.",
+      "fr": [
+        "Je suis = من هستم",
+        "Tu es = تو هستی",
+        "Vous êtes = شما هستید"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۸ تمرین های ۱ تا ۴",
+      "how": "book",
+      "teach_fa": "۱ و ۲: درست یا غلط دربارهٔ دیالوگ ها. ۳: گوش دادن و تکرار. ۴: یک گفت وگوی معرفی بین دو نفر بنویس (اسم، ملیت، شغل، شهر). شاگرد جواب ها را بفرستد؛ تو یکی یکی تصحیح کن. اگر کتاب ندارد، خودت از دیالوگ ها چند جملهٔ درست/غلط بساز.",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "سلام و خداحافظی کردن، رسمی و خودمانی",
     "معرفی خود: اسم، ملیت",

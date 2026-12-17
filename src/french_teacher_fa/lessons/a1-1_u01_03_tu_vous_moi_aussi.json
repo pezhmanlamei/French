@@ -6,6 +6,58 @@
   "class_session": 4,
   "level": "A1",
   "title": "Tu ou vous ? Moi aussi, moi non plus — parler de ses goûts",
+  "class_flow": [
+    {
+      "title": "متن: Bizarre ! (ص ۱۶)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: دفتر یک شرکت معماری در اکس آن پروانس. منشی از خانم معمار می پرسد برای کنفرانس بروکسل هواپیما را ترجیح می دهد یا قطار سریع السیر (TGV). او قطار را دوست دارد چون سریع و راحت است و از هواپیما بدش می آید. بعد نامه ها می رسد و یک پیام عجیب که «بازی» پیشنهاد می کند، در حالی که همکارش از بازی کردن متنفر است: «عجیب است، نه؟». دیالوگ کوتاه خودت را بساز و خط به خط تکرار کن؛ بعد بپرس: او قطار را ترجیح می دهد یا هواپیما؟ چرا؟",
+      "fr": [
+        "Vous préférez l'avion ou le TGV ? = هواپیما را ترجیح می دهید یا TGV؟",
+        "Le TGV, j'aime bien ! C'est rapide et confortable. = TGV را خیلی دوست دارم! سریع و راحت است.",
+        "L'avion, je déteste ! = از هواپیما متنفرم!",
+        "Voilà le courrier. = این هم نامه ها.",
+        "Regarde le message ! = پیام را نگاه کن!",
+        "C'est bizarre, non ? = عجیب است، نه؟"
+      ]
+    },
+    {
+      "title": "واژه های متن",
+      "how": "vocab",
+      "teach_fa": "",
+      "fr": [
+        "dans = در، داخل",
+        "un bureau = دفتر کار",
+        "un architecte = معمار",
+        "un bureau d'architectes = دفتر معماری",
+        "pour = برای",
+        "la conférence de Bruxelles = کنفرانس بروکسل",
+        "le TGV (Train à Grande Vitesse) = قطار سریع السیر",
+        "j'aime bien = خیلی دوست دارم",
+        "rapide = سریع",
+        "confortable = راحت",
+        "voilà = بفرمایید، این هم (برای نشان دادن یا تعارف)",
+        "le courrier = نامه ها، مرسوله های پستی",
+        "Hé ! = آهای! (صدا زدن)",
+        "Hein ? = ها؟ (تعجب)",
+        "toujours = همیشه؛ هنوز",
+        "jouer = بازی کردن",
+        "détester = متنفر بودن",
+        "À bientôt ! = به امید دیدار!"
+      ]
+    },
+    {
+      "title": "نکته",
+      "how": "note",
+      "teach_fa": "همهٔ اسم ها را با حرف تعریف حفظ کن، مثلاً le voyage، تا جنسش یادت نرود.",
+      "fr": []
+    },
+    {
+      "title": "تکلیف: کتاب ص ۱۶ و ۱۷ تمرین های ۱ تا ۹؛ کتاب کار یونیت ۱ تمرین های ۵ تا ۱۷",
+      "how": "book",
+      "teach_fa": "در ص ۱۶ ت ۳ و ص ۱۷ ت ۵: گوش کن و تکرار کن. بقیه را شاگرد بنویسد و بفرستد. نمونهٔ خودت: سؤال های «ترجیح می دهی … یا …؟» (le thé ou le café ? le cinéma ou le théâtre ?) و جواب با j'aime bien / je déteste / je préfère.",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "انتخاب درست tu یا vous در موقعیت‌های مختلف",
     "موافقت و مخالفت با سلیقه‌ی دیگران: moi aussi / moi non plus / moi si / pas moi",

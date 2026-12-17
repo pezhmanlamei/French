@@ -5,7 +5,74 @@
   "order": 3,
   "class_session": 13,
   "level": "A1",
-  "title": "Se donner rendez-vous en ville : adresses et lieux",
+  "title": "Rendez-vous à la fontaine, un projet à Paris et civilisation",
+  "class_flow": [
+    {
+      "title": "دیالوگ A: کنار فواره (ص ۴۲)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: دو دوست کنار یک فواره در میدان نشسته اند. ساعت پنج است؛ پسر ساعت پنج و نیم با پدرش در دفترش قرار دارد. دختر تکلیف هایش را انجام می دهد و ساعت هشت به جشنوارهٔ رقص می رود، ولی نمی گوید با کی: «راز است!». آخر می گوید با یک دوست دختر. بعد از تکرار بپرس: او با چه کسی و کجا قرار دارد؟",
+      "fr": [
+        "Oh là là, il est cinq heures ! = ای وای، ساعت پنج است!",
+        "On est bien ! = جایمان خوب است!",
+        "J'ai rendez-vous avec mon père à cinq heures et demie.",
+        "Où est-ce que tu as rendez-vous ? — À son bureau.",
+        "Je fais mes devoirs et à 8 heures, je vais au festival de danse.",
+        "Avec qui ? — C'est un secret !",
+        "Tu es content maintenant ? = حالا راضی هستی؟"
+      ]
+    },
+    {
+      "title": "واژه ها و نکته های دیالوگ A",
+      "how": "vocab",
+      "teach_fa": "salut هم برای سلام است هم برای خداحافظی.",
+      "fr": [
+        "sur une place = در یک میدان",
+        "au pied d'une fontaine = پای یک فواره",
+        "Il est assis. / Elle est assise. = نشسته است (مرد / زن).",
+        "Ils sont assis. / Elles sont assises. = نشسته اند.",
+        "mes devoirs = تکالیفم",
+        "Avec qui ? = با کی؟",
+        "Tu es nul / nulle ! = خیلی بدی! (خودمانی)",
+        "maintenant = حالا"
+      ]
+    },
+    {
+      "title": "دیالوگ B: مرکز فرهنگی جدید (ص ۴۲)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: ساعت پنج و نیم در دفتر معماری. پدر پروژه اش را نشان می دهد: مرکز فرهنگی جدید با تئاتر، سینما و سالن بزرگ کنسرت. یک فکس رسیده: «نقشه ها را ول کن! با TGV به پاریس بیا! پنجشنبه ساعت ۱۸ نزدیک ایستگاه لیون». امضا فقط حرف P است: یک دوست دوران کودکی. ولی او از کجا دربارهٔ نقشه ها می داند؟ عجیب است!",
+      "fr": [
+        "Thierry, c'est toi ? Regarde mon projet.",
+        "C'est le nouveau centre culturel ? — Oui. Là, tu as le théâtre, le cinéma et la grande salle de concert.",
+        "Laisse les plans ! Prends le TGV pour Paris !",
+        "Rendez-vous jeudi à 18 heures, près de la gare de Lyon.",
+        "C'est qui ? — C'est un ami d'enfance !",
+        "Comment il sait ? C'est bizarre !"
+      ]
+    },
+    {
+      "title": "واژه های دیالوگ B",
+      "how": "vocab",
+      "teach_fa": "sait از فعل savoir (دانستن) است.",
+      "fr": [
+        "le projet = پروژه، طرح",
+        "nouveau = جدید",
+        "le centre culturel = مرکز فرهنگی",
+        "la salle de concert = سالن کنسرت",
+        "laisser = رها کردن، ول کردن",
+        "les plans = نقشه ها",
+        "près de = نزدیک",
+        "l'enfance = کودکی",
+        "un ami d'enfance = دوست دوران کودکی",
+        "Comment il sait ? = از کجا می داند؟"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۴۲ و ۴۳ تمرین های ۱ تا ۸؛ بخش Civilisation ص ۴۴ تا ۴۶",
+      "how": "book",
+      "teach_fa": "در بخش فرهنگ، دربارهٔ شهرها و فضاهای فرانسه با شاگرد به فارسی گپ بزن و یک نکتهٔ واقعی از وب بیاور.",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "قرار گذاشتن با دوست: کجا، کی، ساعت چند",
     "پرسیدن و گفتن آدرس",

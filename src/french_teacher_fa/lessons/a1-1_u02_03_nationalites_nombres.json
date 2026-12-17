@@ -5,7 +5,70 @@
   "order": 3,
   "class_session": 7,
   "level": "A1",
-  "title": "Pays et nationalités, les nombres de 0 à 20 — bilan des unités 1 et 2",
+  "title": "À la fac et au café — bilan des unités 1 et 2",
+  "class_flow": [
+    {
+      "title": "دیالوگ A: روز ثبت نام (ص ۲۴)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: دانشجوی رشتهٔ تاریخ روز ثبت نام پیش منشی دانشگاه است. اسمش را هجی می کند، منشی در کامپیوتر می گردد و می پرسد هنوز در اکس زندگی می کند یا نه. نقش منشی را بازی کن و از شاگرد بخواه اسمش را هجی کند.",
+      "fr": [
+        "Vous êtes monsieur … ? — Je m'appelle Mistral : M-I-S-T-R-A-L.",
+        "Elle cherche dans l'ordinateur. = در کامپیوتر جستجو می کند.",
+        "Je suis étudiant en histoire. = دانشجوی تاریخ هستم.",
+        "Vous habitez toujours à Aix ? — Oui, toujours.",
+        "Au revoir, madame, bonne journée ! = روز خوبی داشته باشید!"
+      ]
+    },
+    {
+      "title": "واژه ها و نکتهٔ دیالوگ A",
+      "how": "vocab",
+      "teach_fa": "الگو: Je suis étudiant(e) en + رشته.",
+      "fr": [
+        "le jour d'inscription = روز ثبت نام",
+        "chercher = جستجو کردن، دنبال چیزی گشتن",
+        "l'ordinateur = کامپیوتر",
+        "toujours = هنوز؛ همیشه",
+        "bonne journée = روز خوش",
+        "Je suis étudiant en droit. = دانشجوی حقوق هستم.",
+        "Je suis étudiant en pharmacie. = دانشجوی داروسازی هستم.",
+        "Je suis étudiant en philosophie. = دانشجوی فلسفه هستم."
+      ]
+    },
+    {
+      "title": "دیالوگ B: در تراس یک کافه (ص ۲۴)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: کمی بعد، همان دانشجو در تراس یک کافهٔ کوچک دو دوستش را می بیند. آنها یک دورهٔ کارآموزی کامپیوتر می گذرانند و از دختری ژاپنی صحبت می کنند که فرانسه می خواند. از شاگرد بپرس: آنها چه کار می کنند؟",
+      "fr": [
+        "Tu es toujours à la fac ? = هنوز دانشکده می روی؟",
+        "Qu'est-ce que tu fais ? — Je fais un stage. = دوره کارآموزی می گذرانم.",
+        "Un stage ? — Oui, en informatique.",
+        "C'est bien ? — C'est intéressant.",
+        "Elle étudie le français et elle est géniale."
+      ]
+    },
+    {
+      "title": "واژه های دیالوگ B",
+      "how": "vocab",
+      "teach_fa": "به حرف های اضافه در عبارت ها دقت کن و با عبارت حفظشان کن: faire un stage en + رشته.",
+      "fr": [
+        "un moment plus tard = لحظه ای بعد",
+        "à la terrasse d'un petit café = در تراس یک کافهٔ کوچک",
+        "rencontrer = ملاقات کردن، دیدن",
+        "à la fac (la faculté) = در دانشکده",
+        "un stage = دورهٔ کارآموزی",
+        "faire un stage en informatique = دورهٔ کارآموزی کامپیوتر گذراندن",
+        "étudier = درس خواندن",
+        "intéressant = جالب",
+        "génial / géniale = فوق العاده"
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۲۴ و ۲۵ تمرین های ۱ تا ۸؛ بیلان ص ۲۶ و ۲۷ تمرین های ۱ تا ۱۲؛ کتاب کار یونیت ۲ تمرین های ۱ تا ۱۷",
+      "how": "book",
+      "teach_fa": "بیلان مرور یونیت های ۱ و ۲ است: سلام و معرفی، سلیقه ها، ملیت ها، اعداد، être و فعل های -er، حرف تعریف ها و سؤال ها. بعد از تکلیف، یک مرور کوتاه شفاهی از همهٔ این ها بگیر.",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "گفتن کشور و ملیت (مذکر و مؤنث)",
     "اعداد ۰ تا ۲۰ و گفتن شماره‌تلفن",

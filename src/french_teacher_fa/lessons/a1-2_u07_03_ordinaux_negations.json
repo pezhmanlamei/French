@@ -6,6 +6,93 @@
   "class_session": 21,
   "level": "A1",
   "title": "Ordinaux, beaucoup / très / trop / assez, pronoms et négations",
+  "class_flow": [
+    {
+      "title": "اعداد ترتیبی",
+      "how": "grammar",
+      "teach_fa": "عدد + ième. premier (مؤنث première) استثناست؛ بقیه برای مذکر و مؤنث یکی اند. cinq → cinquième (u اضافه)، neuf → neuvième.",
+      "fr": [
+        "premier / première = اول",
+        "deuxième, troisième, quatrième, cinquième = دوم، سوم، چهارم، پنجم",
+        "neuvième, dixième = نهم، دهم",
+        "dernier / dernière = آخرین",
+        "J'habite au troisième étage. = طبقهٔ سوم زندگی می کنم."
+      ]
+    },
+    {
+      "title": "قیدهای مقدار: beaucoup, très, trop, assez",
+      "how": "grammar",
+      "teach_fa": "beaucoup با فعل، très با صفت. trop و assez با هر دو. در passé composé این قیدها بین avoir و اسم مفعول می آیند.",
+      "fr": [
+        "J'aime beaucoup ce rouge. / Ce rouge est très beau.",
+        "On mange assez. / Le judo est assez difficile.",
+        "Je travaille trop. / La veste est trop large.",
+        "Je ne bois pas assez. / Le café n'est pas assez chaud.",
+        "J'ai beaucoup travaillé. J'ai trop mangé."
+      ]
+    },
+    {
+      "title": "ضمیر مفعول غیرمستقیم",
+      "how": "grammar",
+      "teach_fa": "جای «به کسی» (à + شخص) را می گیرد و قبل از فعل می آید: me، te، lui، nous، vous، leur. lui و leur برای مذکر و مؤنث یکی اند. در منفی، ضمیر هم داخل ne … pas است. سؤال تشخیص: «به کی؟» (à qui ?).",
+      "fr": [
+        "Cette couleur me va bien. = این رنگ به من می آید.",
+        "Cette veste vous va bien.",
+        "Ces chaussures lui vont bien. (à Céline)",
+        "Ces couleurs ne lui vont pas bien.",
+        "Je téléphone à Pierre. → Je lui téléphone."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب ص ۷۱ تمرین های ۵ تا ۷",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    },
+    {
+      "title": "دیالوگ A: در بوتیک مردانه (ص ۷۲)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: فروشندهٔ یک بوتیک مد مردانه. مشتری می خواهد یک کت امتحان کند؛ اتاق پرو پشت سرش است؛ رنگ را دوست ندارد؛ فروشنده فکر می کند قهوه ای به او می آید؛ سایزش آبی موجود نیست؛ کت خیلی کوتاه است ولی مد است؛ قیمت را می پرسد و جا می خورد؛ باید به دفتر برگردد. تو فروشنده باش.",
+      "fr": [
+        "Je peux essayer cette veste ? = می توانم این کت را امتحان کنم؟",
+        "La cabine est derrière vous.",
+        "Je n'aime pas la couleur. — Je pense que le marron vous va bien.",
+        "En bleu, je n'ai pas votre taille.",
+        "Alors ? — Il est trop court ! — Mais c'est la mode.",
+        "Il est à combien ? … Quoi ! — C'est une belle qualité !",
+        "Je dois retourner au bureau."
+      ]
+    },
+    {
+      "title": "دیالوگ B: آخر روز در کافهٔ مارتین (ص ۷۲)",
+      "how": "listen_repeat",
+      "teach_fa": "صحنه: یکی خسته از راه می رسد و می گوید کلافه است. مادر از دختر نوجوانش می پرسد با این پیراهن سیاه کجا می رود. خبر یک سورپرایز در هتلی در پاریس، پنجشنبه. چند جملهٔ منفی با personne و rien.",
+      "fr": [
+        "J'en ai par-dessus la tête ! = دیگر خسته شدم! (کاردم به استخوان رسیده)",
+        "Où est-ce que tu vas avec cette robe noire ?",
+        "Tu vois quelqu'un ? — Non, je ne vois personne.",
+        "Tu veux quelque chose ? — Non, je ne veux rien."
+      ]
+    },
+    {
+      "title": "شکل های دیگر منفی",
+      "how": "grammar",
+      "teach_fa": "ne … personne (هیچ کس)، ne … rien (هیچ چیز)، ne … plus (دیگر نه)، ne … jamais (هرگز)، ne … aucun / aucune + اسم (هیچ … ای). برای هر کدام یک سؤال بپرس تا شاگرد منفی جواب بدهد.",
+      "fr": [
+        "Je ne vois personne.",
+        "Je ne mange rien.",
+        "Il ne fume plus.",
+        "Elle ne fait jamais de sport.",
+        "Je n'ai aucune idée."
+      ]
+    },
+    {
+      "title": "تکلیف: کتاب کار یونیت ۷ تمرین های ۱ تا ۱۷",
+      "how": "book",
+      "teach_fa": "",
+      "fr": []
+    }
+  ],
   "objectives_fa": [
     "عددهای ترتیبی: premier، deuxième… (برای طبقه‌ها)",
     "فرق beaucoup، très، trop، assez",

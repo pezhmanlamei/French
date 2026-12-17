@@ -21,6 +21,18 @@ def test_builtin_plans_are_valid_and_ordered():
     assert len(ids) == len(set(ids))
 
 
+def test_every_plan_follows_the_real_class_order():
+    hows = {"listen_repeat", "vocab", "grammar", "note", "book", "practice"}
+    for p in load_library():
+        flow = p.get("class_flow")
+        assert flow, f"{p['id']} has no class_flow"
+        assert any(step["how"] == "book" for step in flow), f"{p['id']} names no book exercises"
+        for step in flow:
+            assert step["how"] in hows and step["title"].strip(), (p["id"], step)
+            if step["how"] != "book":  # a book step's title names the page and exercises
+                assert step["teach_fa"].strip() or step["fr"], (p["id"], step["title"])
+
+
 def test_compare_spoken_sentence():
     r = speech.compare("Bonjour, je m'appelle Ali.", "bonjour je m'appelle ali")
     assert r["match_percent"] == 100.0 and not r["wrong"]
